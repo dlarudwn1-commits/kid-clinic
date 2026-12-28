@@ -44,7 +44,7 @@ test('거리를 재고 둘레 칸을 고른다', () => {
   assert.ok(Math.abs(distance(a, b) - 8.8) < 0.3);
   assert.equal(cellsAround(a).length, 9);
   assert.ok(cellsAround(a).includes(cellOf(b)));
-  assert.equal(kmText(0.04), '100m'); assert.equal(kmText(1.234), '1.2km'); assert.equal(kmText(12.6), '13km');
+  assert.equal(kmText(0.04), '100m'); assert.equal(kmText(1.234), '1.2km'); assert.equal(kmText(12.6), '13km'); assert.equal(kmText(0.97), '1.0km');
 });
 
 // 아래 병원 이름은 시험을 위해 지어낸 것이다.

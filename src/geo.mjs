@@ -18,4 +18,4 @@ export function cellsAround(p, ring = 1) {
   return out;
 }
 
-export const kmText = (km) => (km < 1 ? `${Math.max(Math.round(km * 10) * 100, 100)}m` : `${km < 10 ? km.toFixed(1) : Math.round(km)}km`);
+export const kmText = (km) => (km < 0.95 ? `${Math.max(Math.round(km * 10) * 100, 100)}m` : `${km < 10 ? km.toFixed(1) : Math.round(km)}km`);
