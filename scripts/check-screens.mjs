@@ -43,7 +43,7 @@ await Promise.all([390, 1280].map(async (width) => {
   const expect = (ok, what) => { if (!ok) problems.push(`${width} 실패: ${what}`); };
   const until = (sel, want) => page.waitForFunction(([q, w]) => [...document.querySelectorAll(`${q} h3`)].map((e) => e.innerText).join().startsWith(w), [sel, want], { timeout: 5000 }).catch(() => {});
   const names = (sel) => page.locator(`${sel} h3`).allInnerTexts();
-  await page.goto(base); await look('home');
+  await page.goto(base); await page.waitForFunction(() => /지금 여는 곳/.test(document.querySelector('.pick.kid span').textContent) && /24시/.test(document.querySelector('.pick.pet span').textContent), null, { timeout: 5000 }).catch(() => problems.push(`${width} 실패: 열자마자 내 주변 결과`)); await look('home');
   await page.click('[data-kind=kid]'); await page.waitForSelector('#list .place');
   expect((await names('#list')).join() === '견본둘소아과의원,견본달빛아동병원,견본밤샘아동병원', `일요일 오후 목록: ${await names('#list')}`);
   expect((await names('#closed-list')).join() === '견본하나소아청소년과의원', `닫힌 곳: ${await names('#closed-list')}`);
@@ -58,7 +58,7 @@ await Promise.all([390, 1280].map(async (width) => {
   await page.click('[data-kind=kid]'); await page.waitForFunction(() => /불러오지 못했습니다/.test(document.querySelector('#result-title').textContent)); await look('offline'); await page.unroute('**/data/**');
   await page.goto(`${base}kid/sample-gu/`); await look('region-kid'); await page.goto(`${base}pet/sample-gu/`); await look('region-pet'); await page.goto(`${base}about/`); await look('about');
   const denied = await (await browser.newContext({ viewport: { width, height: 844 } })).newPage();
-  await denied.goto(base); await denied.click('[data-kind=pet]'); await denied.waitForFunction(() => /위치를 알 수 없습니다/.test(document.querySelector('#result-title').textContent));
+  await denied.goto(base); expect((await denied.innerText('.pick.kid span')) === '가까운 소아과 찾기', '허용 전에는 위치를 쓰지 않음'); await denied.click('[data-kind=pet]'); await denied.waitForFunction(() => /위치를 알 수 없습니다/.test(document.querySelector('#result-title').textContent));
   await denied.selectOption('#town-pick', '견본'); await denied.waitForSelector('#list .place'); expect((await denied.locator('#list h3').first().innerText()).includes('견본'), '동네를 골라 찾기');
   problems.push(...(await denied.evaluate(audit)).map((b) => `${width} town: ${b}`));
 }));

@@ -58,16 +58,38 @@ async function find(kind, at = null) {
 const isOpen = (p, date) => (p.kind === 'kid' ? status(p.hours, date).open : p.allDay);
 const main = (p) => p.kind === 'pet' || p.main;
 
+async function placesAround(kind, me, ring) {
+  info ??= await load('data/info.json');
+  const cells = cellsAround(me, ring).filter((c) => info.cells[kind].includes(c));
+  const rows = (await Promise.all(cells.map((c) => load(`data/${kind}/${c}.json`)))).flat();
+  return rows.map((r) => toPlace(kind, r)).map((p) => ({ ...p, km: distance(me, p) })).sort((x, y) => x.km - y.km);
+}
+
+/** 위치를 이미 허용한 기기에서는 앱을 열자마자 버튼에 내 주변 결과를 적는다. 허용 전에는 묻지 않는다. */
+async function glance() {
+  const allowed = await navigator.permissions?.query({ name: 'geolocation' }).catch(() => null);
+  if (allowed?.state !== 'granted') return;
+  try {
+    const me = await locate();
+    if (!inKorea(me)) return;
+    for (const kind of ['kid', 'pet']) {
+      const open = (await placesAround(kind, me, 1)).filter((p) => main(p) && isOpen(p, new Date()));
+      const near = open.filter((p) => p.km <= 10).length;
+      const text = !open.length || open[0].km > 20 ? '' : kind === 'kid'
+        ? `지금 여는 곳 ${kmText(open[0].km)}${near > 1 ? `, 10km 안에 ${near}곳` : ''}`
+        : `24시 표시된 곳 ${kmText(open[0].km)}${near > 1 ? `, 10km 안에 ${near}곳` : ''}`;
+      if (text) document.querySelector(`.pick.${kind} span`).textContent = text;
+    }
+  } catch { /* 버튼을 누르면 다시 찾는다 */ }
+}
+
 /** 가까운 칸부터 받고, 연 곳이 모자라면 60km까지 넓힌다. */
 async function refresh() {
   const mine = state;
   try {
-    info ??= await load('data/info.json');
     for (const ring of [1, 3]) {
       if (mine.ring < ring) {
-        const cells = cellsAround(mine.me, ring).filter((c) => info.cells[mine.kind].includes(c));
-        const rows = (await Promise.all(cells.map((c) => load(`data/${mine.kind}/${c}.json`)))).flat();
-        mine.places = rows.map((r) => toPlace(mine.kind, r)).map((p) => ({ ...p, km: distance(mine.me, p) })).sort((x, y) => x.km - y.km);
+        mine.places = await placesAround(mine.kind, mine.me, ring);
         mine.ring = ring;
       }
       const date = mine.date ?? new Date();
@@ -116,7 +138,7 @@ $('now').addEventListener('click', () => { $('time').value = ''; state.date = nu
 
 // 홈 화면 바로가기에서 열면 바로 찾는다.
 const asked = new URLSearchParams(location.search).get('find');
-if (NAME[asked]) find(asked);
+if (NAME[asked]) find(asked); else glance();
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 const installed = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
