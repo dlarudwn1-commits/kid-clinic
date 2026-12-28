@@ -1,4 +1,4 @@
-import { cellsAround, distance, inKorea } from './lib/geo.js';
+import { cellsAround, distance, inKorea, kmText } from './lib/geo.js';
 import { status } from './lib/hours.js';
 import { toPlace, placeCard } from './lib/view.js';
 
@@ -80,12 +80,13 @@ function draw() {
   // 동물병원은 24시 표시가 있는 곳을 먼저, 그다음 가까운 곳을 보여 준다.
   const list = kind === 'kid' ? open : [...open.slice(0, 3), ...places.filter((p) => !open.slice(0, 3).includes(p))];
   if (kind === 'kid') {
-    show(open.length ? `${when} 여는 가까운 소아과` : `${when} 여는 소아과가 60km 안에 없습니다`, open.length ? '진료가 일찍 끝날 수 있으니 전화부터 하세요.' : near.length ? '아래에 아이도 함께 보는 병원이 있습니다. 급하면 119에 전화하세요.' : '119에 전화하면 문 연 병원과 응급실을 안내받을 수 있습니다.');
+    const far = open.length > 0 && open[0].km > 20;
+    show(far ? `${when} 여는 소아과가 멀리 있습니다 (${kmText(open[0].km)})` : open.length ? `${when} 여는 가까운 소아과` : `${when} 여는 소아과가 60km 안에 없습니다`, open.length ? '진료가 일찍 끝날 수 있으니 전화부터 하세요.' : near.length ? '아래에 아이도 함께 보는 병원이 있습니다. 급하면 119에 전화하세요.' : '119에 전화하면 문 연 병원과 응급실을 안내받을 수 있습니다.');
   } else {
     show(open.length ? '24시로 표시된 가까운 동물병원' : '가까운 동물병원', '동물병원은 여는 시간 공공자료가 없습니다. 꼭 전화로 확인하세요.');
   }
   $('list').innerHTML = list.slice(0, shown).map((p, i) => placeCard(p, { date, km: p.km, week: info.week, big: i === 0 })).join('');
-  $('egen').hidden = kind === 'pet' || open.length > 0;
+  $('egen').hidden = kind === 'pet' || (open.length > 0 && open[0].km <= 20);
   $('more').hidden = list.length <= shown;
   $('when').hidden = kind !== 'kid'; $('now').hidden = !state.date;
   $('near').hidden = !near.length;

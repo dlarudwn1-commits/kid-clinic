@@ -41,6 +41,7 @@ await Promise.all([390, 1280].map(async (width) => {
   page.on('request', (r) => { if (!r.url().startsWith(base)) problems.push(`${width} 바깥 요청 ${r.url()}`); });
   const look = async (name) => { problems.push(...(await page.evaluate(audit)).map((b) => `${width} ${name}: ${b}`)); if (shots) await page.screenshot({ path: `${shots}/${width}-${name}.png`, fullPage: true }); };
   const expect = (ok, what) => { if (!ok) problems.push(`${width} 실패: ${what}`); };
+  const until = (sel, want) => page.waitForFunction(([q, w]) => [...document.querySelectorAll(`${q} h3`)].map((e) => e.innerText).join().startsWith(w), [sel, want], { timeout: 5000 }).catch(() => {});
   const names = (sel) => page.locator(`${sel} h3`).allInnerTexts();
   await page.goto(base); await look('home');
   await page.click('[data-kind=kid]'); await page.waitForSelector('#list .place');
@@ -48,9 +49,9 @@ await Promise.all([390, 1280].map(async (width) => {
   expect((await names('#closed-list')).join() === '견본하나소아청소년과의원', `닫힌 곳: ${await names('#closed-list')}`);
   expect((await names('#near-list')).join() === '견본가정의학과의원', `함께 보는 곳: ${await names('#near-list')}`);
   expect(await page.locator('#list .call').first().getAttribute('href') === 'tel:02-000-0002', '전화 연결'); await look('kid');
-  await page.fill('#time', '2026-12-28T10:00'); expect((await names('#list'))[0] === '견본하나소아청소년과의원', `월요일 오전 첫 곳: ${await names('#list')}`);
-  await page.fill('#time', '2027-01-01T16:00'); expect((await names('#list')).join() === '견본달빛아동병원,견본밤샘아동병원', `공휴일 오후: ${await names('#list')}`);
-  await page.click('#now'); expect((await names('#list'))[0] === '견본둘소아과의원', '지금으로 돌아가기');
+  await page.fill('#time', '2026-12-28T10:00'); await until('#list', '견본하나'); expect((await names('#list'))[0] === '견본하나소아청소년과의원', `월요일 오전 첫 곳: ${await names('#list')}`);
+  await page.fill('#time', '2027-01-01T16:00'); await until('#list', '견본달빛'); expect((await names('#list')).join() === '견본달빛아동병원,견본밤샘아동병원', `공휴일 오후: ${await names('#list')}`);
+  await page.click('#now'); await until('#list', '견본둘'); expect((await names('#list'))[0] === '견본둘소아과의원', '지금으로 돌아가기');
   await page.click('#back'); await page.click('[data-kind=pet]'); await page.waitForSelector('#list .place');
   expect((await names('#list')).slice(0, 2).join() === '견본나무동물메디컬센터,24시 견본바다동물의료센터', `24시 먼저: ${await names('#list')}`); await look('pet');
   await page.route('**/data/**', (r) => r.abort()); await page.click('#back'); await page.reload();
