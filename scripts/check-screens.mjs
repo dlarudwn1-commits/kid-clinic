@@ -1,0 +1,64 @@
+// 시험용 앱(npm run build:fixture)을 폭 390과 1280의 브라우저에서 끝까지 눌러 본다. Playwright가 필요하다.
+import { createServer } from 'node:http';
+import { readFile } from 'node:fs/promises';
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(import.meta.url)('playwright');
+const shots = process.argv[2];
+const types = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', json: 'application/json', webmanifest: 'application/manifest+json', svg: 'image/svg+xml', png: 'image/png', woff2: 'font/woff2' };
+const server = createServer(async (req, res) => {
+  const p = new URL(req.url, 'http://x').pathname.replace(/\/$/, '/index.html');
+  try { const b = await readFile(`dist-fixture${p}`); res.writeHead(200, { 'content-type': types[p.split('.').pop()] ?? 'text/plain' }).end(b); } catch { res.writeHead(404).end(); }
+}).listen(0);
+const base = `http://localhost:${server.address().port}/`;
+const audit = () => {
+  const bad = [];
+  if (document.documentElement.scrollWidth > innerWidth) bad.push(`가로 넘침 ${document.documentElement.scrollWidth}`);
+  const lum = (c) => c.map((v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }).reduce((s, v, i) => s + v * [0.2126, 0.7152, 0.0722][i], 0);
+  const rgb = (s) => s.match(/[\d.]+/g).map(Number);
+  for (const el of document.querySelectorAll('body *')) {
+    if (!el.checkVisibility() || el.closest('.skip,svg')) continue;
+    const label = `${el.tagName}.${el.className} ${el.textContent.trim().slice(0, 20)}`;
+    const cs = getComputedStyle(el);
+    if ([...el.childNodes].some((n) => n.nodeType === 3 && n.data.trim())) {
+      if (parseFloat(cs.fontSize) < 15) bad.push(`작은 글자 ${cs.fontSize} ${label}`);
+      let p = el; while (p && (rgb(getComputedStyle(p).backgroundColor)[3] ?? 1) === 0) p = p.parentElement;
+      const [a, b] = [lum(rgb(cs.color).slice(0, 3)), lum(p ? rgb(getComputedStyle(p).backgroundColor).slice(0, 3) : [255, 255, 255])];
+      const ratio = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+      if (ratio < 4.5) bad.push(`대비 ${ratio.toFixed(2)} ${label}`);
+    }
+    if (el.matches('a,button,input') && (el.offsetHeight < 32 || el.offsetWidth < 32)) bad.push(`작은 단추 ${el.offsetWidth}x${el.offsetHeight} ${label}`);
+  }
+  return bad;
+};
+const browser = await chromium.launch();
+const problems = [];
+await Promise.all([390, 1280].map(async (width) => {
+  const me = { latitude: 37.5663, longitude: 126.9779 };
+  const ctx = await browser.newContext({ viewport: { width, height: 844 }, geolocation: me, permissions: ['geolocation'], timezoneId: 'America/New_York', serviceWorkers: 'block' });
+  const page = await ctx.newPage();
+  await page.clock.setFixedTime(new Date('2026-12-27T14:00:00+09:00')); // 일요일 오후. 기기 시간대가 달라도 한국 시각으로 셈하는지 함께 본다
+  page.on('pageerror', (e) => problems.push(`${width} 오류 ${e.message}`));
+  page.on('request', (r) => { if (!r.url().startsWith(base)) problems.push(`${width} 바깥 요청 ${r.url()}`); });
+  const look = async (name) => { problems.push(...(await page.evaluate(audit)).map((b) => `${width} ${name}: ${b}`)); if (shots) await page.screenshot({ path: `${shots}/${width}-${name}.png`, fullPage: true }); };
+  const expect = (ok, what) => { if (!ok) problems.push(`${width} 실패: ${what}`); };
+  const names = (sel) => page.locator(`${sel} h3`).allInnerTexts();
+  await page.goto(base); await look('home');
+  await page.click('[data-kind=kid]'); await page.waitForSelector('#list .place');
+  expect((await names('#list')).join() === '견본둘소아과의원,견본달빛아동병원,견본밤샘병원', `일요일 오후 목록: ${await names('#list')}`);
+  expect((await names('#closed-list')).join() === '견본하나소아청소년과의원', `닫힌 곳: ${await names('#closed-list')}`);
+  expect(await page.locator('#list .call').first().getAttribute('href') === 'tel:02-000-0002', '전화 연결'); await look('kid');
+  await page.fill('#time', '2026-12-28T10:00'); expect((await names('#list'))[0] === '견본하나소아청소년과의원', `월요일 오전 첫 곳: ${await names('#list')}`);
+  await page.fill('#time', '2027-01-01T16:00'); expect((await names('#list')).join() === '견본달빛아동병원,견본밤샘병원', `공휴일 오후: ${await names('#list')}`);
+  await page.click('#now'); expect((await names('#list'))[0] === '견본둘소아과의원', '지금으로 돌아가기');
+  await page.click('#back'); await page.click('[data-kind=pet]'); await page.waitForSelector('#list .place');
+  expect((await names('#list')).slice(0, 2).join() === '견본나무동물메디컬센터,24시 견본바다동물의료센터', `24시 먼저: ${await names('#list')}`); await look('pet');
+  await page.route('**/data/**', (r) => r.abort()); await page.click('#back'); await page.reload();
+  await page.click('[data-kind=kid]'); await page.waitForFunction(() => /불러오지 못했습니다/.test(document.querySelector('#result-title').textContent)); await look('offline'); await page.unroute('**/data/**');
+  await page.goto(`${base}kid/sample-gu/`); await look('region-kid'); await page.goto(`${base}pet/sample-gu/`); await look('region-pet'); await page.goto(`${base}about/`); await look('about');
+  const denied = await (await browser.newContext({ viewport: { width, height: 844 } })).newPage();
+  await denied.goto(base); await denied.click('[data-kind=pet]'); await denied.waitForFunction(() => /위치를 알 수 없습니다/.test(document.querySelector('#result-title').textContent));
+  expect(await denied.locator('#towns').isVisible(), '위치를 거부하면 동네 목록이 보임');
+}));
+await browser.close(); server.close();
+console.log(problems.length ? [...new Set(problems)].join('\n') : '문제 없음');
+process.exitCode = problems.length ? 1 : 0;

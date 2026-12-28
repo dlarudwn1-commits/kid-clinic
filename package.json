@@ -1,0 +1,21 @@
+{
+  "name": "kid-clinic",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "fetch:ai": "node scripts/fetch-genrank.mjs",
+    "fetch:public": "node scripts/fetch-public.mjs",
+    "build": "node scripts/build.mjs",
+    "build:fixture": "node scripts/build.mjs --data test/fixtures --out dist-fixture"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-sans-kr": "^5.0.0",
+    "@fontsource/jua": "^5.0.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "proj4": "^2.15.0",
+    "satori": "^0.18.0"
+  }
+}
