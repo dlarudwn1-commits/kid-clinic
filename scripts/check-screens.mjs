@@ -53,7 +53,7 @@ await Promise.all([390, 1280].map(async (width) => {
   await page.fill('#time', '2026-12-28T10:00'); await until('#list', '견본하나'); expect((await names('#list'))[0] === '견본하나소아청소년과의원', `월요일 오전 첫 곳: ${await names('#list')}`);
   await page.fill('#time', '2027-01-01T16:00'); await until('#list', '견본달빛'); expect((await names('#list')).join() === '견본달빛아동병원,견본밤샘아동병원', `공휴일 오후: ${await names('#list')}`);
   await page.click('#now'); await until('#list', '견본둘'); expect((await names('#list'))[0] === '견본둘소아과의원', '지금으로 돌아가기');
-  await page.locator('#list .save').first().click(); await page.click('#back'); expect((await names('#mine-list')).join() === '견본둘소아과의원', '단골 병원 저장');
+  await page.locator('#list .save').first().click(); await page.goBack(); expect(await page.locator('#start').isVisible(), '뒤로 가기로 첫 화면'); await page.click('[data-tab=mine]'); expect((await names('#mine-list')).join() === '견본둘소아과의원', '단골 병원 저장'); await look('mine'); await page.click('[data-tab=towns]'); await look('towns');
   await page.evaluate(() => { const m = JSON.parse(localStorage.mine); m[0].hours = Array(8).fill(null); localStorage.mine = JSON.stringify(m); }); await page.reload(); await page.waitForFunction(() => /까지 진료/.test(document.querySelector('#mine-list').textContent), null, { timeout: 4000 }).catch(() => problems.push(`${width} 실패: 단골 병원 자료 갱신`)); await page.evaluate(() => { document.documentElement.dataset.sky = 'night'; });
   await page.click('.naming summary'); await page.fill('[name=kid]', '민준'); await page.fill('[name=pet]', '콩이'); await look('naming'); await page.click('#naming button'); expect((await page.locator('.pick b').allInnerTexts()).join() === '민준이가 아파요,콩이가 아파요', `이름: ${await page.locator('.pick b').allInnerTexts()}`); await look('named');
   await page.click('[data-kind=pet]'); await page.waitForSelector('#list .place');
@@ -63,7 +63,7 @@ await Promise.all([390, 1280].map(async (width) => {
   await page.goto(`${base}kid/sample-gu/`); await look('region-kid'); await page.goto(`${base}pet/sample-gu/`); await look('region-pet'); await page.goto(`${base}about/`); await look('about');
   const denied = await (await browser.newContext({ viewport: { width, height: 844 } })).newPage();
   await denied.goto(base); expect((await denied.innerText('.pick.kid span')) === '가까운 소아과 찾기', '허용 전에는 위치를 쓰지 않음'); await denied.click('[data-kind=pet]'); await denied.waitForFunction(() => /위치를 알 수 없습니다/.test(document.querySelector('#result-title').textContent));
-  await denied.selectOption('#town-pick', '견본'); await denied.waitForSelector('#list .place'); expect((await denied.locator('#list h3').first().innerText()).includes('견본'), '동네를 골라 찾기');
+  expect(await denied.locator('#town').isVisible(), '동네 고르기 보임'); await denied.selectOption('#town-pick', '견본'); await denied.waitForSelector('#list .place'); expect((await denied.locator('#list h3').first().innerText()).includes('견본'), '동네를 골라 찾기');
   problems.push(...(await denied.evaluate(audit)).map((b) => `${width} town: ${b}`));
 }));
 await browser.close(); server.close();

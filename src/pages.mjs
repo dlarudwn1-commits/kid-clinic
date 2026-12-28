@@ -81,7 +81,7 @@ export function homePage(ctx) {
 <details class="naming"><summary>막내 이름 지어 주기</summary><form id="naming"><label>아이<input name="kid" maxlength="8" autocomplete="off" placeholder="예: 민준"></label><label>반려동물<input name="pet" maxlength="8" autocomplete="off" placeholder="예: 콩이"></label><button type="submit" class="plain">버튼에 넣기</button></form></details>
 <p class="note">누르면 위치를 물어봅니다. 위치는 이 기기 안에서만 쓰고 어디로도 보내지 않습니다.</p>
 <noscript><p class="note">이 기능은 자바스크립트가 필요합니다. 아래에서 동네를 고르면 진료 시간을 볼 수 있습니다.</p></noscript></section>
-<section id="mine" hidden><h2>우리 막내 단골 병원</h2><ul id="mine-list" class="places"></ul></section>
+<section id="mine" hidden><h2>우리 막내 단골 병원</h2><p id="mine-none">아직 저장한 병원이 없습니다. 병원을 찾아 ‘단골로 저장’을 누르면 지금 여는지 여기서 바로 볼 수 있습니다.</p><ul id="mine-list" class="places"></ul></section>
 <section id="result" hidden aria-live="polite"><p><button type="button" class="plain" id="back">처음으로</button></p><div class="found"><span id="buddy"></span><h2 id="result-title" tabindex="-1"></h2></div><p id="said" class="note"></p>
 <p id="egen" hidden><a class="plain" href="https://www.e-gen.or.kr" ${newTab}>응급의료포털에서 응급실 찾기</a></p><ul id="list" class="places"></ul><button type="button" class="plain" id="more" hidden>더 보기</button>
 <div id="town" class="when" hidden><label for="town-pick">동네를 골라 찾기</label><select id="town-pick"></select></div>
@@ -94,13 +94,21 @@ ${lights(ctx.fact)}<p>AI에게 동네 소아과를 물어 나온 병원을 등�
 <h3>소아과</h3>${regionLinks(ctx, 'kid', '')}
 <h3>동물병원</h3>${regionLinks(ctx, 'pet', '')}</section>
 <section id="install" hidden><h2>급할 때 바로 열리게</h2><p>홈 화면에 두면 앱처럼 바로 열립니다.</p><p><button type="button" class="plain" id="install-go">홈 화면에 추가</button></p></section>
-<section id="install-ios" hidden><h2>급할 때 바로 열리게</h2><p>사파리 아래쪽 공유 단추를 누르고 ‘홈 화면에 추가’를 고르면 앱처럼 바로 열립니다.</p></section>`,
+<section id="install-ios" hidden><h2>급할 때 바로 열리게</h2><p>사파리 아래쪽 공유 단추를 누르고 ‘홈 화면에 추가’를 고르면 앱처럼 바로 열립니다.</p></section>
+<nav class="tabs" id="tabs" aria-label="화면 고르기" hidden>
+<button type="button" data-tab="home" aria-current="page"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="9"/><path d="M21 21l7 7M14 10v8M10 14h8"/></svg>찾기</button>
+<button type="button" data-tab="mine"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27C9 21 4 17 4 11.5A6.5 6.5 0 0 1 16 8a6.5 6.5 0 0 1 12 3.5C28 17 23 21 16 27z"/></svg>단골<i id="mine-dot" hidden></i></button>
+<button type="button" data-tab="towns"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 29c6-7 10-12 10-17A10 10 0 0 0 6 12c0 5 4 10 10 17z"/><circle cx="16" cy="12" r="3.5"/></svg>동네</button>
+</nav>`,
   });
 }
 
 function hoursLine(hours) {
   if (hours.every((h) => !h)) return '진료 시간 자료 없음';
-  return DAYS.map((d, i) => `<span${i > 4 ? ' class="off"' : ''}><b>${d}</b> ${hours[i] ? `${clock(hours[i][0])}~${clock(hours[i][1])}` : '쉼'}</span>`).join(' ');
+  const cell = (h) => (h ? `${clock(h[0])}<br>${clock(h[1]).replace('다음 날 ', '익일 ')}` : '쉼');
+  const same = JSON.stringify(hours[0]) !== 'null' && hours.slice(0, 5).every((h) => JSON.stringify(h) === JSON.stringify(hours[0]));
+  const cols = same ? [['평일', hours[0]], ...[5, 6, 7].map((i) => [DAYS[i], hours[i]])] : DAYS.map((d, i) => [d, hours[i]]);
+  return `<span class="week n${cols.length}">${cols.map(([d, h]) => `<span class="${h ? 'yes' : 'no'}"><b>${d}</b> <span>${cell(h)}</span></span>`).join(' ')}</span>`;
 }
 
 export function regionPage(ctx, r) {
@@ -110,7 +118,7 @@ export function regionPage(ctx, r) {
   const fact = r.kind === 'kid'
     ? (found.length ? `AI가 말한 이름 가운데 ${found.length}곳의 진료 시간을 찾았고, 그중 일요일에 여는 곳은 ${sunday.length}곳입니다.` : '')
     : `AI가 말한 이름 가운데 ${r.items.filter((x) => x.allDay).length}곳에 24시 표시가 있습니다.`;
-  const row = (x) => x.places.slice(0, 3).map((p) => `<li class="place"><div class="head"><h3>${esc(p.name)}</h3></div>${r.kind === 'kid' ? `<p class="hours">${hoursLine(p.hours)}</p>` : `<p class="state">${stateText(p, new Date())}</p>`}${p.moon ? '<p class="mark">달빛어린이병원</p>' : ''}<p class="addr">${esc(p.addr)}</p>${p.tel ? `<p class="acts"><a class="call" href="tel:${esc(p.tel)}">전화하기 <span>${esc(p.tel)}</span></a></p>` : ''}<p class="ai">AI ${r.answers}곳 중 ${x.answers}곳이 말한 병원. 출처: <a href="${esc(genrankUrl(x.slug))}" ${newTab}>GenRank.com</a>, ${dateText(r.week)} 주</p></li>`).join('');
+  const row = (x) => x.places.slice(0, 3).map((p) => `<li class="place"><div class="head"><h3>${esc(p.name)}</h3></div>${r.kind === 'kid' ? `${hoursLine(p.hours)}` : `<p class="state">${stateText(p, new Date())}</p>`}${p.moon ? '<p class="mark">달빛어린이병원</p>' : ''}<p class="addr">${esc(p.addr)}</p>${p.tel ? `<p class="acts"><a class="call" href="tel:${esc(p.tel)}">전화하기 <span>${esc(p.tel)}</span></a></p>` : ''}<p class="ai">AI ${r.answers}곳 중 ${x.answers}곳이 말한 병원. 출처: <a href="${esc(genrankUrl(x.slug))}" ${newTab}>GenRank.com</a>, ${dateText(r.week)} 주</p></li>`).join('');
   const sorted = [...found].sort((a, b) => (r.kind === 'kid' ? Number(sunday.includes(b)) - Number(sunday.includes(a)) : Number(b.allDay) - Number(a.allDay)) || a.name.localeCompare(b.name, 'ko'));
   const missing = r.items.filter((x) => !x.places.length);
   return layout(ctx, {

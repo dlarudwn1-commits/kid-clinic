@@ -25,7 +25,7 @@ function drawNames() {
 }
 
 function drawMine() {
-  $('mine').hidden = !mine.length || !$('result').hidden;
+  $('mine-none').hidden = mine.length > 0; $('mine-dot').hidden = !mine.length;
   $('mine-list').innerHTML = mine.map((p) => placeCard(p, { date: new Date(), saved: true })).join('');
 }
 
@@ -43,7 +43,7 @@ function locate() {
 }
 
 function show(title, said = '') {
-  $('start').hidden = true; $('towns').hidden = true; if ($('fact')) $('fact').hidden = true; $('result').hidden = false; $('mine').hidden = true;
+  $('start').hidden = true; if ($('fact')) $('fact').hidden = true; $('result').hidden = false;
   $('result-title').textContent = title; $('said').textContent = said;
 }
 
@@ -54,13 +54,14 @@ function reset() {
 
 /** 위치를 쓸 수 없으면 동네를 골라 그 둘레에서 찾는다. */
 async function askTown(kind, chosen = '') {
-  try { info ??= await load('data/info.json'); } catch { $('towns').hidden = false; return; }
+  try { info ??= await load('data/info.json'); } catch { tab('towns'); return; }
   $('town-pick').innerHTML = `<option value="">동네 고르기</option>${info.towns.map(([n]) => `<option${n === chosen ? ' selected' : ''}>${esc(n)}</option>`).join('')}`;
   $('town').hidden = false; $('town').dataset.kind = kind;
 }
 
 async function find(kind, at = null) {
   navigator.vibrate?.(12);
+  if (!history.state?.result) history.pushState({ result: true }, '');
   $('buddy').innerHTML = document.querySelector(`.pick.${kind} svg`).outerHTML; $('buddy').className = 'seek';
   reset(); $('sos').hidden = kind === 'pet';
   show(`가까운 ${NAME[kind]}${kind === 'kid' ? '를' : '을'} 찾는 중입니다`, at ? '' : '위치를 물으면 허용을 눌러 주세요.');
@@ -155,7 +156,29 @@ function draw() {
 }
 
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
-$('back').addEventListener('click', () => { reset(); $('sos').hidden = false; state = null; $('result').hidden = true; $('start').hidden = false; $('towns').hidden = false; if ($('fact')) $('fact').hidden = false; drawMine(); scrollTo(0, 0); });
+function home() {
+  reset(); state = null;
+  $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; if ($('fact')) $('fact').hidden = false;
+}
+
+/** 아래 탭으로 화면을 바꾼다. 스크립트가 없으면 모두 이어서 보인다. */
+function tab(name) {
+  if (name === 'home') home();
+  document.body.dataset.tab = name;
+  for (const b of document.querySelectorAll('.tabs button')) b.toggleAttribute('aria-current', b.dataset.tab === name);
+  if (name === 'mine') drawMine();
+  scrollTo(0, 0);
+}
+$('tabs').hidden = false; $('mine').hidden = false; document.body.dataset.tab = 'home';
+$('tabs').addEventListener('click', (e) => {
+  const name = e.target.closest('button')?.dataset.tab;
+  if (!name) return;
+  navigator.vibrate?.(8);
+  tab(name);
+});
+// 휴대폰의 뒤로 가기로 결과에서 첫 화면으로 돌아온다.
+addEventListener('popstate', () => tab('home'));
+$('back').addEventListener('click', () => { if (history.state?.result) history.back(); else tab('home'); });
 $('town-pick').addEventListener('change', () => { const t = info.towns.find(([n]) => n === $('town-pick').value); if (t) find($('town').dataset.kind, t); });
 $('more').addEventListener('click', () => { state.shown += 5; draw(); });
 $('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; refresh(); });
@@ -169,7 +192,8 @@ document.addEventListener('click', (e) => {
   const { km, ...place } = p;
   mine = isMine(p) ? mine.filter((m) => m.id !== id) : [place, ...mine].slice(0, 5);
   keep('mine', mine); navigator.vibrate?.(12);
-  if ($('result').hidden) { drawMine(); return; }
+  drawMine();
+  if (document.body.dataset.tab === 'mine') return;
   for (const b of document.querySelectorAll('#result .save')) { const on = mine.some((m) => m.id === b.closest('.place').dataset.id); b.setAttribute('aria-pressed', on); b.textContent = on ? '단골에서 빼기' : '단골로 저장'; }
 });
 $('naming').addEventListener('submit', (e) => {
@@ -190,7 +214,7 @@ if (mine.length) {
 
 // 홈 화면 바로가기에서 열면 바로 찾는다.
 const asked = new URLSearchParams(location.search).get('find');
-if (NAME[asked]) find(asked); else glance();
+if (NAME[asked]) find(asked); else { if (history.state?.result) history.replaceState(null, ''); glance(); }
 
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 const installed = matchMedia('(display-mode: standalone)').matches || navigator.standalone;

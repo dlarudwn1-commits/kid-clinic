@@ -24,7 +24,7 @@ await writeFile(`${out}/app.js`, app.replace('const load = async (path) => {', '
 let html = await readFile('dist/index.html', 'utf8');
 html = html.replace(/<link rel="(manifest|apple-touch-icon)"[^>]*>\n/g, '').replace(/<meta (property|name)="(og|twitter):[^>]*>\n/g, '')
   .replace('<link rel="stylesheet" href="./fonts.css">', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600&family=Jua&display=swap">')
-  .replace(/<section id="towns">[\s\S]*?<\/section>/, '<section id="towns" hidden></section>').replace(/<a href="\.\/about\/">자료 안내<\/a>/, '').replace(', viewport-fit=cover', '')
+  .replace(/<section id="towns">[\s\S]*?<\/section>/, '<section id="towns" hidden><h2>동네로 찾기</h2><p>정식 앱에서는 여기에 112개 지역의 병원 화면이 이어집니다. 시험 화면에서는 ‘찾기’에서 동네를 골라 주세요.</p></section>').replace(/<a href="\.\/about\/">자료 안내<\/a>/, '').replace(', viewport-fit=cover', '')
   .replace('</title>', '</title>\n<meta name="claude:search" content="지금 문 연 가까운 소아과와 24시 표시 동물병원을 찾는 앱의 시험 화면. 큰 버튼 두 개 중 하나를 누르고 동네를 고르면 거리, 끝나는 시각, 전화번호가 나온다. 병원 찾기, 달빛어린이병원.">')
   .replace('<header class="top">', '<p class="fixture">시험 화면입니다. 여기서는 위치 대신 동네를 골라 찾습니다. 병원 자료는 실제 자료입니다.</p>\n<header class="top">');
 await writeFile(`${out}/index.html`, html);
