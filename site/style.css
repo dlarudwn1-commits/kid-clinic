@@ -1,6 +1,8 @@
+/* 브라우저의 강제 어둡게 기능이 색을 뒤집지 않게 한다. 밤 화면은 이 앱이 따로 갖고 있다. */
+:root{color-scheme:only light}
 :root{--green:#0B5C4B;--ink:#14231E;--paper:#EFF9F3;--card:#fff;--mute:#466059;--line:#B4CDC3;--link:#0B5C4B;--go:#0B5C4B;--go-ink:#fff;--go-edge:#063A2F;--on:#0B6B45;--off:#8A3B2E;--red:#C8261A;--red-text:#C8261A;--kid:#FFCB52;--kid-edge:#DE9F16;--pet:#A3DBF5;--pet-edge:#5AA9CE;--dark:#14231E;--body:"IBM Plex Sans KR",sans-serif;--round:"Jua","IBM Plex Sans KR",sans-serif}
 /* 밤 7시부터 아침 7시까지는 화면도 밤이 된다 */
-:root[data-sky=night]{color-scheme:dark;--ink:#F2FAF6;--paper:#143642;--card:#1D4653;--mute:#BAD2D2;--line:#3F6873;--link:#9BE7C6;--go:#FFCB52;--go-ink:#14231E;--go-edge:#C98D10;--on:#8CEBBB;--off:#FFB9A8;--red-text:#FFB0A2}
+:root[data-sky=night]{--ink:#F2FAF6;--paper:#143642;--card:#1D4653;--mute:#BAD2D2;--line:#3F6873;--link:#9BE7C6;--go:#FFCB52;--go-ink:#14231E;--go-edge:#C98D10;--on:#8CEBBB;--off:#FFB9A8;--red-text:#FFB0A2}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}

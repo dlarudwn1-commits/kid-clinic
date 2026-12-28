@@ -43,7 +43,7 @@ ${url ? `<link rel="canonical" href="${esc(url)}">\n<meta property="og:url" cont
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0B5C4B">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="only light">
 <script>{const h=(new Date().getUTCHours()+9)%24;n=h>=19||h<7,d=document.documentElement.dataset;d.sun=n?"down":"up";d.sky=n||matchMedia("(prefers-color-scheme:dark)").matches?"night":"day"}</script>
 <link rel="manifest" href="${root}app.webmanifest">
 <link rel="icon" href="${root}icon.svg" type="image/svg+xml">
