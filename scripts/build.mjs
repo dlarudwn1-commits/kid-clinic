@@ -122,7 +122,7 @@ await writeFile(join(args.out, '404.html'), notFoundPage(ctx));
 await writeFile(join(args.out, '.nojekyll'), '');
 
 const note = '출처: GenRank.com, 국립중앙의료원, 행정안전부';
-await writeFile(join(args.out, 'og', 'home.png'), await ogImage({ lines: ['우리 막내가 아프다', '병원이 집 바로 앞이다'], note }));
+await writeFile(join(args.out, 'og', 'home.png'), await ogImage({ lines: ['아야어여', '아야! 아플 땐 어여'], note }));
 for (const r of regions) await writeFile(join(args.out, 'og', `${r.kind}-${r.slug}.png`), await ogImage({ lines: r.kind === 'kid' ? [`${r.name} 소아과,`, '일요일에도 여나요?'] : [`${r.name} 동물병원,`, '밤에도 여나요?'], note, pet: r.kind === 'pet' }));
 const icon = await readFile('site/icon.svg', 'utf8');
 for (const s of [192, 512]) await writeFile(join(args.out, `icon-${s}.png`), new Resvg(icon, { fitTo: { mode: 'width', value: s } }).render().asPng());

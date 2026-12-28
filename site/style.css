@@ -17,7 +17,7 @@ h2:focus{outline:none}
 .top,main,footer{width:min(100% - 32px,760px);margin-inline:auto}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:6px 0}
 .top a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-size:16px}
-.top .brand{font:400 21px/1 var(--round);color:var(--link)}
+.top .brand{font:400 28px/1 var(--round);color:var(--link)}
 main{display:grid;gap:36px;padding-bottom:48px}
 main>*{min-width:0}
 section{display:grid;gap:14px}

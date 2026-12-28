@@ -2,7 +2,7 @@ import { esc, dateText, DAYS, genrankUrl, genrankCategory, genrankQuestion, clin
 import { sheetRows, sheetSource, verdict, whenText, legend, aiName, weekTable, weekHtml, score } from './sheet.mjs';
 import { clock } from './hours.mjs';
 
-const TITLE = '우리집 막내가 아파요';
+const TITLE = '아야어여';
 export const KIND = {
   kid: { button: '아이가 아파요', what: '소아과', dir: 'kid' },
   pet: { button: '반려동물이 아파요', what: '동물병원', dir: 'pet' },
@@ -70,12 +70,12 @@ const regionLinks = (ctx, kind, root) => `<ul class="towns">${ctx.regions.filter
 
 export function homePage(ctx) {
   return layout(ctx, {
-    path: '', script: 'app.js', title: `${TITLE} | 지금 문 연 가까운 소아과와 24시 동물병원`,
+    path: '', script: 'app.js', title: `${TITLE}: 지금 문 연 가까운 소아과와 24시 동물병원`,
     description: '버튼 한 번이면 내 위치에서 가까운, 지금 진료 중인 소아과와 24시 동물병원을 찾아 바로 전화할 수 있습니다. 밤과 휴일, 공휴일 진료 시간을 반영합니다.',
     jsonLd: { '@context': 'https://schema.org', '@type': 'WebApplication', name: TITLE, applicationCategory: 'HealthApplication', operatingSystem: 'Any', inLanguage: 'ko', offers: { '@type': 'Offer', price: 0, priceCurrency: 'KRW' }, ...(ctx.siteUrl && { url: ctx.siteUrl }) },
     body: `${SOS}
 <section id="start"><div class="hello"><h1>우리 막내가 아프다<br><span id="ahead">병원이 집 바로 앞이다</span></h1>${sky}</div>
-<p class="family">지금 문 연 소아과와 24시 동물병원을 찾아 드려요. 아이도 반려동물도 모두 우리집 막내니까요.</p>
+<p class="family">아야! 아플 땐 어여. 지금 문 연 소아과와 24시 동물병원을 찾아 드려요. 아이도 반려동물도 모두 우리 막내니까요.</p>
 <div class="two">
 <button type="button" class="pick kid" data-kind="kid">${kidArt}<b>아이가 아파요</b><span>가까운 소아과 찾기</span></button>
 <button type="button" class="pick pet" data-kind="pet">${petArt}<b>반려동물이 아파요</b><span>가까운 동물병원 찾기</span></button>
@@ -220,6 +220,7 @@ export function aboutPage(ctx) {
   return layout(ctx, {
     path: 'about/', title: `자료 안내 | ${TITLE}`, description: '진료 시간과 병원 정보를 어디서 가져오고 어떻게 보여 주는지 설명합니다.',
     body: `<article class="prose"><h1>자료 안내</h1>
+<p>아야어여는 “아야!” 하고 아플 때 “어여(어서)” 갈 수 있는 병원을 찾아 준다는 뜻입니다.</p>
 <h2>소아과</h2><p>국립중앙의료원의 <a href="https://www.data.go.kr/data/15000736/openapi.do" ${newTab}>전국 병·의원 찾기 자료</a>에서 소아청소년과를 진료한다고 등록된 병·의원과 달빛어린이병원의 요일별, 공휴일 진료 시간을 가져옵니다. 이름에 소아·아동·어린이가 있는 곳을 먼저 보여 드리고, 내과나 가정의학과처럼 함께 보는 곳은 따로 모읍니다. 치과·한의원·정형외과 등은 뺍니다. 점심시간과 접수 마감 시각은 자료에 없습니다.</p>
 <h2>동물병원</h2><p>행정안전부의 <a href="https://www.data.go.kr/data/15154952/openapi.do" ${newTab}>동물병원 인허가 자료</a>에서 영업 중인 곳만 가져옵니다. 이 자료에는 여는 시간이 없습니다. 병원 이름이나 AI가 말한 이름에 ‘24시’가 있으면 먼저 보여 드리지만, 밤에 진료한다는 보장은 아닙니다. 휴대전화 번호로 등록된 곳은 번호를 싣지 않습니다.</p>
 <h2>AI가 말한 병원</h2><p><a href="https://www.genrank.com/ko-kr/methodology" ${newTab}>GenRank.com</a>이 매주 여러 AI에 “분당 소아과 추천해 줘”처럼 묻고 모은 답에서 AI별로 말한 이름만 받아 공공자료의 병원과 맞춥니다. 답안 채점은 그 이름이 고른 시각에 여는지를 등록된 진료 시간으로 본 것입니다. 이름이 같은 병원이 여럿이거나 시간 자료가 없으면 채점하지 않습니다. AI가 많이 말했다는 뜻이며 진료를 잘한다는 뜻이 아닙니다. ‘몇 곳이 말했는지’는 이 앱이 센 값입니다.</p>
