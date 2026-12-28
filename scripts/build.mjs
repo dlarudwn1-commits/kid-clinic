@@ -6,7 +6,8 @@ import { createHash } from 'node:crypto';
 import { parseArgs } from 'node:util';
 import { Resvg } from '@resvg/resvg-js';
 import { cellOf } from '../src/geo.mjs';
-import { match, isAllDay } from '../src/names.mjs';
+import { match, isAllDay, isOtherField } from '../src/names.mjs';
+import { withArea } from '../src/public.mjs';
 import { ancestry, inRegion, placeWords } from '../src/regions.mjs';
 import { toPlace } from '../src/view.mjs';
 import { homePage, regionPage, aboutPage, notFoundPage } from '../src/pages.mjs';
@@ -20,7 +21,8 @@ const config = await json(at('config.json'), {});
 const siteUrl = (process.env.SITE_URL || config.siteUrl || '').replace(/\/?$/, '/').replace(/^\/$/, '');
 const meta = await json(at('public', 'meta.json'), { fetchedAt: null, moon: [] });
 const moon = new Set(meta.moon);
-const rows = { kid: (await json(at('public', 'kid.json'), [])).map((r) => [...r, moon.has(r[0]) ? 1 : 0, null]), pet: (await json(at('public', 'pet.json'), [])).map((r) => [...r, isAllDay(r[1]) ? 1 : 0, null]) };
+const rows = { kid: (await json(at('public', 'kid.json'), [])).filter((r) => !isOtherField(r[1])).map((r) => [...r, moon.has(r[0]) ? 1 : 0, null]), pet: (await json(at('public', 'pet.json'), [])).map((r) => [r[0], r[1], withArea(r[2], r[5]), ...r.slice(3), null, // 진료 시간 자리
+     isAllDay(r[1]) ? 1 : 0, null]) };
 const regionTree = await json(at('regions.json'), []);
 const byId = new Map(regionTree.map((r) => [r.id, r]));
 const bySlug = new Map(regionTree.map((r) => [r.slug, r]));
@@ -53,7 +55,10 @@ for (const kind of ['kid', 'pet']) {
   tally[kind] = `${hit}/${all}`;
 }
 regions.sort((a, b) => a.name.localeCompare(b.name, 'ko'));
-const ctx = { siteUrl, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
+// AI가 말한 소아과 가운데 일요일 저녁 8시에도 여는 곳
+const said = rows.kid.filter((r) => r[8]);
+const fact = said.length ? { all: said.length, sunday: said.filter((r) => r[6][6]).length, night: said.filter((r) => r[6][6]?.[0] <= 1200 && r[6][6][1] > 1200).length } : null;
+const ctx = { siteUrl, fact, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
 
 await rm(args.out, { recursive: true, force: true });
 for (const d of ['', 'lib', 'og', 'fonts', 'data/kid', 'data/pet']) await mkdir(join(args.out, d), { recursive: true });

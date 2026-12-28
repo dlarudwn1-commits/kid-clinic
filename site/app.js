@@ -21,13 +21,13 @@ function locate() {
 }
 
 function show(title, said = '') {
-  $('start').hidden = true; $('towns').hidden = true; $('result').hidden = false;
+  $('start').hidden = true; $('towns').hidden = true; if ($('fact')) $('fact').hidden = true; $('result').hidden = false;
   $('result-title').textContent = title; $('said').textContent = said;
 }
 
 function reset() {
-  for (const id of ['when', 'more', 'closed']) $(id).hidden = true;
-  $('list').replaceChildren(); $('closed-list').replaceChildren(); $('time').value = ''; $('now').hidden = true;
+  for (const id of ['when', 'more', 'near', 'closed', 'egen']) $(id).hidden = true;
+  $('list').replaceChildren(); $('near-list').replaceChildren(); $('closed-list').replaceChildren(); $('time').value = ''; $('now').hidden = true;
 }
 
 async function find(kind) {
@@ -40,19 +40,32 @@ async function find(kind) {
     $('towns').hidden = false; return;
   }
   if (!inKorea(me)) { show('국내에서만 찾을 수 있습니다', '아래에서 동네를 골라 주세요.'); $('towns').hidden = false; return; }
+  state = { kind, me, ring: 0, places: [], shown: 3, date: null };
+  await refresh();
+}
+
+const isOpen = (p, date) => (p.kind === 'kid' ? status(p.hours, date).open : p.allDay);
+const main = (p) => p.kind === 'pet' || p.main;
+
+/** 가까운 칸부터 받고, 연 곳이 모자라면 60km까지 넓힌다. */
+async function refresh() {
+  const mine = state;
   try {
     info ??= await load('data/info.json');
-    let rows = [];
     for (const ring of [1, 3]) {
-      const cells = cellsAround(me, ring).filter((c) => info.cells[kind].includes(c));
-      rows = (await Promise.all(cells.map((c) => load(`data/${kind}/${c}.json`)))).flat();
-      if (rows.length >= 20) break;
+      if (mine.ring < ring) {
+        const cells = cellsAround(mine.me, ring).filter((c) => info.cells[mine.kind].includes(c));
+        const rows = (await Promise.all(cells.map((c) => load(`data/${mine.kind}/${c}.json`)))).flat();
+        mine.places = rows.map((r) => toPlace(mine.kind, r)).map((p) => ({ ...p, km: distance(mine.me, p) })).sort((x, y) => x.km - y.km);
+        mine.ring = ring;
+      }
+      const date = mine.date ?? new Date();
+      if (mine.places.filter((p) => p.km <= 20 && main(p) && isOpen(p, date)).length >= 3) break;
     }
-    const places = rows.map((r) => toPlace(kind, r)).map((p) => ({ ...p, km: distance(me, p) })).sort((a, b) => a.km - b.km);
-    state = { kind, places, shown: 3, date: null };
-    draw();
+    if (state === mine) draw();
   } catch {
-    info = null;
+    if (state !== mine) return;
+    info = null; reset();
     show('병원 자료를 불러오지 못했습니다', '인터넷 연결을 확인하고 다시 눌러 주세요. 급하면 119에 전화해 문 연 병원을 물어볼 수 있습니다.');
     $('back').focus();
   }
@@ -61,29 +74,32 @@ async function find(kind) {
 function draw() {
   const { kind, places, shown } = state;
   const date = state.date ?? new Date();
-  const isOpen = (p) => (kind === 'kid' ? status(p.hours, date).open : p.allDay);
-  const open = places.filter((p) => p.km <= 60 && isOpen(p));
+  const open = places.filter((p) => p.km <= 60 && isOpen(p, date) && main(p));
+  const near = kind === 'kid' ? places.filter((p) => !p.main && p.km <= 30 && isOpen(p, date)).slice(0, 3) : [];
   const when = state.date ? '그 시각에' : '지금';
   // 동물병원은 24시 표시가 있는 곳을 먼저, 그다음 가까운 곳을 보여 준다.
   const list = kind === 'kid' ? open : [...open.slice(0, 3), ...places.filter((p) => !open.slice(0, 3).includes(p))];
   if (kind === 'kid') {
-    show(open.length ? `${when} 여는 가까운 소아과` : `${when} 여는 소아과가 60km 안에 없습니다`, open.length ? '진료가 일찍 끝날 수 있으니 전화부터 하세요.' : '119에 전화하면 문 연 병원과 응급실을 안내받을 수 있습니다.');
+    show(open.length ? `${when} 여는 가까운 소아과` : `${when} 여는 소아과가 60km 안에 없습니다`, open.length ? '진료가 일찍 끝날 수 있으니 전화부터 하세요.' : near.length ? '아래에 아이도 함께 보는 병원이 있습니다. 급하면 119에 전화하세요.' : '119에 전화하면 문 연 병원과 응급실을 안내받을 수 있습니다.');
   } else {
     show(open.length ? '24시로 표시된 가까운 동물병원' : '가까운 동물병원', '동물병원은 여는 시간 공공자료가 없습니다. 꼭 전화로 확인하세요.');
   }
   $('list').innerHTML = list.slice(0, shown).map((p, i) => placeCard(p, { date, km: p.km, week: info.week, big: i === 0 })).join('');
+  $('egen').hidden = kind === 'pet' || open.length > 0;
   $('more').hidden = list.length <= shown;
   $('when').hidden = kind !== 'kid'; $('now').hidden = !state.date;
-  const closed = kind === 'kid' ? places.filter((p) => p.ai && p.km <= 15 && !isOpen(p) && p.hours.some(Boolean)).slice(0, 5) : [];
+  $('near').hidden = !near.length;
+  $('near-list').innerHTML = near.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
+  const closed = kind === 'kid' ? places.filter((p) => p.ai && p.km <= 15 && !isOpen(p, date) && p.hours.some(Boolean)).slice(0, 5) : [];
   $('closed').hidden = !closed.length;
   $('closed-list').innerHTML = closed.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
 }
 
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
-$('back').addEventListener('click', () => { reset(); $('sos').hidden = false; state = null; $('result').hidden = true; $('start').hidden = false; $('towns').hidden = false; scrollTo(0, 0); });
+$('back').addEventListener('click', () => { reset(); $('sos').hidden = false; state = null; $('result').hidden = true; $('start').hidden = false; $('towns').hidden = false; if ($('fact')) $('fact').hidden = false; scrollTo(0, 0); });
 $('more').addEventListener('click', () => { state.shown += 5; draw(); });
-$('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; draw(); });
-$('now').addEventListener('click', () => { $('time').value = ''; state.date = null; draw(); });
+$('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; refresh(); });
+$('now').addEventListener('click', () => { $('time').value = ''; state.date = null; refresh(); });
 
 // 홈 화면 바로가기에서 열면 바로 찾는다.
 const asked = new URLSearchParams(location.search).get('find');

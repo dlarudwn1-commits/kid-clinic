@@ -68,9 +68,11 @@ export function homePage(ctx) {
 <p class="note">누르면 위치를 물어봅니다. 위치는 이 기기 안에서만 쓰고 어디로도 보내지 않습니다.</p>
 <noscript><p class="note">이 기능은 자바스크립트가 필요합니다. 아래에서 동네를 고르면 진료 시간을 볼 수 있습니다.</p></noscript></section>
 <section id="result" hidden aria-live="polite"><p><button type="button" class="plain" id="back">처음으로</button></p><h2 id="result-title" tabindex="-1"></h2><p id="said" class="note"></p>
-<ul id="list" class="places"></ul><button type="button" class="plain" id="more" hidden>더 보기</button>
+<p id="egen" hidden><a class="plain" href="https://www.e-gen.or.kr" ${newTab}>응급의료포털에서 응급실 찾기</a></p><ul id="list" class="places"></ul><button type="button" class="plain" id="more" hidden>더 보기</button>
 <div id="when" class="when" hidden><label for="time">다른 시각에 여는 곳 보기</label><input id="time" type="datetime-local"><button type="button" class="plain" id="now" hidden>지금으로</button></div>
+<section id="near" hidden><h2>소아청소년과도 함께 보는 병원</h2><p class="note">내과나 가정의학과처럼 아이도 진료한다고 등록된 곳입니다. 전화로 아이 진료가 되는지 물어보세요.</p><ul id="near-list" class="places"></ul></section>
 <section id="closed" hidden><h2>AI가 말했지만 이 시각엔 닫힌 곳</h2><p class="note">AI에게 물어 이 이름을 들었다면 헛걸음하지 마세요.</p><ul id="closed-list" class="places"></ul></section></section>
+${ctx.fact ? `<section id="fact"><h2>일요일 저녁 8시, AI가 추천한 소아과는 몇 곳이나 열까요?</h2><p class="fact"><b>${ctx.fact.all}곳 중 ${ctx.fact.night}곳</b></p><p>AI에게 동네 소아과를 물어 나온 병원을 등록된 진료 시간과 맞춰 본 결과입니다. 일요일에 한 시간이라도 여는 곳은 ${ctx.fact.sunday}곳입니다. 이름만 듣고 나서면 헛걸음하기 쉽습니다.</p><p class="ai">출처: <a href="https://www.genrank.com/ko-kr/r" ${newTab}>GenRank.com</a>, ${dateText(ctx.week)} 주. 진료 시간은 국립중앙의료원 자료</p></section>` : ''}
 <section id="towns"><h2>동네로 찾기</h2>
 <h3>소아과</h3>${regionLinks(ctx, 'kid', '')}
 <h3>동물병원</h3>${regionLinks(ctx, 'pet', '')}</section>
@@ -110,7 +112,7 @@ export function aboutPage(ctx) {
   return layout(ctx, {
     path: 'about/', title: `자료 안내 | ${TITLE}`, description: '진료 시간과 병원 정보를 어디서 가져오고 어떻게 보여 주는지 설명합니다.',
     body: `<article class="prose"><h1>자료 안내</h1>
-<h2>소아과</h2><p>국립중앙의료원의 <a href="https://www.data.go.kr/data/15000736/openapi.do" ${newTab}>전국 병·의원 찾기 자료</a>에서 소아청소년과를 진료하는 병·의원과 달빛어린이병원의 요일별, 공휴일 진료 시간을 가져옵니다. 점심시간과 접수 마감 시각은 자료에 없습니다.</p>
+<h2>소아과</h2><p>국립중앙의료원의 <a href="https://www.data.go.kr/data/15000736/openapi.do" ${newTab}>전국 병·의원 찾기 자료</a>에서 소아청소년과를 진료한다고 등록된 병·의원과 달빛어린이병원의 요일별, 공휴일 진료 시간을 가져옵니다. 이름에 소아·아동·어린이가 있는 곳을 먼저 보여 드리고, 내과나 가정의학과처럼 함께 보는 곳은 따로 모읍니다. 치과·한의원·정형외과 등은 뺍니다. 점심시간과 접수 마감 시각은 자료에 없습니다.</p>
 <h2>동물병원</h2><p>행정안전부의 <a href="https://www.data.go.kr/data/15154952/openapi.do" ${newTab}>동물병원 인허가 자료</a>에서 영업 중인 곳만 가져옵니다. 이 자료에는 여는 시간이 없습니다. 병원 이름이나 AI가 말한 이름에 ‘24시’가 있으면 먼저 보여 드리지만, 밤에 진료한다는 보장은 아닙니다. 휴대전화 번호로 등록된 곳은 번호를 싣지 않습니다.</p>
 <h2>AI가 말한 병원</h2><p><a href="https://www.genrank.com/ko-kr/methodology" ${newTab}>GenRank.com</a>이 매주 여러 AI에 “분당 소아과 추천해 줘”처럼 묻고 모은 답에서 이름만 받아 공공자료의 병원과 맞춥니다. AI가 많이 말했다는 뜻이며 진료를 잘한다는 뜻이 아닙니다. ‘몇 곳이 말했는지’는 이 앱이 센 값입니다.</p>
 <h2>거리와 위치</h2><p>거리는 직선거리입니다. 위치는 이 기기 안에서만 쓰며 저장하거나 보내지 않습니다. 내 둘레의 병원 자료를 내려받을 때 가로세로 약 25km 단위의 구역 번호만 요청합니다.</p>

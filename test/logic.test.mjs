@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseRange, status, clock, kst, dayIndex } from '../src/hours.mjs';
 import { distance, cellsAround, cellOf, kmText } from '../src/geo.mjs';
-import { match, core, isAllDay } from '../src/names.mjs';
+import { match, core, isAllDay, isKidClinic, isOtherField } from '../src/names.mjs';
 
 const at = (s) => new Date(`${s}+09:00`);
 const week = (o) => Array.from({ length: 8 }, (_, i) => o[i] ?? null);
@@ -66,4 +66,17 @@ test('일부만 겹치거나 공통 말뿐인 이름은 맞추지 않는다', ()
 test('24시 표시를 읽는다', () => {
   for (const n of ['24시 가상동물병원', '가상24시동물의료센터']) assert.equal(isAllDay(n), true);
   for (const n of ['가상365의원', '가상동물병원', '124시장동물병원'.replace('24시', '')]) assert.equal(isAllDay(n), false);
+});
+
+test('법인 이름이 앞에 붙은 병원을 찾되, 여럿이면 정하지 않는다', () => {
+  assert.equal(match('가상제일병원', C('견본의료재단가상제일병원'), 'kid').hits.length, 1);
+  assert.equal(match('가상제일병원', C('견본의료재단가상제일병원', '나무의료재단가상제일병원'), 'kid').how, null);
+});
+
+test('이름부터 소아과인 곳과 다른 과를 가려낸다', () => {
+  for (const n of ['가상소아청소년과의원', '가상아동병원', '가상어린이병원']) assert.equal(isKidClinic(n), true, n);
+  assert.equal(isKidClinic('가상내과의원'), false);
+  assert.equal(isOtherField('가상정형외과의원'), true);
+  assert.equal(isOtherField('가상소아한의원'), false);
+  assert.equal(isOtherField('가상가정의학과의원'), false);
 });

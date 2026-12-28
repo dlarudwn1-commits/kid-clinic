@@ -1,7 +1,7 @@
 // 병원 한 곳을 화면 글로 바꾼다. 미리 만드는 지역 화면과 앱이 함께 쓴다.
 import { status, clock } from './hours.mjs';
 import { kmText } from './geo.mjs';
-import { isAllDay } from './names.mjs';
+import { isAllDay, isKidClinic } from './names.mjs';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 export const DAYS = ['월', '화', '수', '목', '금', '토', '일', '공휴일'];
@@ -12,7 +12,7 @@ export const newTab = 'target="_blank" rel="noopener"';
 export function toPlace(kind, row) {
   const [id, name, tel, lat, lon, addr] = row;
   return kind === 'kid'
-    ? { kind, id, name, tel, lat, lon, addr, hours: row[6], moon: row[7] === 1, ai: row[8] ?? null }
+    ? { kind, id, name, tel, lat, lon, addr, hours: row[6], moon: row[7] === 1, main: row[7] === 1 || isKidClinic(name), ai: row[8] ?? null }
     : { kind, id, name, tel, lat, lon, addr, allDay: row[7] > 0 || isAllDay(name), byAi: row[7] === 2, ai: row[8] ?? null };
 }
 
@@ -21,6 +21,7 @@ export function stateText(p, date) {
   if (p.kind === 'pet') return p.allDay ? (p.byAi ? 'AI가 24시라고 말한 곳' : '이름에 24시로 표시된 곳') : '여는 시간은 전화로 확인';
   if (p.hours.every((h) => !h)) return '진료 시간 자료 없음';
   const s = status(p.hours, date);
+  if (s.open && s.today && s.today[1] - s.today[0] >= 1380) return '24시간으로 등록된 곳 (밤에는 응급실일 수 있음)';
   if (s.open) return s.closesIn <= 60 ? `${s.closesIn}분 뒤 끝남 (${clock(s.closesAt)})` : `${clock(s.closesAt)}까지 진료`;
   if (!s.today) return '오늘 쉼';
   return `진료 시간 아님 (${clock(s.today[0])}~${clock(s.today[1])})`;

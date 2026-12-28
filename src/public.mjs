@@ -17,8 +17,20 @@ export function parseItems(xml) {
 export function cleanTel(tel) {
   const t = String(tel ?? '').replace(/[^\d-]/g, '').replace(/-+/g, '-').replace(/^-|-$/g, '');
   const n = t.replace(/-/g, '');
-  if (/^01/.test(n) || n.length < 8 || n.length > 12 || /^0+$/.test(n)) return null;
+  if (/^01/.test(n) || n.length < 7 || n.length > 12 || /^0+$/.test(n)) return null;
   return t;
+}
+
+const AREA = [[/^서울/, '02'], [/^부산/, '051'], [/^대구/, '053'], [/^인천/, '032'], [/^(광주광역시|전남광주통합특별시 (동|서|남|북|광산)구)/, '062'], [/^대전/, '042'], [/^울산/, '052'], [/^세종/, '044'], [/^경기/, '031'], [/^강원/, '033'],
+  [/^(충북|충청북)/, '043'], [/^(충남|충청남)/, '041'], [/^(전북|전라북)/, '063'], [/^(전남|전라남)/, '061'], [/^(경북|경상북)/, '054'], [/^(경남|경상남)/, '055'], [/^제주/, '064']];
+
+/** 지역번호가 빠진 번호에 주소의 지역번호를 붙인다. */
+export function withArea(tel, addr) {
+  if (!tel || /^0|^1[5-9]\d{2}-?\d{4}$/.test(tel)) return tel;
+  const digits = tel.replace(/-/g, '');
+  const area = AREA.find(([re]) => re.test(addr))?.[1];
+  if (!area || digits.length > 8) return null;
+  return `${area}-${digits.slice(0, -4)}-${digits.slice(-4)}`;
 }
 
 /** @returns [id, 이름, 전화, 위도, 경도, 주소, 요일별 시간(8개)] */
@@ -35,5 +47,6 @@ export function petRow(x, toWgs) {
   if (!x.BPLC_NM || !(cx > 0) || !(cy > 0)) return null;
   const [lon, lat] = toWgs([cx, cy]);
   if (!inKorea({ lat, lon })) return null;
-  return [x.MNG_NO, x.BPLC_NM, cleanTel(x.TELNO), +lat.toFixed(5), +lon.toFixed(5), x.ROAD_NM_ADDR || x.LOTNO_ADDR || ''];
+  const addr = x.ROAD_NM_ADDR || x.LOTNO_ADDR || '';
+  return [x.MNG_NO, x.BPLC_NM, cleanTel(x.TELNO), +lat.toFixed(5), +lon.toFixed(5), addr];
 }

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseItems, cleanTel, kidRow, petRow } from '../src/public.mjs';
+import { parseItems, cleanTel, withArea, kidRow, petRow } from '../src/public.mjs';
 import { createClient, summarizeResults } from '../src/genrank.mjs';
 
 const XML = `<response><header><resultCode>00</resultCode><resultMsg>NORMAL SERVICE.</resultMsg></header><body><items><item><dutyName>가상&amp;소아청소년과의원</dutyName><dutyTel1>02-000-0000</dutyTel1><dutyAddr>가상로 1</dutyAddr><hpid>T1</hpid><wgs84Lat>37.5</wgs84Lat><wgs84Lon>127.0</wgs84Lon><dutyTime1s>0900</dutyTime1s><dutyTime1c>1800</dutyTime1c></item></items><totalCount>1</totalCount></body></response>`;
@@ -46,4 +46,12 @@ test('하루 한도를 다 쓰면 바로 멈춘다', async () => {
   const get = createClient('시험용', { wait: async () => {}, fetchImpl: async () => { n += 1; return { ok: false, status: 429, json: async () => ({ code: 'QUOTA_EXCEEDED' }), headers: new Headers() }; } });
   await assert.rejects(get('/regions'), /QUOTA/);
   assert.equal(n, 1);
+});
+
+test('지역번호가 빠진 번호에 지역번호를 붙인다', () => {
+  assert.equal(withArea('22222222', '서울특별시 가상구'), '02-2222-2222');
+  assert.equal(withArea('222-2222', '경상남도 가상시'), '055-222-2222');
+  assert.equal(withArea('1588-2222', '서울특별시 가상구'), '1588-2222');
+  assert.equal(withArea('031-222-2222', '경기도 가상시'), '031-222-2222');
+  assert.equal(withArea('222-2222', '알 수 없음'), null);
 });
