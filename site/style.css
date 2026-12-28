@@ -1,4 +1,6 @@
-:root{--green:#0B5C4B;--ink:#16241F;--paper:#F4FAF7;--mute:#48605A;--kid:#FFCB52;--pet:#A9DCF2;--red:#C8261A;--line:#9DB5AD;--body:"IBM Plex Sans KR",sans-serif;--round:"Jua","IBM Plex Sans KR",sans-serif}
+:root{--green:#0B5C4B;--ink:#14231E;--paper:#EFF9F3;--card:#fff;--mute:#466059;--line:#B4CDC3;--link:#0B5C4B;--go:#0B5C4B;--go-ink:#fff;--go-edge:#063A2F;--on:#0B6B45;--off:#8A3B2E;--red:#C8261A;--red-text:#C8261A;--kid:#FFCB52;--kid-edge:#DE9F16;--pet:#A3DBF5;--pet-edge:#5AA9CE;--dark:#14231E;--body:"IBM Plex Sans KR",sans-serif;--round:"Jua","IBM Plex Sans KR",sans-serif}
+/* 밤 7시부터 아침 7시까지는 화면도 밤이 된다 */
+:root[data-sky=night]{--ink:#F2FAF6;--paper:#143642;--card:#1D4653;--mute:#BAD2D2;--line:#3F6873;--link:#9BE7C6;--go:#FFCB52;--go-ink:#14231E;--go-edge:#C98D10;--on:#8CEBBB;--off:#FFB9A8;--red-text:#FFB0A2}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
@@ -6,39 +8,42 @@ body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.6 var(--b
 h1,h2,h3,p,ul{margin:0;padding:0;font-weight:400}
 ul{list-style:none}
 b{font-weight:600}
-a{color:var(--green);text-underline-offset:3px}
+a{color:var(--link);text-underline-offset:3px}
 :focus-visible{outline:4px solid var(--red);outline-offset:3px}
 h2:focus{outline:none}
 .skip{position:absolute;left:-999px;background:#fff;padding:12px 16px;z-index:9}
 .skip:focus{left:8px;top:8px}
-.fixture{background:var(--ink);color:#fff;padding:6px 16px;font-size:15px;text-align:center}
+.fixture{background:#14231E;color:#fff;padding:6px 16px;font-size:15px;text-align:center}
 .top,main,footer{width:min(100% - 32px,760px);margin-inline:auto}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:6px 0}
 .top a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);text-decoration:none;font-size:16px}
-.top .brand{font:400 21px/1 var(--round);color:var(--green)}
+.top .brand{font:400 21px/1 var(--round);color:var(--link)}
 main{display:grid;gap:36px;padding-bottom:48px}
 main>*{min-width:0}
 section{display:grid;gap:14px}
 h1{font:400 clamp(28px,7.4vw,42px)/1.25 var(--round)}
 h2{font:400 26px/1.3 var(--round)}
 .note{color:var(--mute);font-size:16px}
-.sos{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;border:3px solid var(--red);background:#fff;padding:10px 10px 10px 16px}
+.sos{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;border:3px solid var(--red);border-radius:20px;background:var(--card);padding:10px 10px 10px 18px}
 .sos p{flex:1 1 180px;line-height:1.4}
-.sos a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--red);color:#fff;font:400 22px/1 var(--round);text-decoration:none}
+.sos a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--red);color:#fff;font:400 22px/1 var(--round);text-decoration:none;border-radius:14px;box-shadow:0 4px 0 #8C140B}
+.sos a:active{transform:translateY(4px);box-shadow:none}
 
 /* 첫 화면: 급한 손으로도 누를 수 있는 큰 버튼 두 개 */
-.two{display:grid;gap:14px}
-.pick{display:grid;grid-template-columns:minmax(110px,38%) 1fr;align-items:center;text-align:left;column-gap:8px;border:0;border-radius:28px;padding:18px 18px 18px 10px;color:var(--ink);cursor:pointer;min-height:158px;font:inherit}
+.two{display:grid;gap:22px;padding-bottom:8px}
+.pick{display:grid;grid-template-columns:minmax(110px,38%) 1fr;align-items:center;text-align:left;column-gap:8px;border:0;border-radius:28px;padding:18px 18px 18px 10px;color:var(--dark);cursor:pointer;min-height:166px;font:inherit;transition:transform .09s,box-shadow .09s;-webkit-tap-highlight-color:transparent}
 .pick svg{grid-row:1/3;width:100%;height:auto}
 .pick b{font:400 clamp(27px,7.6vw,38px)/1.15 var(--round);align-self:end}
 .pick span{align-self:start;font-size:17px}
-.kid{background:var(--kid)}.pet{background:var(--pet)}
-.pick:hover{box-shadow:inset 0 0 0 4px var(--ink)}
-.plain{display:inline-flex;align-items:center;justify-self:start;min-height:46px;padding:0 16px;border:2px solid var(--green);border-radius:14px;background:#fff;color:var(--green);font:600 17px/1 var(--body);text-decoration:none;cursor:pointer}
-.plain:hover{background:var(--green);color:#fff}
+.pick.kid{background:var(--kid);box-shadow:0 8px 0 var(--kid-edge)}.pick.pet{background:var(--pet);box-shadow:0 8px 0 var(--pet-edge)}
+.pick:active{transform:translateY(8px);box-shadow:none!important}
+@media (hover:hover){.pick:hover{transform:translateY(-3px)}}
+.plain{display:inline-flex;align-items:center;justify-self:start;min-height:46px;padding:0 16px;border:2px solid var(--link);border-radius:14px;background:transparent;color:var(--link);font:600 17px/1 var(--body);text-decoration:none;cursor:pointer}
+.plain:hover{background:var(--link);color:var(--paper)}
 .when{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
 .when label{font-weight:600}
-.when input,.when select{font:inherit;min-height:46px;padding:0 10px;border:2px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);max-width:100%}
+.when input,.when select{font:inherit;min-height:46px;padding:0 10px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);max-width:100%;color-scheme:light}
+[data-sky=night] .when input,[data-sky=night] .when select{color-scheme:dark}
 
 /* 병원 */
 .places{display:grid;gap:26px}
@@ -48,17 +53,20 @@ h2{font:400 26px/1.3 var(--round)}
 .place h3{font:400 25px/1.25 var(--round)}
 .km{font:400 23px/1 var(--round);white-space:nowrap}
 .state{font-weight:600}
+.state.on{color:var(--on)}.state.off{color:var(--off)}
+.state.on::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:currentColor;margin-right:8px}
 .addr,.ai{color:var(--mute);font-size:16px}
-.mark{justify-self:start;background:var(--kid);padding:2px 10px;font-size:16px;border-radius:8px}
-.acts{display:flex;gap:10px;margin:6px 0}
+.mark{justify-self:start;color:var(--dark);background:var(--kid);padding:2px 10px;font-size:16px;border-radius:8px}
+.acts{display:flex;gap:10px;margin:8px 0 12px}
 .call,.way{display:inline-flex;align-items:center;justify-content:center;min-height:58px;border-radius:18px;text-decoration:none;font:400 21px/1.15 var(--round);padding:6px 18px}
-.call{flex:1;background:var(--green);color:#fff;gap:10px;flex-wrap:wrap}
+.call{flex:1;background:var(--go);color:var(--go-ink);gap:10px;flex-wrap:wrap;box-shadow:0 6px 0 var(--go-edge);transition:transform .09s,box-shadow .09s}
+.call:active{transform:translateY(6px);box-shadow:none}
 .call span{font:600 17px/1 var(--body)}
-.way{border:3px solid var(--green);background:#fff}
+.way{border:3px solid var(--link);color:var(--link)}
 .big .call{min-height:78px;font-size:26px}
 .ai a,footer a,.prose a{display:inline-flex;align-items:center;min-height:32px;min-width:32px}
 .hours{display:flex;flex-wrap:wrap;gap:0 16px;font-size:16px}
-.hours .off{color:var(--red)}
+.hours .off{color:var(--red-text)}
 .towns{display:flex;flex-wrap:wrap;gap:0 18px}
 .towns a{display:inline-flex;align-items:center;min-height:42px;min-width:36px;font:400 21px/1 var(--round);color:var(--ink);text-decoration:none}
 .towns a:hover{text-decoration:underline}
@@ -66,7 +74,61 @@ h2{font:400 26px/1.3 var(--round)}
 .names li{padding:4px 0}
 .prose{display:grid;gap:10px;max-width:40em}
 .prose h2{margin-top:22px;font-size:23px}
-footer{border-top:3px solid var(--green);padding:18px 0 36px;font-size:15px;color:var(--mute);display:grid;gap:6px}
+footer{border-top:3px solid var(--link);padding:18px 0 36px;font-size:15px;color:var(--mute);display:grid;gap:6px}
 @media (min-width:620px){.two{grid-template-columns:1fr 1fr}.pick{grid-template-columns:1fr;justify-items:center;text-align:center;padding:24px 18px 28px;row-gap:6px}.pick svg{grid-row:auto;width:78%}}
-.fact b{font:400 clamp(38px,11vw,58px)/1.1 var(--round);color:var(--red)}
+.fact b{font:400 clamp(40px,12vw,64px)/1.1 var(--round);color:var(--red-text)}
 .family{font-size:19px;margin-top:-8px}
+
+/* 인사와 하늘 */
+.hello{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+.sky{width:58px;height:58px}
+.moon,[data-sky=night] .sun{display:none}
+[data-sky=night] .moon{display:block}
+
+/* 막내 캐릭터: 아플 때는 시무룩, 병원을 찾으면 웃는다 */
+.pick .art{margin:-6px 0 -18px;align-self:end}
+.glad,.happy .sad,.happy .thermo{display:none}
+.happy .glad{display:block}
+.bob{transform-origin:50% 100%;animation:bob 3.4s ease-in-out infinite}
+.eyes{transform-origin:50% 52%;animation:blink 4.6s infinite}
+.pet .eyes{animation-delay:1.3s}
+.ear{transform-origin:30% 26%;animation:ear 3.4s ease-in-out infinite}
+.ear.r{transform-origin:72% 26%;animation-direction:reverse}
+@keyframes bob{50%{transform:translateY(2px) scaleY(.985)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+@keyframes ear{50%{transform:rotate(4deg)}}
+.found{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:12px}
+#buddy{width:86px;height:72px;display:block}
+#buddy .art{width:100%;height:100%;display:block}
+.seek .art{animation:hop .5s ease-in-out infinite alternate}
+.happy .art{animation:cheer .5s ease-out 1}
+@keyframes hop{to{transform:translateY(-10px) rotate(4deg)}}
+@keyframes cheer{35%{transform:translateY(-14px) scale(1.06)}70%{transform:translateY(0) scale(.97)}}
+
+/* 결과는 위에서부터 차례로 놓인다 */
+#list .place{animation:drop .32s ease-out backwards}
+#list .place:nth-child(2){animation-delay:.06s}#list .place:nth-child(3){animation-delay:.12s}
+@keyframes drop{from{opacity:0;transform:translateY(-10px)}}
+.place.big{background:var(--card);border-radius:28px;padding:20px 18px;margin:0 -8px}
+.place.big+.place{border-top:0;padding-top:4px}
+.big h3{font-size:28px}.big .km{font-size:34px}
+.save{justify-self:start;min-height:42px;padding:0 14px;border:2px dashed var(--line);border-radius:14px;background:transparent;color:var(--ink);font:600 16px/1 var(--body);cursor:pointer}
+.save[aria-pressed=true]{border-style:solid;background:var(--kid);border-color:var(--kid);color:var(--dark)}
+
+/* 막내 이름 */
+.naming summary{cursor:pointer;display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:4px;color:var(--link)}
+.naming summary::-webkit-details-marker{display:none}
+.naming form{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end;padding:8px 0}
+.naming label{display:grid;gap:4px;font-weight:600;min-width:0}
+.naming input{font:400 18px/1.4 var(--body);width:100%;min-height:50px;padding:0 12px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink)}
+.naming input::placeholder{color:var(--mute);opacity:1}
+
+/* 점 하나가 병원 한 곳 */
+.lights{width:100%;max-width:560px;height:auto}
+.lights path{fill:none;stroke-linecap:round}
+.offs{stroke:var(--line);stroke-width:5}
+.ons{stroke:#F0A500;stroke-width:9;animation:glow 2.6s ease-in-out infinite}
+[data-sky=night] .ons{stroke:var(--kid)}
+@keyframes glow{50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+h1,h2{text-wrap:balance}

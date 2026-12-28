@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseRange, status, clock, kst, dayIndex } from '../src/hours.mjs';
 import { distance, cellsAround, cellOf, kmText } from '../src/geo.mjs';
+import { lights } from '../src/pages.mjs';
 import { match, core, isAllDay, isKidClinic, isOtherField } from '../src/names.mjs';
 
 const at = (s) => new Date(`${s}+09:00`);
@@ -79,4 +80,11 @@ test('이름부터 소아과인 곳과 다른 과를 가려낸다', () => {
   assert.equal(isOtherField('가상정형외과의원'), true);
   assert.equal(isOtherField('가상소아한의원'), false);
   assert.equal(isOtherField('가상가정의학과의원'), false);
+});
+
+test('점 그림의 켜진 점과 꺼진 점 수가 실제 숫자와 같다', () => {
+  for (const [all, night] of [[858, 34], [2, 1], [1200, 0]]) {
+    const [off, on] = [...lights({ all, night }).matchAll(/ d="([^"]*)"/g)].map((m) => (m[1].match(/M/g) ?? []).length);
+    assert.deepEqual([off, on], [all - night, night]);
+  }
 });

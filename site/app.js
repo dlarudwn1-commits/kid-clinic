@@ -7,6 +7,28 @@ const NAME = { kid: '소아과', pet: '동물병원' };
 let state = null; // {kind, me, places, shown, date|null}
 let info = null;
 
+// 막내 이름과 단골 병원은 이 기기에만 저장한다.
+const keep = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* 저장을 막아 둔 브라우저 */ } };
+const kept = (key, empty) => { try { return JSON.parse(localStorage.getItem(key)) ?? empty; } catch { return empty; } };
+let names = kept('names', {});
+let mine = kept('mine', []);
+const isMine = (p) => mine.some((m) => m.id === p.id);
+
+/** 받침이 있으면 '민준이가', 없으면 '콩이가' */
+function subject(name) {
+  const code = name.charCodeAt(name.length - 1) - 0xac00;
+  return code >= 0 && code < 11172 && code % 28 ? `${name}이가` : `${name}가`;
+}
+
+function drawNames() {
+  for (const [kind, base] of [['kid', '아이가'], ['pet', '반려동물이']]) document.querySelector(`.pick.${kind} b`).textContent = `${names[kind] ? subject(names[kind]) : base} 아파요`;
+}
+
+function drawMine() {
+  $('mine').hidden = !mine.length || !$('result').hidden;
+  $('mine-list').innerHTML = mine.map((p) => placeCard(p, { date: new Date(), saved: true })).join('');
+}
+
 const load = async (path) => {
   const res = await fetch(path);
   if (!res.ok) throw new Error(res.status);
@@ -21,7 +43,7 @@ function locate() {
 }
 
 function show(title, said = '') {
-  $('start').hidden = true; $('towns').hidden = true; if ($('fact')) $('fact').hidden = true; $('result').hidden = false;
+  $('start').hidden = true; $('towns').hidden = true; if ($('fact')) $('fact').hidden = true; $('result').hidden = false; $('mine').hidden = true;
   $('result-title').textContent = title; $('said').textContent = said;
 }
 
@@ -38,6 +60,8 @@ async function askTown(kind, chosen = '') {
 }
 
 async function find(kind, at = null) {
+  navigator.vibrate?.(12);
+  $('buddy').innerHTML = document.querySelector(`.pick.${kind} svg`).outerHTML; $('buddy').className = 'seek';
   reset(); $('sos').hidden = kind === 'pet';
   show(`가까운 ${NAME[kind]}${kind === 'kid' ? '를' : '을'} 찾는 중입니다`, at ? '' : '위치를 물으면 허용을 눌러 주세요.');
   if (at) await askTown(kind, at[0]);
@@ -50,7 +74,7 @@ async function find(kind, at = null) {
     }
     if (me && !inKorea(me)) { me = null; show('국내에서만 찾을 수 있습니다', '동네를 골라 주세요.'); }
   }
-  if (!me) { await askTown(kind); return; }
+  if (!me) { $('buddy').className = ''; await askTown(kind); return; }
   state = { kind, me, ring: 0, places: [], shown: 3, date: null };
   await refresh();
 }
@@ -98,7 +122,7 @@ async function refresh() {
     if (state === mine) draw();
   } catch {
     if (state !== mine) return;
-    info = null; reset();
+    info = null; reset(); $('buddy').className = '';
     show('병원 자료를 불러오지 못했습니다', '인터넷 연결을 확인하고 다시 눌러 주세요. 급하면 119에 전화해 문 연 병원을 물어볼 수 있습니다.');
     $('back').focus();
   }
@@ -118,23 +142,51 @@ function draw() {
   } else {
     show(open.length ? '24시로 표시된 가까운 동물병원' : '가까운 동물병원', '동물병원은 여는 시간 공공자료가 없습니다. 꼭 전화로 확인하세요.');
   }
-  $('list').innerHTML = list.slice(0, shown).map((p, i) => placeCard(p, { date, km: p.km, week: info.week, big: i === 0 })).join('');
+  $('list').innerHTML = list.slice(0, shown).map((p, i) => placeCard(p, { date, km: p.km, week: info.week, big: i === 0, saved: isMine(p) })).join('');
+  $('buddy').className = open.length ? 'happy' : '';
   $('egen').hidden = kind === 'pet' || (open.length > 0 && open[0].km <= 20);
   $('more').hidden = list.length <= shown;
   $('when').hidden = kind !== 'kid'; $('now').hidden = !state.date;
   $('near').hidden = !near.length;
-  $('near-list').innerHTML = near.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
+  $('near-list').innerHTML = near.map((p) => placeCard(p, { date, km: p.km, week: info.week, saved: isMine(p) })).join('');
   const closed = kind === 'kid' ? places.filter((p) => p.ai && p.km <= 15 && !isOpen(p, date) && p.hours.some(Boolean)).slice(0, 5) : [];
   $('closed').hidden = !closed.length;
   $('closed-list').innerHTML = closed.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
 }
 
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
-$('back').addEventListener('click', () => { reset(); $('sos').hidden = false; state = null; $('result').hidden = true; $('start').hidden = false; $('towns').hidden = false; if ($('fact')) $('fact').hidden = false; scrollTo(0, 0); });
+$('back').addEventListener('click', () => { reset(); $('sos').hidden = false; state = null; $('result').hidden = true; $('start').hidden = false; $('towns').hidden = false; if ($('fact')) $('fact').hidden = false; drawMine(); scrollTo(0, 0); });
 $('town-pick').addEventListener('change', () => { const t = info.towns.find(([n]) => n === $('town-pick').value); if (t) find($('town').dataset.kind, t); });
 $('more').addEventListener('click', () => { state.shown += 5; draw(); });
 $('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; refresh(); });
 $('now').addEventListener('click', () => { $('time').value = ''; state.date = null; refresh(); });
+
+document.addEventListener('click', (e) => {
+  const btn = e.target.closest?.('.save');
+  if (!btn) return;
+  const { id } = btn.closest('.place').dataset;
+  const p = state?.places.find((x) => x.id === id) ?? mine.find((x) => x.id === id);
+  const { km, ...place } = p;
+  mine = isMine(p) ? mine.filter((m) => m.id !== id) : [place, ...mine].slice(0, 5);
+  keep('mine', mine); navigator.vibrate?.(12);
+  if ($('result').hidden) { drawMine(); return; }
+  for (const b of document.querySelectorAll('#result .save')) { const on = mine.some((m) => m.id === b.closest('.place').dataset.id); b.setAttribute('aria-pressed', on); b.textContent = on ? '단골에서 빼기' : '단골로 저장'; }
+});
+$('naming').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const f = e.target.elements;
+  names = { kid: f.kid.value.trim(), pet: f.pet.value.trim() };
+  keep('names', names); drawNames(); e.target.closest('details').open = false; scrollTo({ top: 0, behavior: 'smooth' });
+});
+$('naming').elements.kid.value = names.kid ?? ''; $('naming').elements.pet.value = names.pet ?? '';
+drawNames(); drawMine();
+// 저장해 둔 병원의 진료 시간과 번호를 새 자료로 바꾼다.
+if (mine.length) {
+  Promise.all(mine.map(async (m) => {
+    const row = (await load(`data/${m.kind}/${cellsAround(m, 0)[0]}.json`)).find((r) => r[0] === m.id);
+    return row ? toPlace(m.kind, row) : m;
+  })).then((fresh) => { mine = fresh; keep('mine', mine); drawMine(); }).catch(() => {});
+}
 
 // 홈 화면 바로가기에서 열면 바로 찾는다.
 const asked = new URLSearchParams(location.search).get('find');
