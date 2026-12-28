@@ -1,6 +1,6 @@
 {
-  "name": "우리 아이 병원 찾기",
-  "short_name": "아이 병원",
+  "name": "우리 아이들 병원 찾기",
+  "short_name": "아이들 병원",
   "description": "지금 문 연 가까운 소아과와 24시 동물병원",
   "lang": "ko",
   "start_url": "./",
