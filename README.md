@@ -60,7 +60,7 @@ GenRank.com 응답에는 같은 질문에 AI마다 어떤 병원을 말했는지
 
 ## 움직이는 방식
 
-매주 월요일 12:17(한국 시각)에 GitHub Actions([weekly.yml](.github/workflows/weekly.yml)의 `schedule`)가 병원 자료를 받아 저장하고 정적 화면을 만듭니다. GenRank 자료는 Secrets에 `GENRANK_API_KEY`가 있으면 함께 받고, 없으면 `npm run fetch:ai`로 받아 커밋합니다. 어느 쪽이든 받지 못한 주에는 마지막으로 저장한 자료를 쓰고 측정 주를 화면에 적습니다. 이용자가 앱을 열 때는 외부 API를 부르지 않으므로 API가 멈춰도 마지막 자료로 열립니다. 병원 자료는 지역 칸으로 나눠 내 둘레만 내려받습니다.
+매주 월요일 12:17(한국 시각)에 GitHub Actions([weekly.yml](.github/workflows/weekly.yml)의 `schedule`)가 GenRank.com의 새 주 측정과 병원 자료를 받아 `data/`에 저장하고 정적 화면을 다시 만들어 배포합니다. 그 주 자료를 이미 받았으면 다시 부르지 않고, 월요일에 새 측정이 없었으면 화요일에 한 번 더 받습니다. 받지 못한 주에는 마지막으로 저장한 자료를 쓰고 측정 주를 화면에 적습니다. 이용자가 앱을 열 때는 외부 API를 부르지 않으므로 API가 멈춰도 마지막 자료로 열립니다. 병원 자료는 지역 칸으로 나눠 내 둘레만 내려받습니다.
 
 쓴 GenRank.com API 경로(바탕 주소 `https://www.genrank.com/api/v2`):
 
