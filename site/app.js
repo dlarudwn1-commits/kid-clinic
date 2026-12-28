@@ -1,7 +1,7 @@
 import { cellsAround, distance, inKorea, kmText } from './lib/geo.js';
 import { status, nextHoliday } from './lib/hours.js';
 import { toPlace, placeCard, esc } from './lib/view.js';
-import { sheetRows, sheetSource, verdict, legend } from './lib/sheet.js';
+import { startCard } from './card.js';
 
 const $ = (id) => document.getElementById(id);
 const NAME = { kid: '소아과', pet: '동물병원' };
@@ -44,12 +44,12 @@ function locate() {
 }
 
 function show(title, said = '') {
-  delete document.body.dataset.mine; $('start').hidden = true; for (const id of ['fact', 'exam']) if ($(id)) $(id).hidden = true; $('result').hidden = false;
+  delete document.body.dataset.mine; $('start').hidden = true; for (const id of ['fact', 'exam', 'card', 'extra']) if ($(id)) $(id).hidden = true; $('result').hidden = false;
   $('result-title').textContent = title; $('said').textContent = said;
 }
 
 function reset() {
-  for (const id of ['when', 'more', 'near', 'closed', 'egen', 'town', 'sheet']) $(id).hidden = true;
+  for (const id of ['when', 'more', 'near', 'closed', 'egen', 'town']) $(id).hidden = true;
   $('list').replaceChildren(); $('near-list').replaceChildren(); $('closed-list').replaceChildren(); $('time').value = ''; $('now').hidden = true;
 }
 
@@ -126,47 +126,12 @@ async function refresh() {
       if (mine.places.filter((p) => p.km <= 20 && main(p) && isOpen(p, date)).length >= 3) break;
     }
     if (state === mine) draw();
-    if (mine.sheet === undefined) await getSheet(mine);
   } catch {
     if (state !== mine) return;
     info = null; reset(); $('buddy').className = '';
     show('병원 자료를 불러오지 못했습니다', '인터넷 연결을 확인하고 다시 눌러 주세요. 급하면 119에 전화해 문 연 병원을 물어볼 수 있습니다.');
     $('back').focus();
   }
-}
-
-/** 답안을 받지 못했거나 재지 않는 동네면 그렇다고 알린다. */
-async function getSheet(mine) {
-  mine.sheet = await sheetNear(mine.kind, mine.me).catch(() => 'failed');
-  if (state === mine) drawSheet();
-}
-
-/** 25km 안에서 가장 가까운 동네의 AI 답안 */
-async function sheetNear(kind, me) {
-  const [best] = info.sheets[kind].map(([slug, lat, lon]) => [slug, distance(me, { lat, lon })]).sort((a, b) => a[1] - b[1]);
-  return best && best[1] <= 25 ? { ...await load(`data/sheet/${kind}-${best[0]}.json`), km: best[1] } : null;
-}
-
-function drawSheet() {
-  const s = state.sheet;
-  const ok = Boolean(s?.by?.length);
-  $('sheet').hidden = false;
-  for (const id of ['sheet-far', 'sheet-legend', 'sheet-rows', 'sheet-more', 'sheet-source']) $(id).hidden = !ok;
-  $('sheet-again').hidden = s !== 'failed';
-  if (!ok) {
-    $('sheet-title').textContent = s === 'failed' ? 'AI 답안을 불러오지 못했습니다' : '이 동네는 AI 답안이 없습니다';
-    $('sheet-verdict').textContent = s === 'failed' ? '병원 찾기는 그대로 쓸 수 있습니다.' : 'GenRank.com이 아직 재지 않는 동네입니다. 병원 찾기는 공공자료로 그대로 쓸 수 있습니다.';
-    return;
-  }
-  const date = state.date ?? new Date();
-  $('sheet-title').textContent = `AI에게 “${s.question}”라고 물었다면`;
-  $('sheet-verdict').textContent = verdict(s, date);
-  $('sheet-far').hidden = s.km <= 8;
-  $('sheet-far').textContent = `내 위치에서 약 ${Math.round(s.km)}km 떨어진 동네의 답안입니다. 더 가까운 동네는 GenRank.com이 아직 재지 않습니다.`;
-  $('sheet-legend').innerHTML = legend(s.kind);
-  $('sheet-rows').innerHTML = sheetRows(s, date, { models: info.models });
-  $('sheet-link').href = `${s.kind}/${s.slug}/`;
-  $('sheet-source').innerHTML = sheetSource(s);
 }
 
 function draw() {
@@ -193,7 +158,6 @@ function draw() {
   const closed = kind === 'kid' ? places.filter((p) => p.ai && p.km <= 15 && !isOpen(p, date) && p.hours.some(Boolean)).slice(0, 5) : [];
   $('closed').hidden = !closed.length;
   $('closed-list').innerHTML = closed.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
-  if (state.sheet !== undefined) drawSheet();
   // AI에게 물어본 동네의 병원만 센다. 묻지 않은 동네의 병원을 'AI가 말하지 않은 곳'이라고 하지 않는다.
   const asked = list.slice(0, shown).filter((p) => p.ai || p.unsaid);
   if (asked.length) $('said').textContent += ` 아래에서 AI 답과 맞춰 본 ${asked.length}곳 가운데 AI가 말한 곳은 ${asked.filter((p) => p.ai).length}곳입니다.`;
@@ -202,7 +166,7 @@ function draw() {
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
 function home() {
   reset(); state = null; document.body.toggleAttribute('data-mine', mine.length > 0);
-  $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; for (const id of ['fact', 'exam']) if ($(id)) $(id).hidden = false;
+  $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; for (const id of ['fact', 'exam', 'card', 'extra']) if ($(id)) $(id).hidden = false;
 }
 
 /** 아래 탭으로 화면을 바꾼다. 스크립트가 없으면 모두 이어서 보인다. */
@@ -224,8 +188,6 @@ $('tabs').addEventListener('click', (e) => {
 addEventListener('popstate', () => tab('home'));
 $('back').addEventListener('click', () => { if (history.state?.result) history.back(); else tab('home'); });
 $('town-pick').addEventListener('change', () => { const t = info.towns.find(([n]) => n === $('town-pick').value); if (t) find($('town').dataset.kind, t); });
-$('exam-pick')?.addEventListener('change', (e) => { if (e.target.value) location.href = e.target.value; });
-$('sheet-again').addEventListener('click', () => { if (state) getSheet(state); });
 $('more').addEventListener('click', () => { state.shown += 5; draw(); });
 $('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; refresh(); });
 $('now').addEventListener('click', () => { $('time').value = ''; state.date = null; refresh(); });
@@ -246,7 +208,7 @@ $('naming').addEventListener('submit', (e) => {
   e.preventDefault();
   const f = e.target.elements;
   names = { kid: f.kid.value.trim(), pet: f.pet.value.trim() };
-  keep('names', names); drawNames(); e.target.closest('details').open = false; scrollTo({ top: 0, behavior: 'smooth' });
+  keep('names', names); drawNames(); document.dispatchEvent(new Event('names')); e.target.closest('details').open = false; scrollTo({ top: 0, behavior: 'smooth' });
 });
 $('naming').elements.kid.value = names.kid ?? ''; $('naming').elements.pet.value = names.pet ?? '';
 drawNames(); drawMine(); document.body.toggleAttribute('data-mine', mine.length > 0);
@@ -265,6 +227,8 @@ if (mine.length) {
     return row ? toPlace(m.kind, row) : m;
   })).then((fresh) => { mine = fresh; keep('mine', mine); drawMine(); }).catch(() => {});
 }
+
+startCard({ info: async () => (info ??= await load('data/info.json')), places: (kind, me) => placesAround(kind, me, 1), locate, names: () => names });
 
 // 홈 화면 바로가기에서 열면 바로 찾는다.
 const asked = new URLSearchParams(location.search).get('find');

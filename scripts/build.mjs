@@ -5,11 +5,12 @@ import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { parseArgs } from 'node:util';
 import { Resvg } from '@resvg/resvg-js';
-import { cellOf } from '../src/geo.mjs';
+import { cellOf, distance } from '../src/geo.mjs';
 import { match, isAllDay, isOtherField } from '../src/names.mjs';
 import { withArea } from '../src/public.mjs';
 import { ancestry, inRegion, placeWords } from '../src/regions.mjs';
 import { toPlace, clinicPath } from '../src/view.mjs';
+import { makeCard } from '../src/card.mjs';
 import { score, weekTable } from '../src/sheet.mjs';
 import { homePage, regionPage, clinicPage, kindPage, aboutPage, notFoundPage } from '../src/pages.mjs';
 import { ogImage } from './og.mjs';
@@ -77,8 +78,13 @@ for (const [kind, question, near] of asked) for (const { row } of near) if (!row
 const mid = (xs) => xs.sort((a, b) => a - b)[Math.floor(xs.length / 2)];
 const towns = [...Map.groupBy(regions, (r) => r.name)].map(([name, rs]) => {
   const ps = rs.flatMap((r) => r.items.flatMap((x) => (x.places.length === 1 ? x.places : [])));
-  return ps.length ? [name, mid(ps.map((p) => p.lat)), mid(ps.map((p) => p.lon))] : null;
+  const asked = rs.find((r) => r.kind === 'kid');
+  return ps.length ? [name, mid(ps.map((p) => p.lat)), mid(ps.map((p) => p.lon)), asked ? [asked.question, asked.slug] : null] : null;
 }).filter(Boolean).sort((a, b) => a[0].localeCompare(b[0], 'ko'));
+// 동네마다 응급표 한 장
+const around = (kind, me) => rows[kind].map((row) => [row, distance(me, { lat: row[3], lon: row[4] })]).filter(([, km]) => km <= 20).sort((a, b) => a[1] - b[1]).map(([row, km]) => ({ ...toPlace(kind, row), km }));
+const cards = new Map(towns.map(([name, lat, lon, ask]) => [name, { ask, card: makeCard(around('kid', { lat, lon }), around('pet', { lat, lon })) }]));
+const homeTown = cards.has('분당') ? '분당' : towns[0]?.[0];
 regions.sort((a, b) => a.name.localeCompare(b.name, 'ko'));
 // AI가 말한 소아과 가운데 일요일 저녁 8시에도 여는 곳
 const said = rows.kid.filter((r) => r[8]);
@@ -94,12 +100,12 @@ const exam = [...heard].map(([m, seen]) => ({ ai: m, all: seen.size, open: [...s
 // 일요일 저녁 8시에, AI가 말한 소아과 가운데 여는 곳이 하나도 없는 동네
 const kidRegions = regions.filter((r) => r.kind === 'kid' && r.sheet.by.length);
 const shut = kidRegions.map((r) => ({ slug: r.slug, name: r.name, ...score(r.sheet, sundayNight).total, week: weekTable(r.sheet) })).filter((r) => r.all && !r.open);
-const ctx = { siteUrl, fact, exam, shut, asked: kidRegions.length, models: ai.models ?? {}, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
+const ctx = { siteUrl, cards, homeTown, fact, exam, shut, asked: kidRegions.length, models: ai.models ?? {}, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
 
 await rm(args.out, { recursive: true, force: true });
-for (const d of ['', 'lib', 'og', 'fonts', 'data/kid', 'data/pet', 'data/sheet']) await mkdir(join(args.out, d), { recursive: true });
+for (const d of ['', 'lib', 'og', 'fonts', 'data/kid', 'data/pet']) await mkdir(join(args.out, d), { recursive: true });
 await cp('site', args.out, { recursive: true });
-for (const f of ['geo', 'hours', 'names', 'view', 'sheet']) await writeFile(join(args.out, 'lib', `${f}.js`), (await readFile(`src/${f}.mjs`, 'utf8')).replace(/(from '\.\/\w+)\.mjs'/g, "$1.js'"));
+for (const f of ['geo', 'hours', 'names', 'view', 'sheet', 'card']) await writeFile(join(args.out, 'lib', `${f}.js`), (await readFile(`src/${f}.mjs`, 'utf8')).replace(/(from '\.\/\w+)\.mjs'/g, "$1.js'"));
 
 const cells = {};
 for (const kind of ['kid', 'pet']) {
@@ -107,11 +113,7 @@ for (const kind of ['kid', 'pet']) {
   for (const [c, list] of groups) await writeFile(join(args.out, 'data', kind, `${c}.json`), JSON.stringify(list));
   cells[kind] = [...groups.keys()].sort();
 }
-await writeFile(join(args.out, 'data', 'info.json'), JSON.stringify({ week: ai.week, models: ctx.models, cells, towns, sheets: Object.fromEntries(['kid', 'pet'].map((kind) => [kind, regions.filter((r) => r.kind === kind).flatMap((r) => {
-  const ps = r.items.flatMap((x) => (x.places.length === 1 ? x.places : []));
-  return ps.length ? [[r.slug, mid(ps.map((p) => p.lat)), mid(ps.map((p) => p.lon))]] : [];
-})])) }));
-for (const r of regions) await writeFile(join(args.out, 'data', 'sheet', `${r.kind}-${r.slug}.json`), JSON.stringify(r.sheet));
+await writeFile(join(args.out, 'data', 'info.json'), JSON.stringify({ week: ai.week, cells, towns }));
 
 const pages = [['', homePage(ctx)], ['about/', aboutPage(ctx)], ...['kid', 'pet'].map((k) => [`${k}/`, kindPage(ctx, k)]), ...regions.map((r) => [`${r.kind}/${r.slug}/`, regionPage(ctx, r)]), ...[...clinics.values()].map((c) => [c.dir, clinicPage(ctx, { ...c, p: toPlace(c.kind, c.row) }), c.path])];
 for (const [path, html] of pages) {
@@ -122,7 +124,7 @@ await writeFile(join(args.out, '404.html'), notFoundPage(ctx));
 await writeFile(join(args.out, '.nojekyll'), '');
 
 const note = '출처: GenRank.com, 국립중앙의료원, 행정안전부';
-await writeFile(join(args.out, 'og', 'home.png'), await ogImage({ lines: ['아야어여', '아야! 아플 땐 어여'], note }));
+await writeFile(join(args.out, 'og', 'home.png'), await ogImage({ lines: ['아야어여', '냉장고에 붙이는 응급표'], note }));
 for (const r of regions) await writeFile(join(args.out, 'og', `${r.kind}-${r.slug}.png`), await ogImage({ lines: r.kind === 'kid' ? [`${r.name} 소아과,`, '일요일에도 여나요?'] : [`${r.name} 동물병원,`, '밤에도 여나요?'], note, pet: r.kind === 'pet' }));
 const icon = await readFile('site/icon.svg', 'utf8');
 for (const s of [192, 512]) await writeFile(join(args.out, `icon-${s}.png`), new Resvg(icon, { fitTo: { mode: 'width', value: s } }).render().asPng());
@@ -141,7 +143,7 @@ await writeFile(join(args.out, 'fonts.css'), fontCss);
 
 // 앱 틀이 바뀌면 저장해 둔 것을 새로 받게 한다.
 const hash = createHash('sha256');
-for (const f of ['index.html', 'app.js', 'style.css', 'fonts.css', 'lib/view.js', 'lib/hours.js', 'lib/geo.js', 'lib/names.js', 'lib/sheet.js']) hash.update(await readFile(join(args.out, f)));
+for (const f of ['index.html', 'app.js', 'style.css', 'fonts.css', 'lib/view.js', 'lib/hours.js', 'lib/geo.js', 'lib/names.js', 'lib/sheet.js', 'lib/card.js', 'card.js']) hash.update(await readFile(join(args.out, f)));
 await writeFile(join(args.out, 'sw.js'), (await readFile('site/sw.js', 'utf8')).replace('__VERSION__', hash.digest('hex').slice(0, 10)));
 
 if (siteUrl && !ctx.fixture) {

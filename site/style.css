@@ -140,7 +140,7 @@ h1,h2{text-wrap:balance}
 
 /* 앱 화면: 아래 탭 */
 body[data-tab]{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
-body[data-tab=home]:not([data-mine]) #mine,body[data-tab=home] #towns,body[data-tab=mine] :is(#start,#result,#exam,#fact,#towns,#sos,#install,#install-ios),body[data-tab=towns] :is(#start,#result,#exam,#fact,#mine,#sos,#install,#install-ios){display:none!important}
+body[data-tab=home]:not([data-mine]) #mine,body[data-tab=home] #towns,body[data-tab=mine] :is(#start,#result,#card,#extra,#exam,#fact,#towns,#sos,#install,#install-ios),body[data-tab=towns] :is(#start,#result,#card,#extra,#exam,#fact,#mine,#sos,#install,#install-ios){display:none!important}
 body[data-tab] main>section{animation:page .22s ease-out}
 @keyframes page{from{opacity:.2;transform:translateY(8px)}}
 .tabs{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(100% - 32px,420px);display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:6px;border-radius:26px;background:var(--dark);z-index:5}
@@ -197,3 +197,34 @@ body[data-tab] main>section{animation:page .22s ease-out}
 [data-sky=night] .hours .z{background:#071A21}
 .hours button[aria-pressed=true]{outline:4px solid var(--pen);outline-offset:-1px}
 .board .src{margin-left:auto;font-size:15px;color:var(--link);min-width:40px;justify-content:center}
+
+/* 냉장고에 붙인 응급표. 종이는 밤 화면에서도 종이색이다 */
+.fridge{position:relative;background:#8CCFC0;border-radius:34px;padding:34px 14px 26px 40px;box-shadow:inset 0 -10px 0 #6DB5A5}
+.fridge::before{content:"";position:absolute;left:13px;top:64px;width:12px;height:min(210px,40%);border-radius:6px;background:#F4FAF7;box-shadow:0 4px 0 #4F9A8A}
+.paper{position:relative;background:#FFFDF6;color:#14231E;border-radius:4px;padding:34px 16px 18px;transform:rotate(-.7deg);box-shadow:0 5px 0 #5FA897}
+.magnet{position:absolute;top:-22px;width:52px;height:52px;border-radius:50%;overflow:hidden;border:4px solid #fff;background:#FFCB52}
+.magnet svg{width:100%;height:100%;display:block}
+.m1{left:18px}.m2{right:18px;background:#A3DBF5}
+.sheet-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;font:400 19px/1.3 var(--round);color:#0B5C4B}
+.sheet-title b{font-weight:400;font-size:30px;color:#14231E}
+#card-rows{margin-top:8px}
+.slot{display:grid;gap:3px 14px;padding:11px 0;border-top:2px dashed #C9D8CF}
+.slot h3{display:flex;flex-wrap:wrap;gap:5px;font:400 18px/1.2 var(--round)}.slot h3 span{background:#FFE7AE;border-radius:9px;padding:5px 10px;text-align:center;word-break:keep-all}
+.slot.pet h3 span{background:#CBEBFA}
+.go b{font:400 21px/1.25 var(--round)}.go span{color:#466059;white-space:nowrap}
+.go.none{color:#8A3B2E;font-weight:600}
+.do{display:flex;flex-wrap:wrap;gap:6px 8px}
+.do a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:11px;font:400 18px/1 var(--round);text-decoration:none}
+.tel{background:#0B5C4B;color:#fff}.route{color:#0B5C4B;box-shadow:inset 0 0 0 2px #0B5C4B}
+.from{font-size:15px;color:#466059}.from a{color:#466059;display:inline-flex;align-items:center;min-height:32px}
+.alarm{border-top:2px dashed #C9D8CF;padding-top:12px;font:400 20px/1.35 var(--round);color:#C8261A;text-align:center}
+.alarm a{color:#C8261A;display:inline-flex;align-items:center;min-height:32px;min-width:36px}
+.fill{min-height:56px;padding:0 20px;border:0;border-radius:18px;background:var(--go);color:var(--go-ink);font:400 20px/1 var(--round);cursor:pointer;box-shadow:0 5px 0 var(--go-edge)}
+.fill:active{transform:translateY(5px);box-shadow:none}
+#card-tools{display:grid;gap:12px}
+.who-said summary{cursor:pointer;display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--link);text-decoration:underline;text-underline-offset:4px}
+@media (min-width:620px){.fridge{padding:44px 40px 40px 74px}.fridge::before{left:26px;width:16px;height:260px}.paper{padding:40px 34px 24px}.slot{grid-template-columns:172px 1fr;padding:14px 0}.slot h3{grid-row:1/4;display:grid;align-content:start;font-size:20px}.slot h3 span{padding:9px 8px}}
+@media print{body.print-card :is(.skip,.top,footer,.tabs,main>:not(#card),#card>:not(.fridge),.route,.from){display:none!important}body.print-card .fridge{background:none;box-shadow:none;padding:0}body.print-card .fridge::before,body.print-card .magnet{display:none}body.print-card .paper{transform:none;box-shadow:none}body.print-card .tel{background:none;color:#C8261A;font-size:26px;padding:0}body.print-card .slot{padding:16px 0;break-inside:avoid}body.print-card{padding:0!important;background:#fff}body.print-card .slot{grid-template-columns:190px 1fr}body.print-card .slot h3{grid-row:1/4;display:grid;align-content:start;font-size:22px}}
+/* 휴대폰에서는 두 버튼을 나란히 두어 응급표가 첫 화면에 걸쳐 보이게 한다 */
+@media (max-width:619px){.two{grid-template-columns:1fr 1fr;gap:12px}.pick{grid-template-columns:1fr;justify-items:center;text-align:center;align-content:start;padding:12px 8px 14px;row-gap:4px}.pick svg{grid-row:auto;width:64%;max-width:120px}.pick .art{margin:0 0 -2px}.pick b{font-size:24px}.pick span{font-size:16px;line-height:1.35}.fridge{padding-left:34px}}
+.tel{white-space:nowrap}

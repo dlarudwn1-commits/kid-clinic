@@ -11,6 +11,9 @@ const leaf = (kind) => (kind === 'pet' ? 'services-pets-vets' : 'services-health
 export const genrankCategory = (kind) => `https://www.genrank.com/ko-kr/c/${leaf(kind)}`;
 export const genrankQuestion = (kind, region) => `https://www.genrank.com/ko-kr/q/${leaf(kind)}--${encodeURIComponent(region)}`;
 export const clinicPath = (kind, slug) => `${kind}/clinic/${encodeURIComponent(slug)}/`;
+const pin = (p) => `${encodeURIComponent(p.name.replace(/[,/]/g, ' '))},${p.lat},${p.lon}`;
+export const mapTo = (p) => `https://map.kakao.com/link/to/${pin(p)}`;
+export const mapAt = (p) => `https://map.kakao.com/link/map/${pin(p)}`;
 export const newTab = 'target="_blank" rel="noopener"';
 
 export function toPlace(kind, row) {
@@ -32,13 +35,13 @@ export function stateText(p, date) {
 }
 
 export function placeCard(p, { date, km = null, week = null, big = false, saved = null }) {
-  const map = `https://map.kakao.com/link/map/${encodeURIComponent(p.name.replace(/[,/]/g, ' '))},${p.lat},${p.lon}`;
+  const map = p.tel ? mapTo(p) : mapAt(p);
   return `<li class="place${big ? ' big' : ''}" data-id="${esc(p.id)}">
 <div class="head"><h3>${esc(p.name)}</h3>${km == null ? '' : `<span class="km">${kmText(km)}</span>`}</div>
 <p class="state${p.kind === 'kid' ? (status(p.hours, date).open ? ' on' : ' off') : p.allDay ? ' on' : ''}">${esc(stateText(p, date))}</p>
 ${p.moon ? '<p class="mark">달빛어린이병원: 밤과 휴일에 아이를 진료하도록 지정된 곳</p>' : ''}
 <p class="addr">${esc(p.addr)}</p>
-<p class="acts">${p.tel ? `<a class="call" href="tel:${esc(p.tel)}">전화하기 <span>${esc(p.tel)}</span></a>` : ''}<a class="way" href="${esc(map)}" ${newTab}>${p.tel ? '지도' : '지도에서 전화번호 보기'}</a></p>
+<p class="acts">${p.tel ? `<a class="call" href="tel:${esc(p.tel)}">전화하기 <span>${esc(p.tel)}</span></a>` : ''}<a class="way" href="${esc(map)}" ${newTab}>${p.tel ? '길찾기' : '지도에서 전화번호 보기'}</a></p>
 ${saved == null ? '' : `<button type="button" class="save" aria-pressed="${saved}">${saved ? '단골에서 빼기' : '단골로 저장'}</button>`}
 ${p.ai ? `<p class="ai">이 동네를 물었을 때 AI ${p.ai[2]}곳 중 ${p.ai[1]}곳이 말한 병원. 출처: <a href="${esc(genrankUrl(p.ai[0]))}" ${newTab}>GenRank.com의 이 병원 페이지</a>${week ? `, ${dateText(week)} 주` : ''}</p>` : p.unsaid ? `<p class="ai"><b>AI 답에 없던 병원.</b> “${esc(p.unsaid[0])}”라고 물은 AI 답에서 이 이름을 찾지 못했습니다. 출처: <a href="${esc(genrankQuestion(p.kind, p.unsaid[1]))}" ${newTab}>GenRank.com의 이 질문 페이지</a>${week ? `, ${dateText(week)} 주` : ''}</p>` : ''}
 </li>`;
