@@ -1,6 +1,7 @@
 import { cellsAround, distance, inKorea, kmText } from './lib/geo.js';
 import { status } from './lib/hours.js';
 import { toPlace, placeCard, esc } from './lib/view.js';
+import { sheetRows, sheetSource, verdict, legend } from './lib/sheet.js';
 
 const $ = (id) => document.getElementById(id);
 const NAME = { kid: '소아과', pet: '동물병원' };
@@ -43,12 +44,12 @@ function locate() {
 }
 
 function show(title, said = '') {
-  $('start').hidden = true; if ($('fact')) $('fact').hidden = true; $('result').hidden = false;
+  $('start').hidden = true; for (const id of ['fact', 'exam']) if ($(id)) $(id).hidden = true; $('result').hidden = false;
   $('result-title').textContent = title; $('said').textContent = said;
 }
 
 function reset() {
-  for (const id of ['when', 'more', 'near', 'closed', 'egen', 'town']) $(id).hidden = true;
+  for (const id of ['when', 'more', 'near', 'closed', 'egen', 'town', 'sheet']) $(id).hidden = true;
   $('list').replaceChildren(); $('near-list').replaceChildren(); $('closed-list').replaceChildren(); $('time').value = ''; $('now').hidden = true;
 }
 
@@ -77,7 +78,9 @@ async function find(kind, at = null) {
   }
   if (!me) { $('buddy').className = ''; await askTown(kind); return; }
   state = { kind, me, ring: 0, places: [], shown: 3, date: null };
+  const slow = setTimeout(() => { if (!state?.places.length) $('said').textContent = '자료를 받는 데 시간이 걸리고 있습니다. 급하면 119에 전화하세요.'; }, 5000);
   await refresh();
+  clearTimeout(slow);
 }
 
 const isOpen = (p, date) => (p.kind === 'kid' ? status(p.hours, date).open : p.allDay);
@@ -104,6 +107,7 @@ async function glance() {
         ? `지금 여는 곳 ${kmText(open[0].km)}${near > 1 ? `, 10km 안에 ${near}곳` : ''}`
         : `24시 표시된 곳 ${kmText(open[0].km)}${near > 1 ? `, 10km 안에 ${near}곳` : ''}`;
       if (text) document.querySelector(`.pick.${kind} span`).textContent = text;
+      if (text && kind === 'kid') $('ahead').textContent = `문 연 곳이 ${kmText(open[0].km)} 앞이다`;
     }
   } catch { /* 버튼을 누르면 다시 찾는다 */ }
 }
@@ -121,12 +125,32 @@ async function refresh() {
       if (mine.places.filter((p) => p.km <= 20 && main(p) && isOpen(p, date)).length >= 3) break;
     }
     if (state === mine) draw();
+    if (mine.sheet === undefined) { mine.sheet = await sheetNear(mine.kind, mine.me).catch(() => null); if (state === mine) drawSheet(); }
   } catch {
     if (state !== mine) return;
     info = null; reset(); $('buddy').className = '';
     show('병원 자료를 불러오지 못했습니다', '인터넷 연결을 확인하고 다시 눌러 주세요. 급하면 119에 전화해 문 연 병원을 물어볼 수 있습니다.');
     $('back').focus();
   }
+}
+
+/** 25km 안에서 가장 가까운 동네의 AI 답안 */
+async function sheetNear(kind, me) {
+  const [best] = info.sheets[kind].map(([slug, lat, lon]) => [slug, distance(me, { lat, lon })]).sort((a, b) => a[1] - b[1]);
+  return best && best[1] <= 25 ? load(`data/sheet/${kind}-${best[0]}.json`) : null;
+}
+
+function drawSheet() {
+  const s = state.sheet;
+  $('sheet').hidden = !s?.by.length;
+  if (!s?.by.length) return;
+  const date = state.date ?? new Date();
+  $('sheet-title').textContent = `AI에게 “${s.question}”라고 물었다면`;
+  $('sheet-verdict').textContent = verdict(s, date);
+  $('sheet-legend').innerHTML = legend(s.kind);
+  $('sheet-rows').innerHTML = sheetRows(s, date, { models: info.models });
+  $('sheet-link').href = `${s.kind}/${s.slug}/`;
+  $('sheet-source').innerHTML = sheetSource(s);
 }
 
 function draw() {
@@ -153,12 +177,13 @@ function draw() {
   const closed = kind === 'kid' ? places.filter((p) => p.ai && p.km <= 15 && !isOpen(p, date) && p.hours.some(Boolean)).slice(0, 5) : [];
   $('closed').hidden = !closed.length;
   $('closed-list').innerHTML = closed.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
+  if (state.sheet) drawSheet();
 }
 
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
 function home() {
   reset(); state = null;
-  $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; if ($('fact')) $('fact').hidden = false;
+  $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; for (const id of ['fact', 'exam']) if ($(id)) $(id).hidden = false;
 }
 
 /** 아래 탭으로 화면을 바꾼다. 스크립트가 없으면 모두 이어서 보인다. */
@@ -180,6 +205,7 @@ $('tabs').addEventListener('click', (e) => {
 addEventListener('popstate', () => tab('home'));
 $('back').addEventListener('click', () => { if (history.state?.result) history.back(); else tab('home'); });
 $('town-pick').addEventListener('change', () => { const t = info.towns.find(([n]) => n === $('town-pick').value); if (t) find($('town').dataset.kind, t); });
+$('exam-pick')?.addEventListener('change', (e) => { if (e.target.value) location.href = e.target.value; });
 $('more').addEventListener('click', () => { state.shown += 5; draw(); });
 $('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; refresh(); });
 $('now').addEventListener('click', () => { $('time').value = ''; state.date = null; refresh(); });

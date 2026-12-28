@@ -7,11 +7,12 @@ const LEAVES = { kid: 'services-health-pediatrics', pet: 'services-pets-vets' };
 const kst = new Date(Date.now() + 9 * 3600e3);
 kst.setUTCDate(kst.getUTCDate() - kst.getUTCDay());
 const thisWeek = kst.toISOString().slice(0, 10);
-if (existsSync(`data/genrank/${thisWeek}.json`)) { console.log(`${thisWeek} 자료가 이미 있습니다.`); process.exit(0); }
+if (!process.argv.includes('--again') && existsSync(`data/genrank/${thisWeek}.json`)) { console.log(`${thisWeek} 자료가 이미 있습니다.`); process.exit(0); }
 
 const get = createClient(process.env.GENRANK_API_KEY);
 const { regions } = await get('/regions');
-const out = { source: 'GenRank.com', fetchedAt: new Date().toISOString(), kid: [], pet: [] };
+const { models } = await get('/models');
+const out = { source: 'GenRank.com', fetchedAt: new Date().toISOString(), models: Object.fromEntries(models.map((m) => [m.model_id, m.name])), kid: [], pet: [] };
 for (const [kind, leaf] of Object.entries(LEAVES)) {
   for (const r of regions.filter((x) => x.leaves.some((l) => l.key === leaf && l.published))) {
     const s = summarizeResults(await get(`/questions/${leaf}--${r.slug}/results`));

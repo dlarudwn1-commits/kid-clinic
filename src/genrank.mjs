@@ -23,7 +23,7 @@ export function createClient(key, { fetchImpl = fetch, wait = sleep } = {}) {
   };
 }
 
-/** 답변 원문은 버리고 이름과 '몇 개 AI 답에 나왔는지'만 남긴다. */
+/** 답변 원문은 버리고 이름, '몇 개 AI 답에 나왔는지', AI별로 말한 순서(by)만 남긴다. */
 export function summarizeResults(result) {
   const answered = result.responses.filter((r) => r.status === 'ok');
   const names = new Map();
@@ -34,5 +34,6 @@ export function summarizeResults(result) {
       names.set(e.id, cur);
     }
   }
-  return { week: result.week_start, question: result.question.text, answers: answered.length, names: [...names.values()].sort((a, b) => a.name.localeCompare(b.name, 'ko')) };
+  const by = answered.map((r) => [r.model_id, [...new Set((r.entities ?? []).map((e) => names.get(e.id).slug))]]);
+  return { week: result.week_start, question: result.question.text, answers: answered.length, names: [...names.values()].sort((a, b) => a.name.localeCompare(b.name, 'ko')), by };
 }

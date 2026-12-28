@@ -36,9 +36,10 @@ test('동물병원 좌표를 바꾸고, 좌표가 없으면 뺀다', () => {
 
 test('답변 원문은 남기지 않고 이름과 답의 수만 남긴다', () => {
   const e = { id: '1', slug: 's', name: '가상동물병원' };
-  const s = summarizeResults({ week_start: '2026-12-27', question: { text: '질문' }, responses: [{ status: 'ok', response_text: '원문', entities: [e, e] }, { status: 'failed', entities: [e] }] });
+  const s = summarizeResults({ week_start: '2026-12-27', question: { text: '질문' }, responses: [{ model_id: 'x/ai', status: 'ok', response_text: '원문', entities: [e, e] }, { status: 'failed', entities: [e] }] });
   assert.deepEqual(s.names, [{ slug: 's', name: '가상동물병원', answers: 1 }]);
   assert.ok(!JSON.stringify(s).includes('원문'));
+  assert.deepEqual(s.by, [['x/ai', ['s']]]);
 });
 
 test('하루 한도를 다 쓰면 바로 멈춘다', async () => {

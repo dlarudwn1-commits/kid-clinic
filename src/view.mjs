@@ -7,6 +7,8 @@ export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.char
 export const DAYS = ['월', '화', '수', '목', '금', '토', '일', '공휴일'];
 export const dateText = (iso) => { const [y, m, d] = iso.slice(0, 10).split('-').map(Number); return `${y}년 ${m}월 ${d}일`; };
 export const genrankUrl = (slug) => `https://www.genrank.com/ko-kr/e/${encodeURIComponent(slug)}`;
+export const genrankCategory = (kind) => `https://www.genrank.com/ko-kr/c/${kind === 'pet' ? 'services-pets-vets' : 'services-health-pediatrics'}`;
+export const clinicPath = (kind, slug) => `${kind}/clinic/${encodeURIComponent(slug)}/`;
 export const newTab = 'target="_blank" rel="noopener"';
 
 export function toPlace(kind, row) {
@@ -36,6 +38,6 @@ ${p.moon ? '<p class="mark">달빛어린이병원: 밤과 휴일에 아이를 �
 <p class="addr">${esc(p.addr)}</p>
 <p class="acts">${p.tel ? `<a class="call" href="tel:${esc(p.tel)}">전화하기 <span>${esc(p.tel)}</span></a>` : ''}<a class="way" href="${esc(map)}" ${newTab}>${p.tel ? '지도' : '지도에서 전화번호 보기'}</a></p>
 ${saved == null ? '' : `<button type="button" class="save" aria-pressed="${saved}">${saved ? '단골에서 빼기' : '단골로 저장'}</button>`}
-${p.ai ? `<p class="ai">이 동네를 물었을 때 AI ${p.ai[2]}곳 중 ${p.ai[1]}곳이 말한 병원. 출처: <a href="${esc(genrankUrl(p.ai[0]))}" ${newTab}>GenRank.com</a>${week ? `, ${dateText(week)} 주` : ''}</p>` : ''}
+${p.ai ? `<p class="ai">이 동네를 물었을 때 AI ${p.ai[2]}곳 중 ${p.ai[1]}곳이 말한 병원. 출처: <a href="${esc(genrankUrl(p.ai[0]))}" ${newTab}>GenRank.com의 이 병원 페이지</a>${week ? `, ${dateText(week)} 주` : ''}</p>` : ''}
 </li>`;
 }
