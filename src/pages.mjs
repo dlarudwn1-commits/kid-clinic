@@ -1,5 +1,5 @@
 import { esc, dateText, DAYS, genrankUrl, genrankCategory, clinicPath, newTab, stateText } from './view.mjs';
-import { sheetRows, sheetSource, verdict, whenText, legend, aiName } from './sheet.mjs';
+import { sheetRows, sheetSource, verdict, whenText, legend, aiName, weekTable, weekHtml, score } from './sheet.mjs';
 import { clock } from './hours.mjs';
 
 const TITLE = '우리집 막내가 아파요';
@@ -80,6 +80,7 @@ export function homePage(ctx) {
 <button type="button" class="pick kid" data-kind="kid">${kidArt}<b>아이가 아파요</b><span>가까운 소아과 찾기</span></button>
 <button type="button" class="pick pet" data-kind="pet">${petArt}<b>반려동물이 아파요</b><span>가까운 동물병원 찾기</span></button>
 </div>
+<p><button type="button" class="plain" id="holiday" hidden></button></p>
 <details class="naming"><summary>막내 이름 지어 주기</summary><form id="naming"><label>아이<input name="kid" maxlength="8" autocomplete="off" placeholder="예: 민준"></label><label>반려동물<input name="pet" maxlength="8" autocomplete="off" placeholder="예: 콩이"></label><button type="submit" class="plain">버튼에 넣기</button></form></details>
 <p class="note">누르면 위치를 물어봅니다. 위치는 이 기기 안에서만 쓰고 어디로도 보내지 않습니다.</p>
 <noscript><p class="note">이 기능은 자바스크립트가 필요합니다. 아래에서 동네를 고르면 진료 시간을 볼 수 있습니다.</p></noscript></section>
@@ -88,21 +89,20 @@ export function homePage(ctx) {
 <p id="egen" hidden><a class="plain" href="https://www.e-gen.or.kr" ${newTab}>응급의료포털에서 응급실 찾기</a></p><ul id="list" class="places"></ul><button type="button" class="plain" id="more" hidden>더 보기</button>
 <div id="town" class="when" hidden><label for="town-pick">동네를 골라 찾기</label><select id="town-pick"></select></div>
 <div id="when" class="when" hidden><label for="time">다른 시각에 여는 곳 보기</label><input id="time" type="datetime-local"><button type="button" class="plain" id="now" hidden>지금으로</button></div>
-<section id="sheet" hidden><h2 id="sheet-title"></h2><p id="sheet-verdict" class="verdict"></p><div id="sheet-legend"></div><ul id="sheet-rows" class="sheet"></ul><p><a class="plain" id="sheet-link" href="#">답안 전체 보고 공유하기</a></p><div id="sheet-source"></div></section>
+<section id="sheet" hidden aria-live="polite"><h2 id="sheet-title"></h2><p id="sheet-verdict" class="verdict"></p><p id="sheet-again" hidden><button type="button" class="plain">다시 불러오기</button></p><div id="sheet-legend"></div><ul id="sheet-rows" class="sheet"></ul><p id="sheet-more"><a class="plain" id="sheet-link" href="#">답안 전체 보고 공유하기</a></p><div id="sheet-source"></div></section>
 <section id="near" hidden><h2>소아청소년과도 함께 보는 병원</h2><p class="note">내과나 가정의학과처럼 아이도 진료한다고 등록된 곳입니다. 전화로 아이 진료가 되는지 물어보세요.</p><ul id="near-list" class="places"></ul></section>
 <section id="closed" hidden><h2>AI가 말했지만 이 시각엔 닫힌 곳</h2><p class="note">AI에게 물어 이 이름을 들었다면 헛걸음하지 마세요.</p><ul id="closed-list" class="places"></ul></section></section>
-${ctx.fact ? `<section id="exam"><h2>AI ${ctx.exam.length}곳의 소아과 답안을 채점했습니다</h2>
-<p>같은 질문에 AI마다 다른 병원을 말합니다. 말한 병원이 일요일 저녁 8시에 여는지 등록된 진료 시간과 맞춰 봤습니다.</p>
-<ul class="board">${ctx.exam.map((x) => `<li><b>${esc(aiName(x.ai, ctx.models))}</b><span class="score"><i>${x.open}</i>/${x.all}</span><span class="bar" aria-hidden="true"><i style="width:${(x.open / x.all * 100).toFixed(1)}%"></i></span></li>`).join('')}</ul>
-<p class="note">빨간 숫자가 문 여는 곳, 뒤가 채점한 곳입니다. AI의 실력이 아니라 그 시각에 갈 수 있는지만 본 값입니다.</p>
-<div class="when"><label for="exam-pick">우리 동네 답안 채점하기</label><select id="exam-pick"><option value="">동네 고르기</option>${ctx.regions.filter((r) => r.kind === 'kid').map((r) => `<option value="kid/${esc(r.slug)}/">${esc(r.name)} 소아과</option>`).join('')}${ctx.regions.filter((r) => r.kind === 'pet').map((r) => `<option value="pet/${esc(r.slug)}/">${esc(r.name)} 동물병원</option>`).join('')}</select></div>
-<p class="ai">질문과 답: <a href="${genrankCategory('kid')}" ${newTab}>GenRank.com 소아과 카테고리</a>, 동네 ${ctx.regions.filter((r) => r.kind === 'kid').length}곳, ${dateText(ctx.week)} 주 측정. 채점은 이 앱이 했습니다.</p></section>
-<section id="fact"><h2>일요일 저녁 8시, AI가 추천한 소아과는 몇 곳이나 열까요?</h2><p class="fact"><b>${ctx.fact.all}곳 중 ${ctx.fact.night}곳</b></p>
+${ctx.shut.length ? `<section id="exam"><h2>일요일 저녁 8시, AI ${ctx.exam.length}곳에 모두 물어도 문 연 소아과가 안 나오는 동네</h2><p class="fact"><b>${ctx.asked}곳 중 ${ctx.shut.length}곳</b></p>
+<p>같은 질문에 답한 AI ${ctx.exam.length}곳의 병원 이름을 모두 모아 등록된 진료 시간과 맞춰 봤습니다. 아래 동네에서는 시간을 확인할 수 있는 곳이 그 시각에 모두 닫습니다. 0 뒤의 숫자가 확인한 곳입니다.</p>
+<ul class="shut">${ctx.shut.map((r) => `<li><a href="kid/${esc(r.slug)}/">${esc(r.name)} <span>0/${r.all}</span></a></li>`).join('')}</ul>
+<div class="when"><label for="exam-pick">우리 동네 AI 답안 채점하기</label><select id="exam-pick"><option value="">동네 고르기</option>${ctx.regions.map((r) => `<option value="${r.kind}/${esc(r.slug)}/">${esc(r.name)} ${KIND[r.kind].what}</option>`).join('')}</select></div>
+<p class="ai">질문과 답: <a href="${genrankCategory('kid')}" ${newTab}>GenRank.com 소아과 카테고리</a>, ${dateText(ctx.week)} 주 측정. 진료 시간은 국립중앙의료원 자료이고, 맞춰 센 것은 이 앱입니다. 시간 자료가 없는 이름은 뺐습니다.</p></section>` : ''}
+${ctx.fact ? `<section id="fact"><h2>일요일 저녁 8시, AI가 추천한 소아과는 몇 곳이나 열까요?</h2><p class="fact"><b>${ctx.fact.all}곳 중 ${ctx.fact.night}곳</b></p>
 ${lights(ctx.fact)}<p>AI에게 동네 소아과를 물어 나온 병원을 등록된 진료 시간과 맞춰 본 결과입니다. 일요일에 한 시간이라도 여는 곳은 ${ctx.fact.sunday}곳입니다. 이름만 듣고 나서면 헛걸음하기 쉽습니다.</p><p class="ai">출처: <a href="${genrankCategory('kid')}" ${newTab}>GenRank.com 소아과 카테고리</a>, ${dateText(ctx.week)} 주. 진료 시간은 국립중앙의료원 자료</p></section>` : ''}
 <section id="towns"><h2>동네로 찾기</h2>
 <p>동네를 고르면 AI가 말한 병원과 진료 시간, 채점한 답안을 볼 수 있습니다.</p>
-<h3>소아과</h3>${regionLinks(ctx, 'kid', '')}
-<h3>동물병원</h3>${regionLinks(ctx, 'pet', '')}</section>
+<h3>소아과</h3>${regionLinks(ctx, 'kid', '')}<p><a class="plain" href="kid/">소아과 전체 채점 보기</a></p>
+<h3>동물병원</h3>${regionLinks(ctx, 'pet', '')}<p><a class="plain" href="pet/">동물병원 전체 채점 보기</a></p></section>
 <section id="install" hidden><h2>급할 때 바로 열리게</h2><p>홈 화면에 두면 앱처럼 바로 열립니다.</p><p><button type="button" class="plain" id="install-go">홈 화면에 추가</button></p></section>
 <section id="install-ios" hidden><h2>급할 때 바로 열리게</h2><p>사파리 아래쪽 공유 단추를 누르고 ‘홈 화면에 추가’를 고르면 앱처럼 바로 열립니다.</p></section>
 <nav class="tabs" id="tabs" aria-label="화면 고르기" hidden>
@@ -121,6 +121,35 @@ function hoursLine(hours) {
   return `<span class="week n${cols.length}">${cols.map(([d, h]) => `<span class="${h ? 'yes' : 'no'}"><b>${d}</b> <span>${cell(h)}</span></span>`).join(' ')}</span>`;
 }
 
+function tableSection(r) {
+  const t = weekTable(r.sheet);
+  return t.all ? `<section id="week"><h2>AI 말만 듣고 나서면 헛걸음하는 시간</h2>
+<p class="verdict">일주일 ${t.cells.flat().length}시간 중 ${t.none}시간</p>
+<p>아침 8시부터 밤 12시까지, AI가 말한 ${t.all}곳이 한 곳도 열지 않는 시간입니다. 칸의 숫자는 그 시각에 여는 곳이고, 누르면 그 시각으로 답안을 다시 채점합니다. 공휴일과 병원 사정은 반영하지 않았습니다.</p>
+${weekHtml(r.sheet)}
+<p class="ai">병원 이름: <a href="${genrankCategory('kid')}" ${newTab}>GenRank.com 소아과 카테고리</a>, ${dateText(r.week)} 주 측정. 진료 시간: 국립중앙의료원</p></section>
+` : '';
+}
+
+/** 분야(카테고리)마다 하나씩 있는 화면 */
+export function kindPage(ctx, kind) {
+  const k = KIND[kind];
+  const kid = kind === 'kid';
+  const at = new Date(`${ctx.week}T20:00:00+09:00`);
+  const list = ctx.regions.filter((r) => r.kind === kind);
+  return layout(ctx, {
+    path: `${kind}/`, image: list[0] ? `${kind}-${list[0].slug}` : 'home',
+    title: `AI가 말한 ${k.what}, ${kid ? '일요일 저녁에 여는 곳은' : '24시 표시가 있는 곳은'}? 동네 ${list.length}곳 | ${TITLE}`,
+    description: `동네 ${list.length}곳에서 AI에게 ${k.what} 추천을 물은 답을 ${kid ? '일요일 저녁 8시 진료 시간과' : '24시 표시와'} 맞춰 본 결과입니다. 동네마다 전화번호와 채점한 답안을 볼 수 있습니다.`,
+    jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `AI가 말한 ${k.what}`, inLanguage: 'ko', isBasedOn: genrankCategory(kind) },
+    body: `${kid ? SOS : ''}
+<section><p><a class="plain" href="../?find=${kind}">내 위치에서 찾기</a></p><h1>AI가 말한 ${k.what}, ${kid ? '일요일 저녁 8시에 열까요?' : '24시 표시가 있을까요?'}</h1>
+<p>빨간 숫자가 ${kid ? '그 시각에 여는 곳' : '24시 표시가 있는 곳'}, 뒤가 채점한 곳입니다. 가나다순이며 순위가 아닙니다. 동네를 누르면 AI별 답안${kid ? '과 헛걸음 시간표가' : '이'} 나옵니다.</p>
+<ul class="board">${list.map((r) => { const { total } = score(r.sheet, at); return `<li><a href="${esc(r.slug)}/">“${esc(r.question)}”</a><span class="score"><i>${total.open}</i>/${total.all}</span></li>`; }).join('')}</ul>
+<p class="ai">질문과 답: <a href="${genrankCategory(kind)}" ${newTab}>GenRank.com ${k.what} 카테고리</a>, ${dateText(ctx.week)} 주 측정. 채점은 이 앱이 했습니다.</p></section>`,
+  });
+}
+
 /** 미리 만드는 화면은 일요일 저녁 8시로 채점해 두고, 스크립트가 지금 시각으로 바꾼다. */
 function examSection(ctx, r) {
   const at = new Date(`${r.week}T20:00:00+09:00`);
@@ -132,8 +161,8 @@ ${kid ? `<p id="sheet-when">${whenText(at)} 기준</p>
 ${legend(r.kind)}
 <ul class="sheet" id="sheet-rows">${sheetRows(r.sheet, at, { root: '../../', models: ctx.models })}</ul>
 <p><button type="button" class="plain" id="share" hidden>채점 결과 공유하기</button></p><p id="share-said" role="status"></p>
-${sheetSource(r.sheet)}
-<script type="application/json" id="sheet-data">${JSON.stringify({ sheet: r.sheet, models: ctx.models }).replaceAll('<', '\\u003c')}</script></section>`;
+${sheetSource(r.sheet)}</section>
+${kid ? tableSection(r) : ''}<section hidden><script type="application/json" id="sheet-data">${JSON.stringify({ sheet: r.sheet, models: ctx.models }).replaceAll('<', '\\u003c')}</script></section>`;
 }
 
 export function clinicPage(ctx, c) {

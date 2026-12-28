@@ -34,6 +34,7 @@ for (const b of document.querySelectorAll('[data-at]')) {
     date = b.dataset.at === 'now' ? null : next(day, hour);
     navigator.vibrate?.(8);
     draw(b.dataset.at);
+    if (b.closest('table')) document.getElementById('exam').scrollIntoView({ behavior: 'smooth' });
   });
 }
 $('sheet-time')?.addEventListener('change', (e) => { if (e.target.value) { date = fromInput(e.target.value); draw(); } });

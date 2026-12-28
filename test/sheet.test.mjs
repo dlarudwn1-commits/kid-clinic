@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { score, verdict, shareText, aiName } from '../src/sheet.mjs';
+import { score, verdict, shareText, aiName, weekTable } from '../src/sheet.mjs';
 
 const nine = [540, 1080];
 const sheet = { kind: 'kid', slug: 'x', question: '가상 소아과 추천해 줘', week: '2026-12-27', items: [
@@ -30,4 +30,15 @@ test('동물병원은 24시 표시만 본다', () => {
 test('모르는 AI는 GenRank가 준 이름을 쓴다', () => {
   assert.equal(aiName('serpapi/naver-ai-mode'), '네이버 AI 탭');
   assert.equal(aiName('new/ai', { 'new/ai': '새 AI' }), '새 AI');
+});
+
+test('헛걸음 시간표는 요일과 시간마다 여는 곳을 센다', () => {
+  const t = weekTable(sheet);
+  assert.equal(t.all, 2);
+  assert.equal(t.cells.length, 16);
+  assert.deepEqual(t.cells[2], [2, 2, 2, 2, 2, 1, 1]); // 10시
+  assert.deepEqual(t.cells[12], [1, 1, 1, 1, 1, 1, 1]); // 20시
+  assert.equal(t.none, 21); // 8시, 22시, 23시에는 모두 닫힘
+  const late = { ...sheet, items: [{ n: '밤', s: 'n', p: 'x', h: [null, null, null, null, null, null, [1200, 2000], null] }] };
+  assert.equal(weekTable(late).cells[0][0], 1); // 일요일 밤에 시작해 월요일 아침까지
 });

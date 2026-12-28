@@ -10,8 +10,8 @@ import { match, isAllDay, isOtherField } from '../src/names.mjs';
 import { withArea } from '../src/public.mjs';
 import { ancestry, inRegion, placeWords } from '../src/regions.mjs';
 import { toPlace, clinicPath } from '../src/view.mjs';
-import { score } from '../src/sheet.mjs';
-import { homePage, regionPage, clinicPage, aboutPage, notFoundPage } from '../src/pages.mjs';
+import { score, weekTable } from '../src/sheet.mjs';
+import { homePage, regionPage, clinicPage, kindPage, aboutPage, notFoundPage } from '../src/pages.mjs';
 import { ogImage } from './og.mjs';
 
 const { values: args } = parseArgs({ options: { data: { type: 'string', default: 'data' }, out: { type: 'string', default: 'dist' } } });
@@ -33,6 +33,8 @@ const ai = files.length ? await json(at('genrank', files.at(-1))) : { week: null
 const regions = [];
 const clinics = new Map(); // 병원 한 곳에 화면 하나
 const tally = {};
+const unsure = new Set(); // 이름이 같은 곳이 여럿이라 AI가 어디를 말했는지 모르는 병원
+const asked = []; // [분야, 질문, 그 지역의 병원들]
 for (const kind of ['kid', 'pet']) {
   let [hit, all] = [0, 0];
   for (const entry of ai[kind]) {
@@ -41,8 +43,10 @@ for (const kind of ['kid', 'pet']) {
     const chain = ancestry(region, byId);
     const near = rows[kind].filter((r) => inRegion(r[5], chain)).map((row) => ({ name: row[1], row }));
     const words = placeWords(region);
+    asked.push([kind, entry.question, near]);
     const items = entry.names.map((n) => {
       const found = match(n.name, near, kind, words);
+      if (found.hits.length > 1) for (const h of found.hits) unsure.add(h.row[0]);
       // 같은 이름이 여러 곳이면 AI가 어느 곳을 말했는지 알 수 없으므로 표시를 붙이지 않는다.
       if (found.hits.length === 1) {
         const { row } = found.hits[0];
@@ -67,6 +71,8 @@ for (const kind of ['kid', 'pet']) {
   }
   tally[kind] = `${hit}/${all}`;
 }
+// 물어본 지역 안에 있는데 어느 AI 답에서도 찾지 못한 병원
+for (const [kind, question, near] of asked) for (const { row } of near) if (!row[8] && !unsure.has(row[0])) row[9] ??= question;
 // 위치를 쓸 수 없을 때 고를 동네와 그 가운데 자리(AI가 말한 병원들의 중앙값)
 const mid = (xs) => xs.sort((a, b) => a - b)[Math.floor(xs.length / 2)];
 const towns = [...Map.groupBy(regions, (r) => r.name)].map(([name, rs]) => {
@@ -85,7 +91,10 @@ for (const r of regions.filter((x) => x.kind === 'kid')) {
   for (const [m, ids] of r.sheet.by) for (const i of ids) if (marks[i] !== 'none') { if (!heard.has(m)) heard.set(m, new Map()); heard.get(m).set(r.sheet.items[i].p, marks[i]); }
 }
 const exam = [...heard].map(([m, seen]) => ({ ai: m, all: seen.size, open: [...seen.values()].filter((v) => v === 'open').length })).sort((a, b) => a.ai.localeCompare(b.ai));
-const ctx = { siteUrl, fact, exam, models: ai.models ?? {}, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
+// 일요일 저녁 8시에, AI가 말한 소아과 가운데 여는 곳이 하나도 없는 동네
+const kidRegions = regions.filter((r) => r.kind === 'kid' && r.sheet.by.length);
+const shut = kidRegions.map((r) => ({ slug: r.slug, name: r.name, ...score(r.sheet, sundayNight).total, week: weekTable(r.sheet) })).filter((r) => r.all && !r.open);
+const ctx = { siteUrl, fact, exam, shut, asked: kidRegions.length, models: ai.models ?? {}, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
 
 await rm(args.out, { recursive: true, force: true });
 for (const d of ['', 'lib', 'og', 'fonts', 'data/kid', 'data/pet', 'data/sheet']) await mkdir(join(args.out, d), { recursive: true });
@@ -104,7 +113,7 @@ await writeFile(join(args.out, 'data', 'info.json'), JSON.stringify({ week: ai.w
 })])) }));
 for (const r of regions) await writeFile(join(args.out, 'data', 'sheet', `${r.kind}-${r.slug}.json`), JSON.stringify(r.sheet));
 
-const pages = [['', homePage(ctx)], ['about/', aboutPage(ctx)], ...regions.map((r) => [`${r.kind}/${r.slug}/`, regionPage(ctx, r)]), ...[...clinics.values()].map((c) => [c.dir, clinicPage(ctx, { ...c, p: toPlace(c.kind, c.row) }), c.path])];
+const pages = [['', homePage(ctx)], ['about/', aboutPage(ctx)], ...['kid', 'pet'].map((k) => [`${k}/`, kindPage(ctx, k)]), ...regions.map((r) => [`${r.kind}/${r.slug}/`, regionPage(ctx, r)]), ...[...clinics.values()].map((c) => [c.dir, clinicPage(ctx, { ...c, p: toPlace(c.kind, c.row) }), c.path])];
 for (const [path, html] of pages) {
   await mkdir(join(args.out, path), { recursive: true });
   await writeFile(join(args.out, path, 'index.html'), html);

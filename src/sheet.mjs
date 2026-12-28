@@ -51,7 +51,7 @@ export function sheetRows(sheet, date, { root = '', models = {} } = {}) {
 <ol class="said">${r.ids.map((i) => {
     const x = sheet.items[i];
     const link = x.p ? `href="${root}${esc(x.p)}"` : `href="${esc(genrankUrl(x.s))}" ${newTab}`;
-    return `<li class="${marks[i]}"><a ${link}>${MARK[marks[i]]}<span>${esc(x.n)}</span><span class="sr">${w[marks[i]]}</span></a></li>`;
+    return `<li class="${marks[i]}"><a ${link}>${MARK[marks[i]]}<span>${esc(x.n)}</span><span class="sr">${w[marks[i]]}</span></a>${x.p ? `<a class="src" href="${esc(genrankUrl(x.s))}" ${newTab} aria-label="${esc(x.n)}의 GenRank.com 페이지">출처</a>` : ''}</li>`;
   }).join('')}</ol></li>`).join('');
 }
 
@@ -59,4 +59,24 @@ export const sheetSource = (sheet) => `<p class="ai">질문과 답: <a href="${e
 
 export function shareText(sheet, date) {
   return `AI ${sheet.by.length}곳에 “${sheet.question}”라고 묻고 ${sheet.kind === 'pet' ? '24시 표시를 확인했더니' : `${whenText(date)} 기준으로 채점했더니`}: ${verdict(sheet, date)}`;
+}
+
+/* 헛걸음 시간표: 아침 8시부터 밤 12시 전까지, 요일과 시간마다 AI가 말한 곳 가운데 몇 곳이 여는지 */
+export const HOURS = Array.from({ length: 16 }, (_, i) => i + 8);
+const openThen = (h, day, minute) => {
+  const [today, before] = [h[day], h[(day + 6) % 7]];
+  return Boolean((today && minute >= today[0] && minute < today[1]) || (before && before[1] > 1440 && minute < before[1] - 1440));
+};
+
+/** @returns {{all:number, cells:number[][], none:number}} cells[시간][요일] */
+export function weekTable(sheet) {
+  const list = sheet.items.filter((x) => x.p && x.h?.some(Boolean));
+  const cells = HOURS.map((hour) => DAYS.slice(0, 7).map((_, day) => list.filter((x) => openThen(x.h, day, hour * 60)).length));
+  return { all: list.length, cells, none: cells.flat().filter((n) => n === 0).length };
+}
+
+export function weekHtml(sheet) {
+  const { all, cells } = weekTable(sheet);
+  const shade = (n) => (n === 0 ? 'z' : n <= Math.max(1, all * 0.2) ? 'l' : n <= all * 0.6 ? 'm' : 'h');
+  return `<table class="hours"><caption class="sr">요일과 시간마다 AI가 말한 ${all}곳 가운데 문 여는 곳의 수</caption><thead><tr><td></td>${DAYS.slice(0, 7).map((d) => `<th scope="col">${d}</th>`).join('')}</tr></thead><tbody>${HOURS.map((h, i) => `<tr><th scope="row">${h}시</th>${cells[i].map((n, d) => `<td><button type="button" class="${shade(n)}" data-at="${d}-${h}" aria-label="${DAYS[d]}요일 ${h}시, ${n}곳 엶">${n}</button></td>`).join('')}</tr>`).join('')}</tbody></table>`;
 }

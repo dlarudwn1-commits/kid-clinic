@@ -14,8 +14,8 @@ export const newTab = 'target="_blank" rel="noopener"';
 export function toPlace(kind, row) {
   const [id, name, tel, lat, lon, addr] = row;
   return kind === 'kid'
-    ? { kind, id, name, tel, lat, lon, addr, hours: row[6], moon: row[7] === 1, main: row[7] === 1 || isKidClinic(name), ai: row[8] ?? null }
-    : { kind, id, name, tel, lat, lon, addr, allDay: row[7] > 0 || isAllDay(name), byAi: row[7] === 2, ai: row[8] ?? null };
+    ? { kind, id, name, tel, lat, lon, addr, hours: row[6], moon: row[7] === 1, main: row[7] === 1 || isKidClinic(name), ai: row[8] ?? null, unsaid: row[9] ?? null }
+    : { kind, id, name, tel, lat, lon, addr, allDay: row[7] > 0 || isAllDay(name), byAi: row[7] === 2, ai: row[8] ?? null, unsaid: row[9] ?? null };
 }
 
 /** 지금(또는 고른 시각) 상태를 한 줄로 */
@@ -38,6 +38,6 @@ ${p.moon ? '<p class="mark">달빛어린이병원: 밤과 휴일에 아이를 �
 <p class="addr">${esc(p.addr)}</p>
 <p class="acts">${p.tel ? `<a class="call" href="tel:${esc(p.tel)}">전화하기 <span>${esc(p.tel)}</span></a>` : ''}<a class="way" href="${esc(map)}" ${newTab}>${p.tel ? '지도' : '지도에서 전화번호 보기'}</a></p>
 ${saved == null ? '' : `<button type="button" class="save" aria-pressed="${saved}">${saved ? '단골에서 빼기' : '단골로 저장'}</button>`}
-${p.ai ? `<p class="ai">이 동네를 물었을 때 AI ${p.ai[2]}곳 중 ${p.ai[1]}곳이 말한 병원. 출처: <a href="${esc(genrankUrl(p.ai[0]))}" ${newTab}>GenRank.com의 이 병원 페이지</a>${week ? `, ${dateText(week)} 주` : ''}</p>` : ''}
+${p.ai ? `<p class="ai">이 동네를 물었을 때 AI ${p.ai[2]}곳 중 ${p.ai[1]}곳이 말한 병원. 출처: <a href="${esc(genrankUrl(p.ai[0]))}" ${newTab}>GenRank.com의 이 병원 페이지</a>${week ? `, ${dateText(week)} 주` : ''}</p>` : p.unsaid ? `<p class="ai"><b>AI 답에 없던 병원.</b> “${esc(p.unsaid)}”라고 물은 AI 답에서 이 이름을 찾지 못했습니다. 출처: <a href="${genrankCategory(p.kind)}" ${newTab}>GenRank.com ${p.kind === 'pet' ? '동물병원' : '소아과'} 카테고리</a>${week ? `, ${dateText(week)} 주` : ''}</p>` : ''}
 </li>`;
 }

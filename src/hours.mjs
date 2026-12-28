@@ -25,6 +25,9 @@ export function kst(date) {
   return { ymd: d.toISOString().slice(0, 10), minute: d.getUTCHours() * 60 + d.getUTCMinutes(), weekday: (d.getUTCDay() + 6) % 7 };
 }
 
+/** 오늘 뒤로 처음 오는 공휴일 (YYYY-MM-DD) */
+export const nextHoliday = (date) => [...HOLIDAYS].sort().find((d) => d > kst(date).ymd) ?? null;
+
 export const dayIndex = ({ ymd, weekday }) => (HOLIDAYS.has(ymd) ? 7 : weekday);
 
 /** @returns {{open:boolean, closesIn?:number, closesAt?:number, today:[number,number]|null}} */

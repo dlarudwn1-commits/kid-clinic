@@ -1,5 +1,5 @@
 import { cellsAround, distance, inKorea, kmText } from './lib/geo.js';
-import { status } from './lib/hours.js';
+import { status, nextHoliday } from './lib/hours.js';
 import { toPlace, placeCard, esc } from './lib/view.js';
 import { sheetRows, sheetSource, verdict, legend } from './lib/sheet.js';
 
@@ -44,7 +44,7 @@ function locate() {
 }
 
 function show(title, said = '') {
-  $('start').hidden = true; for (const id of ['fact', 'exam']) if ($(id)) $(id).hidden = true; $('result').hidden = false;
+  delete document.body.dataset.mine; $('start').hidden = true; for (const id of ['fact', 'exam']) if ($(id)) $(id).hidden = true; $('result').hidden = false;
   $('result-title').textContent = title; $('said').textContent = said;
 }
 
@@ -60,7 +60,7 @@ async function askTown(kind, chosen = '') {
   $('town').hidden = false; $('town').dataset.kind = kind;
 }
 
-async function find(kind, at = null) {
+async function find(kind, at = null, date = null) {
   navigator.vibrate?.(12);
   if (!history.state?.result) history.pushState({ result: true }, '');
   $('buddy').innerHTML = document.querySelector(`.pick.${kind} svg`).outerHTML; $('buddy').className = 'seek';
@@ -77,7 +77,8 @@ async function find(kind, at = null) {
     if (me && !inKorea(me)) { me = null; show('국내에서만 찾을 수 있습니다', '동네를 골라 주세요.'); }
   }
   if (!me) { $('buddy').className = ''; await askTown(kind); return; }
-  state = { kind, me, ring: 0, places: [], shown: 3, date: null };
+  state = { kind, me, ring: 0, places: [], shown: 3, date };
+  if (date) $('time').value = new Date(date.getTime() + 9 * 3600e3).toISOString().slice(0, 16);
   const slow = setTimeout(() => { if (!state?.places.length) $('said').textContent = '자료를 받는 데 시간이 걸리고 있습니다. 급하면 119에 전화하세요.'; }, 5000);
   await refresh();
   clearTimeout(slow);
@@ -125,13 +126,19 @@ async function refresh() {
       if (mine.places.filter((p) => p.km <= 20 && main(p) && isOpen(p, date)).length >= 3) break;
     }
     if (state === mine) draw();
-    if (mine.sheet === undefined) { mine.sheet = await sheetNear(mine.kind, mine.me).catch(() => null); if (state === mine) drawSheet(); }
+    if (mine.sheet === undefined) await getSheet(mine);
   } catch {
     if (state !== mine) return;
     info = null; reset(); $('buddy').className = '';
     show('병원 자료를 불러오지 못했습니다', '인터넷 연결을 확인하고 다시 눌러 주세요. 급하면 119에 전화해 문 연 병원을 물어볼 수 있습니다.');
     $('back').focus();
   }
+}
+
+/** 답안을 받지 못했거나 재지 않는 동네면 그렇다고 알린다. */
+async function getSheet(mine) {
+  mine.sheet = await sheetNear(mine.kind, mine.me).catch(() => 'failed');
+  if (state === mine) drawSheet();
 }
 
 /** 25km 안에서 가장 가까운 동네의 AI 답안 */
@@ -142,8 +149,15 @@ async function sheetNear(kind, me) {
 
 function drawSheet() {
   const s = state.sheet;
-  $('sheet').hidden = !s?.by.length;
-  if (!s?.by.length) return;
+  const ok = Boolean(s?.by?.length);
+  $('sheet').hidden = false;
+  for (const id of ['sheet-legend', 'sheet-rows', 'sheet-more', 'sheet-source']) $(id).hidden = !ok;
+  $('sheet-again').hidden = s !== 'failed';
+  if (!ok) {
+    $('sheet-title').textContent = s === 'failed' ? 'AI 답안을 불러오지 못했습니다' : '이 동네는 AI 답안이 없습니다';
+    $('sheet-verdict').textContent = s === 'failed' ? '위의 병원 목록은 그대로 쓸 수 있습니다.' : 'GenRank.com이 아직 재지 않는 동네입니다. 위의 병원 목록은 공공자료로 찾은 것입니다.';
+    return;
+  }
   const date = state.date ?? new Date();
   $('sheet-title').textContent = `AI에게 “${s.question}”라고 물었다면`;
   $('sheet-verdict').textContent = verdict(s, date);
@@ -177,12 +191,13 @@ function draw() {
   const closed = kind === 'kid' ? places.filter((p) => p.ai && p.km <= 15 && !isOpen(p, date) && p.hours.some(Boolean)).slice(0, 5) : [];
   $('closed').hidden = !closed.length;
   $('closed-list').innerHTML = closed.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
-  if (state.sheet) drawSheet();
+  if (state.sheet !== undefined) drawSheet();
+  if (list.length) { const said = list.slice(0, shown).filter((p) => p.ai).length; $('said').textContent += ` 아래 ${Math.min(shown, list.length)}곳 가운데 AI가 말한 곳은 ${said}곳입니다.`; }
 }
 
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
 function home() {
-  reset(); state = null;
+  reset(); state = null; document.body.toggleAttribute('data-mine', mine.length > 0);
   $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; for (const id of ['fact', 'exam']) if ($(id)) $(id).hidden = false;
 }
 
@@ -206,6 +221,7 @@ addEventListener('popstate', () => tab('home'));
 $('back').addEventListener('click', () => { if (history.state?.result) history.back(); else tab('home'); });
 $('town-pick').addEventListener('change', () => { const t = info.towns.find(([n]) => n === $('town-pick').value); if (t) find($('town').dataset.kind, t); });
 $('exam-pick')?.addEventListener('change', (e) => { if (e.target.value) location.href = e.target.value; });
+$('sheet-again').addEventListener('click', () => { if (state) getSheet(state); });
 $('more').addEventListener('click', () => { state.shown += 5; draw(); });
 $('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; refresh(); });
 $('now').addEventListener('click', () => { $('time').value = ''; state.date = null; refresh(); });
@@ -229,7 +245,15 @@ $('naming').addEventListener('submit', (e) => {
   keep('names', names); drawNames(); e.target.closest('details').open = false; scrollTo({ top: 0, behavior: 'smooth' });
 });
 $('naming').elements.kid.value = names.kid ?? ''; $('naming').elements.pet.value = names.pet ?? '';
-drawNames(); drawMine();
+drawNames(); drawMine(); document.body.toggleAttribute('data-mine', mine.length > 0);
+// 다가오는 공휴일에 여는 곳을 미리 본다.
+const holiday = nextHoliday(new Date());
+if (holiday) {
+  const [, m, d] = holiday.split('-').map(Number);
+  $('holiday').textContent = `${m}월 ${d}일 공휴일에 여는 소아과 미리 보기`;
+  $('holiday').hidden = false;
+  $('holiday').addEventListener('click', () => find('kid', null, new Date(`${holiday}T15:00:00+09:00`)));
+}
 // 저장해 둔 병원의 진료 시간과 번호를 새 자료로 바꾼다.
 if (mine.length) {
   Promise.all(mine.map(async (m) => {
