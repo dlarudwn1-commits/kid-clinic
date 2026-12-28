@@ -1,7 +1,7 @@
 import { esc, dateText, DAYS, genrankUrl, newTab, stateText } from './view.mjs';
 import { clock } from './hours.mjs';
 
-const TITLE = '우리 아이들 병원 찾기';
+const TITLE = '우리집 막내가 아파요';
 export const KIND = {
   kid: { button: '아이가 아파요', what: '소아과', dir: 'kid' },
   pet: { button: '반려동물이 아파요', what: '동물병원', dir: 'pet' },
@@ -61,7 +61,7 @@ export function homePage(ctx) {
     jsonLd: { '@context': 'https://schema.org', '@type': 'WebApplication', name: TITLE, applicationCategory: 'HealthApplication', operatingSystem: 'Any', inLanguage: 'ko', offers: { '@type': 'Offer', price: 0, priceCurrency: 'KRW' }, ...(ctx.siteUrl && { url: ctx.siteUrl }) },
     body: `${SOS}
 <section id="start"><h1>지금 문 연 병원을 찾아 드려요</h1>
-<p class="family">아이도 반려동물도, 모두 우리 아이들이니까요.</p>
+<p class="family">아이도 반려동물도, 모두 우리집 막내니까요.</p>
 <div class="two">
 <button type="button" class="pick kid" data-kind="kid">${kidArt}<b>아이가 아파요</b><span>가까운 소아과 찾기</span></button>
 <button type="button" class="pick pet" data-kind="pet">${petArt}<b>반려동물이 아파요</b><span>가까운 동물병원 찾기</span></button>
