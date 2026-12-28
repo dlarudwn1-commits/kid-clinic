@@ -1,6 +1,6 @@
 import { cellsAround, distance, inKorea, kmText } from './lib/geo.js';
 import { status } from './lib/hours.js';
-import { toPlace, placeCard } from './lib/view.js';
+import { toPlace, placeCard, esc } from './lib/view.js';
 
 const $ = (id) => document.getElementById(id);
 const NAME = { kid: '소아과', pet: '동물병원' };
@@ -26,20 +26,31 @@ function show(title, said = '') {
 }
 
 function reset() {
-  for (const id of ['when', 'more', 'near', 'closed', 'egen']) $(id).hidden = true;
+  for (const id of ['when', 'more', 'near', 'closed', 'egen', 'town']) $(id).hidden = true;
   $('list').replaceChildren(); $('near-list').replaceChildren(); $('closed-list').replaceChildren(); $('time').value = ''; $('now').hidden = true;
 }
 
-async function find(kind) {
+/** 위치를 쓸 수 없으면 동네를 골라 그 둘레에서 찾는다. */
+async function askTown(kind, chosen = '') {
+  try { info ??= await load('data/info.json'); } catch { $('towns').hidden = false; return; }
+  $('town-pick').innerHTML = `<option value="">동네 고르기</option>${info.towns.map(([n]) => `<option${n === chosen ? ' selected' : ''}>${esc(n)}</option>`).join('')}`;
+  $('town').hidden = false; $('town').dataset.kind = kind;
+}
+
+async function find(kind, at = null) {
   reset(); $('sos').hidden = kind === 'pet';
-  show(`가까운 ${NAME[kind]}를 찾는 중입니다`.replace('동물병원를', '동물병원을'), '위치를 물으면 허용을 눌러 주세요.');
+  show(`가까운 ${NAME[kind]}${kind === 'kid' ? '를' : '을'} 찾는 중입니다`, at ? '' : '위치를 물으면 허용을 눌러 주세요.');
+  if (at) await askTown(kind, at[0]);
   $('result-title').focus({ preventScroll: true }); scrollTo(0, 0);
-  let me;
-  try { me = await locate(); } catch (e) {
-    show('위치를 알 수 없습니다', e.code === 1 ? '위치 사용이 꺼져 있습니다. 브라우저 설정에서 허용하거나, 아래에서 동네를 골라 주세요.' : '잠시 뒤 다시 누르거나, 아래에서 동네를 골라 주세요.');
-    $('towns').hidden = false; return;
+  let me = null;
+  if (at) me = { lat: at[1], lon: at[2] };
+  else {
+    try { me = await locate(); } catch (e) {
+      show('위치를 알 수 없습니다', e.code === 1 ? '위치 사용이 꺼져 있습니다. 브라우저 설정에서 허용하거나, 동네를 골라 주세요.' : '잠시 뒤 다시 누르거나, 동네를 골라 주세요.');
+    }
+    if (me && !inKorea(me)) { me = null; show('국내에서만 찾을 수 있습니다', '동네를 골라 주세요.'); }
   }
-  if (!inKorea(me)) { show('국내에서만 찾을 수 있습니다', '아래에서 동네를 골라 주세요.'); $('towns').hidden = false; return; }
+  if (!me) { await askTown(kind); return; }
   state = { kind, me, ring: 0, places: [], shown: 3, date: null };
   await refresh();
 }
@@ -98,6 +109,7 @@ function draw() {
 
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
 $('back').addEventListener('click', () => { reset(); $('sos').hidden = false; state = null; $('result').hidden = true; $('start').hidden = false; $('towns').hidden = false; if ($('fact')) $('fact').hidden = false; scrollTo(0, 0); });
+$('town-pick').addEventListener('change', () => { const t = info.towns.find(([n]) => n === $('town-pick').value); if (t) find($('town').dataset.kind, t); });
 $('more').addEventListener('click', () => { state.shown += 5; draw(); });
 $('time').addEventListener('change', () => { if (!state) return; state.date = $('time').value ? new Date(`${$('time').value}+09:00`) : null; state.shown = 3; refresh(); });
 $('now').addEventListener('click', () => { $('time').value = ''; state.date = null; refresh(); });

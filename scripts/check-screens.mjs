@@ -26,7 +26,7 @@ const audit = () => {
       const ratio = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
       if (ratio < 4.5) bad.push(`대비 ${ratio.toFixed(2)} ${label}`);
     }
-    if (el.matches('a,button,input') && (el.offsetHeight < 32 || el.offsetWidth < 32)) bad.push(`작은 단추 ${el.offsetWidth}x${el.offsetHeight} ${label}`);
+    if (el.matches('a,button,input,select') && (el.offsetHeight < 32 || el.offsetWidth < 32)) bad.push(`작은 단추 ${el.offsetWidth}x${el.offsetHeight} ${label}`);
   }
   return bad;
 };
@@ -59,7 +59,8 @@ await Promise.all([390, 1280].map(async (width) => {
   await page.goto(`${base}kid/sample-gu/`); await look('region-kid'); await page.goto(`${base}pet/sample-gu/`); await look('region-pet'); await page.goto(`${base}about/`); await look('about');
   const denied = await (await browser.newContext({ viewport: { width, height: 844 } })).newPage();
   await denied.goto(base); await denied.click('[data-kind=pet]'); await denied.waitForFunction(() => /위치를 알 수 없습니다/.test(document.querySelector('#result-title').textContent));
-  expect(await denied.locator('#towns').isVisible(), '위치를 거부하면 동네 목록이 보임');
+  await denied.selectOption('#town-pick', '견본'); await denied.waitForSelector('#list .place'); expect((await denied.locator('#list h3').first().innerText()).includes('견본'), '동네를 골라 찾기');
+  problems.push(...(await denied.evaluate(audit)).map((b) => `${width} town: ${b}`));
 }));
 await browser.close(); server.close();
 console.log(problems.length ? [...new Set(problems)].join('\n') : '문제 없음');

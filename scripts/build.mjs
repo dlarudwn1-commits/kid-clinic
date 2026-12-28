@@ -54,6 +54,12 @@ for (const kind of ['kid', 'pet']) {
   }
   tally[kind] = `${hit}/${all}`;
 }
+// 위치를 쓸 수 없을 때 고를 동네와 그 가운데 자리(AI가 말한 병원들의 중앙값)
+const mid = (xs) => xs.sort((a, b) => a - b)[Math.floor(xs.length / 2)];
+const towns = [...Map.groupBy(regions, (r) => r.name)].map(([name, rs]) => {
+  const ps = rs.flatMap((r) => r.items.flatMap((x) => (x.places.length === 1 ? x.places : [])));
+  return ps.length ? [name, mid(ps.map((p) => p.lat)), mid(ps.map((p) => p.lon))] : null;
+}).filter(Boolean).sort((a, b) => a[0].localeCompare(b[0], 'ko'));
 regions.sort((a, b) => a.name.localeCompare(b.name, 'ko'));
 // AI가 말한 소아과 가운데 일요일 저녁 8시에도 여는 곳
 const said = rows.kid.filter((r) => r[8]);
@@ -71,7 +77,7 @@ for (const kind of ['kid', 'pet']) {
   for (const [c, list] of groups) await writeFile(join(args.out, 'data', kind, `${c}.json`), JSON.stringify(list));
   cells[kind] = [...groups.keys()].sort();
 }
-await writeFile(join(args.out, 'data', 'info.json'), JSON.stringify({ week: ai.week, cells }));
+await writeFile(join(args.out, 'data', 'info.json'), JSON.stringify({ week: ai.week, cells, towns }));
 
 const pages = [['', homePage(ctx)], ['about/', aboutPage(ctx)], ...regions.map((r) => [`${r.kind}/${r.slug}/`, regionPage(ctx, r)])];
 for (const [path, html] of pages) {
