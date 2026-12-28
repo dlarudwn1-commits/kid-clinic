@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { score, verdict, shareText, aiName, weekTable } from '../src/sheet.mjs';
+import { score, verdict, shareText, aiName, weekTable, sheetSource } from '../src/sheet.mjs';
+import { genrankQuestion } from '../src/view.mjs';
 
 const nine = [540, 1080];
 const sheet = { kind: 'kid', slug: 'x', question: '가상 소아과 추천해 줘', week: '2026-12-27', items: [
@@ -41,4 +42,9 @@ test('헛걸음 시간표는 요일과 시간마다 여는 곳을 센다', () =>
   assert.equal(t.none, 21); // 8시, 22시, 23시에는 모두 닫힘
   const late = { ...sheet, items: [{ n: '밤', s: 'n', p: 'x', h: [null, null, null, null, null, null, [1200, 2000], null] }] };
   assert.equal(weekTable(late).cells[0][0], 1); // 일요일 밤에 시작해 월요일 아침까지
+});
+
+test('답안의 출처는 GenRank의 그 질문 페이지다', () => {
+  assert.equal(genrankQuestion('kid', 'gg-bundang'), 'https://www.genrank.com/ko-kr/q/services-health-pediatrics--gg-bundang');
+  assert.ok(sheetSource({ ...sheet, slug: 'gg-bundang' }).includes('/ko-kr/q/services-health-pediatrics--gg-bundang"'));
 });

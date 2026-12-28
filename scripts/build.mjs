@@ -43,7 +43,7 @@ for (const kind of ['kid', 'pet']) {
     const chain = ancestry(region, byId);
     const near = rows[kind].filter((r) => inRegion(r[5], chain)).map((row) => ({ name: row[1], row }));
     const words = placeWords(region);
-    asked.push([kind, entry.question, near]);
+    asked.push([kind, [entry.question, entry.slug], near]);
     const items = entry.names.map((n) => {
       const found = match(n.name, near, kind, words);
       if (found.hits.length > 1) for (const h of found.hits) unsure.add(h.row[0]);

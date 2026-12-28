@@ -1,7 +1,7 @@
 // AI 답안 채점: AI마다 말한 병원을 고른 시각의 등록 진료 시간과 맞춘다. 미리 만드는 화면과 브라우저가 함께 쓴다.
 // 답안 자료(sheet): {kind, slug, question, week, items:[{n 이름, s GenRank slug, p 병원 화면 주소, h 진료 시간, a 24시 표시}], by:[[AI, [items 번호]]]}
 import { status, clock, kst } from './hours.mjs';
-import { esc, dateText, genrankUrl, genrankCategory, newTab, DAYS } from './view.mjs';
+import { esc, dateText, genrankUrl, genrankCategory, genrankQuestion, newTab, DAYS } from './view.mjs';
 
 const AI_NAMES = [[/naver-ai-overview/, '네이버 AI 브리핑'], [/naver-ai-mode/, '네이버 AI 탭'], [/google-ai-overview/, '구글 AI 개요'], [/^openai\//, 'GPT'], [/^anthropic\//, 'Claude'], [/^google\//, 'Gemini']];
 export const aiName = (id, models = {}) => AI_NAMES.find(([re]) => re.test(id))?.[1] ?? models[id] ?? id;
@@ -55,7 +55,7 @@ export function sheetRows(sheet, date, { root = '', models = {} } = {}) {
   }).join('')}</ol></li>`).join('');
 }
 
-export const sheetSource = (sheet) => `<p class="ai">질문과 답: <a href="${esc(genrankCategory(sheet.kind))}" ${newTab}>GenRank.com ${sheet.kind === 'pet' ? '동물병원' : '소아과'} 카테고리</a>, ${dateText(sheet.week)} 주 측정. 동그라미와 점수는 이 앱이 ${sheet.kind === 'pet' ? '이름의 24시 표시' : '국립중앙의료원 진료 시간'}와 맞춰 매긴 것이며 AI나 병원의 실력이 아닙니다.</p>`;
+export const sheetSource = (sheet) => `<p class="ai">질문과 답: <a href="${esc(genrankQuestion(sheet.kind, sheet.slug))}" ${newTab}>GenRank.com “${esc(sheet.question)}” 페이지</a>, <a href="${esc(genrankCategory(sheet.kind))}" ${newTab}>${sheet.kind === 'pet' ? '동물병원' : '소아과'} 카테고리</a>, ${dateText(sheet.week)} 주 측정. 동그라미와 점수는 이 앱이 ${sheet.kind === 'pet' ? '이름의 24시 표시' : '국립중앙의료원 진료 시간'}와 맞춰 매긴 것이며 AI나 병원의 실력이 아닙니다.</p>`;
 
 export function shareText(sheet, date) {
   return `AI ${sheet.by.length}곳에 “${sheet.question}”라고 묻고 ${sheet.kind === 'pet' ? '24시 표시를 확인했더니' : `${whenText(date)} 기준으로 채점했더니`}: ${verdict(sheet, date)}`;

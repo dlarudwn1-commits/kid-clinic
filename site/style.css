@@ -194,3 +194,4 @@ body[data-tab] main>section{animation:page .22s ease-out}
 .hours .l{background:#FFD9A0}.hours .m{background:#BFE3CF}.hours .h{background:#7FCBA0}
 [data-sky=night] .hours .z{background:#071A21}
 .hours button[aria-pressed=true]{outline:4px solid var(--pen);outline-offset:-1px}
+.board .src{margin-left:auto;font-size:15px;color:var(--link);min-width:40px;justify-content:center}
