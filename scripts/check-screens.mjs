@@ -49,7 +49,7 @@ await Promise.all([390, 1280].map(async (width) => {
   expect((await names('#list')).join() === '견본둘소아과의원,견본달빛아동병원,견본밤샘아동병원', `일요일 오후 목록: ${await names('#list')}`);
   expect((await names('#closed-list')).join() === '견본하나소아청소년과의원', `닫힌 곳: ${await names('#closed-list')}`);
   expect((await names('#near-list')).join() === '견본가정의학과의원', `함께 보는 곳: ${await names('#near-list')}`);
-  expect(await page.locator('#list .call').first().getAttribute('href') === 'tel:02-000-0002', '전화 연결'); await page.waitForSelector('#sheet .answer'); expect(/2곳 중 문 연 곳은 1곳/.test(await page.innerText('#sheet-verdict')), `결과의 채점: ${await page.innerText('#sheet-verdict')}`); await look('kid');
+  expect(await page.locator('#list .call').first().getAttribute('href') === 'tel:02-000-0002', '전화 연결'); await page.waitForSelector('#sheet .answer'); expect(/2곳 중 문 연 곳은 1곳/.test(await page.innerText('#sheet-verdict')), `결과의 채점: ${await page.innerText('#sheet-verdict')}`); expect(await page.locator('#sheet-far').isHidden(), '가까우면 거리 안내 없음'); expect(/맞춰 본 3곳 가운데 AI가 말한 곳은 \d곳/.test(await page.innerText('#said')), `맞춰 본 수: ${await page.innerText('#said')}`); await look('kid');
   await page.fill('#time', '2026-12-28T10:00'); await until('#list', '견본하나'); expect((await names('#list'))[0] === '견본하나소아청소년과의원', `월요일 오전 첫 곳: ${await names('#list')}`);
   await page.fill('#time', '2027-01-01T16:00'); await until('#list', '견본달빛'); expect((await names('#list')).join() === '견본달빛아동병원,견본밤샘아동병원', `공휴일 오후: ${await names('#list')}`);
   await page.click('#now'); await until('#list', '견본둘'); expect((await names('#list'))[0] === '견본둘소아과의원', '지금으로 돌아가기');

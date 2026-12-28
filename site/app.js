@@ -144,23 +144,25 @@ async function getSheet(mine) {
 /** 25km 안에서 가장 가까운 동네의 AI 답안 */
 async function sheetNear(kind, me) {
   const [best] = info.sheets[kind].map(([slug, lat, lon]) => [slug, distance(me, { lat, lon })]).sort((a, b) => a[1] - b[1]);
-  return best && best[1] <= 25 ? load(`data/sheet/${kind}-${best[0]}.json`) : null;
+  return best && best[1] <= 25 ? { ...await load(`data/sheet/${kind}-${best[0]}.json`), km: best[1] } : null;
 }
 
 function drawSheet() {
   const s = state.sheet;
   const ok = Boolean(s?.by?.length);
   $('sheet').hidden = false;
-  for (const id of ['sheet-legend', 'sheet-rows', 'sheet-more', 'sheet-source']) $(id).hidden = !ok;
+  for (const id of ['sheet-far', 'sheet-legend', 'sheet-rows', 'sheet-more', 'sheet-source']) $(id).hidden = !ok;
   $('sheet-again').hidden = s !== 'failed';
   if (!ok) {
     $('sheet-title').textContent = s === 'failed' ? 'AI 답안을 불러오지 못했습니다' : '이 동네는 AI 답안이 없습니다';
-    $('sheet-verdict').textContent = s === 'failed' ? '위의 병원 목록은 그대로 쓸 수 있습니다.' : 'GenRank.com이 아직 재지 않는 동네입니다. 위의 병원 목록은 공공자료로 찾은 것입니다.';
+    $('sheet-verdict').textContent = s === 'failed' ? '병원 찾기는 그대로 쓸 수 있습니다.' : 'GenRank.com이 아직 재지 않는 동네입니다. 병원 찾기는 공공자료로 그대로 쓸 수 있습니다.';
     return;
   }
   const date = state.date ?? new Date();
   $('sheet-title').textContent = `AI에게 “${s.question}”라고 물었다면`;
   $('sheet-verdict').textContent = verdict(s, date);
+  $('sheet-far').hidden = s.km <= 8;
+  $('sheet-far').textContent = `내 위치에서 약 ${Math.round(s.km)}km 떨어진 동네의 답안입니다. 더 가까운 동네는 GenRank.com이 아직 재지 않습니다.`;
   $('sheet-legend').innerHTML = legend(s.kind);
   $('sheet-rows').innerHTML = sheetRows(s, date, { models: info.models });
   $('sheet-link').href = `${s.kind}/${s.slug}/`;
@@ -192,7 +194,9 @@ function draw() {
   $('closed').hidden = !closed.length;
   $('closed-list').innerHTML = closed.map((p) => placeCard(p, { date, km: p.km, week: info.week })).join('');
   if (state.sheet !== undefined) drawSheet();
-  if (list.length) { const said = list.slice(0, shown).filter((p) => p.ai).length; $('said').textContent += ` 아래 ${Math.min(shown, list.length)}곳 가운데 AI가 말한 곳은 ${said}곳입니다.`; }
+  // AI에게 물어본 동네의 병원만 센다. 묻지 않은 동네의 병원을 'AI가 말하지 않은 곳'이라고 하지 않는다.
+  const asked = list.slice(0, shown).filter((p) => p.ai || p.unsaid);
+  if (asked.length) $('said').textContent += ` 아래에서 AI 답과 맞춰 본 ${asked.length}곳 가운데 AI가 말한 곳은 ${asked.filter((p) => p.ai).length}곳입니다.`;
 }
 
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
