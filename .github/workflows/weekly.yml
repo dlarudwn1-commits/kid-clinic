@@ -11,6 +11,10 @@ on:
         description: 이번 주 GenRank 자료가 있어도 다시 받기
         type: boolean
         default: false
+      backfill:
+        description: 한 번만 받을 지난 주(쉼표로 나눔, 예 2026-12-20)
+        type: string
+        default: ''
 permissions:
   contents: write
   pages: write
@@ -35,6 +39,13 @@ jobs:
         env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
         run: npm run fetch:ai -- ${{ inputs.again && '--again' || '' }}
+      - name: 지난 주 AI 답 받기
+        if: inputs.backfill != ''
+        continue-on-error: true
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          WEEKS: ${{ inputs.backfill }}
+        run: node scripts/backfill-genrank.mjs "$WEEKS"
       - name: 병원 자료 받기
         if: github.event_name != 'push'
         continue-on-error: true
