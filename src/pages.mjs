@@ -1,5 +1,7 @@
 import { esc, dateText, DAYS, genrankUrl, genrankCategory, genrankQuestion, clinicPath, mapTo, mapAt, newTab, stateText } from './view.mjs';
 import { cardRows, cardSource } from './card.mjs';
+import { encodePaper } from './paper.mjs';
+import { qrSvg } from './qr.mjs';
 import { sheetRows, sheetSource, verdict, whenText, legend, aiName, weekTable, weekHtml, score } from './sheet.mjs';
 import { clock } from './hours.mjs';
 
@@ -8,7 +10,7 @@ export const KIND = {
   kid: { button: '아이가 아파요', what: '소아과', dir: 'kid' },
   pet: { button: '반려동물이 아파요', what: '동물병원', dir: 'pet' },
 };
-const SOS = `<aside class="sos" id="sos"><p>아이가 숨쉬기 힘들어하거나 의식이 없으면</p><a href="tel:119">119 전화</a></aside>`;
+const SOS = `<aside class="sos" id="sos"><p>숨쉬기 힘들거나 의식이 없으면</p><a href="tel:119">119 전화</a></aside>`;
 
 const kidArt = `<svg class="art" viewBox="0 0 160 130" aria-hidden="true"><g class="bob"><path d="M36 128c2-22 20-30 40-30s38 8 40 30z" fill="#fff"/><path d="M58 104q18 12 36 0l3 12q-21 12-42 0z" fill="#E23D2E"/><circle cx="33" cy="66" r="9" fill="#FFE3CC"/><circle cx="117" cy="66" r="9" fill="#FFE3CC"/><circle cx="75" cy="62" r="42" fill="#FFE3CC"/><path d="M32 58C30 18 62 10 82 14c24 2 38 20 36 44-12-4-20-10-26-20-12 12-36 20-60 20z" fill="#2B2320"/><path d="M80 14q4-10 14-8-4 4-4 10z" fill="#2B2320"/><g class="eyes"><circle cx="60" cy="68" r="4.5" fill="#2B2320"/><circle cx="91" cy="68" r="4.5" fill="#2B2320"/></g><ellipse cx="50" cy="80" rx="8" ry="5" fill="#F58B73"/><ellipse cx="101" cy="80" rx="8" ry="5" fill="#F58B73"/><path class="sad" d="M68 90q8-7 16 0" fill="none" stroke="#2B2320" stroke-width="4" stroke-linecap="round"/><path class="glad" d="M65 85q11 12 22 0" fill="none" stroke="#2B2320" stroke-width="4" stroke-linecap="round"/><g class="thermo"><path d="M86 89l38-15" stroke="#0B5C4B" stroke-width="10" stroke-linecap="round"/><path d="M97 84.5l22-8.7" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M97 84.5l14-5.5" stroke="#E23D2E" stroke-width="4" stroke-linecap="round"/></g></g></svg>`;
 const petArt = `<svg class="art" viewBox="0 0 160 130" aria-hidden="true"><g class="bob"><path d="M42 128c0-20 16-28 38-28s38 8 38 28z" fill="#fff"/><path d="M56 106q24 13 48 0" fill="none" stroke="#E23D2E" stroke-width="8"/><circle cx="80" cy="117" r="6" fill="#FFCB52"/><g class="ear"><path d="M46 32q-26 4-22 46 2 14 18 4z" fill="#7A4A2B"/></g><g class="ear r"><path d="M114 32q26 4 22 46-2 14-18 4z" fill="#7A4A2B"/></g><path d="M80 20c30 0 42 20 42 44 0 26-20 42-42 42S38 90 38 64c0-24 12-44 42-44z" fill="#fff"/><path d="M84 20c28 2 38 20 38 44-18 8-36-10-38-44z" fill="#C98A5A"/><g class="eyes"><circle cx="64" cy="62" r="4.5" fill="#2B2320"/><circle cx="96" cy="62" r="4.5" fill="#2B2320"/></g><ellipse cx="80" cy="78" rx="10" ry="7" fill="#2B2320"/><ellipse cx="77" cy="76" rx="3" ry="1.6" fill="#fff"/><path d="M80 85v5" stroke="#2B2320" stroke-width="4"/><path class="sad" d="M68 97q12-9 24 0" fill="none" stroke="#2B2320" stroke-width="4" stroke-linecap="round"/><path class="glad" d="M66 90q14 14 28 0" fill="none" stroke="#2B2320" stroke-width="4" stroke-linecap="round"/><path d="M44 26l70 12-4 14-70-13z" fill="#fff" stroke="#0B5C4B" stroke-width="3"/><path d="M73 36l14 2.5M81 30l-2.5 14" stroke="#E23D2E" stroke-width="5"/></g></svg>`;
@@ -26,15 +28,50 @@ export function lights({ all, night }) {
   return `<svg class="lights" viewBox="0 0 ${cols * 10} ${Math.ceil(all / cols) * 10}" role="img" aria-label="점 ${all}개 가운데 ${night}개만 켜져 있습니다"><path class="offs" d="${d(false)}"/><path class="ons" d="${d(true)}"/></svg>`;
 }
 
+const span = (h) => (h ? `${clock(h[0])}~${clock(h[1])}` : '쉼');
+
+/** 종이가 낡는 까닭을 실제로 바뀐 기록으로 보여 준다. */
+function aliveSection(ctx, root = '') {
+  const { churn, changes } = ctx;
+  const c = changes.example;
+  return `<section id="alive"><h2>냉장고 종이는 금방 낡습니다. 이 종이는 스스로 고칩니다</h2>
+${churn ? `<p class="fact"><b>AI가 말한 소아과, ${Math.round((Date.parse(ctx.week) - Date.parse(churn.week)) / 6048e5)}주 만에 ${Math.round(churn.gone / churn.all * 100)}%가 사라졌습니다</b></p>
+<p>${dateText(churn.week)} 주에 “동네 소아과 추천해 줘”라고 물었을 때 AI가 말한 이름 ${churn.all.toLocaleString('ko')}개 가운데 ${churn.gone}개는 ${dateText(ctx.week)} 주 답에 없습니다.</p>` : ''}
+${changes.count ? `<p>병원 진료 시간도 바뀝니다. ${changes.from === changes.to ? `${dateText(changes.from)} 하루에만` : `${dateText(changes.from)}부터 ${dateText(changes.to)}까지`} <b class="pen">${changes.count}곳</b>의 등록 시간이나 전화번호가 바뀌었습니다.</p>` : ''}
+${c ? `<div class="strip"><h3>실제로 바뀐 기록</h3><p><b>${esc(c.name)}</b> <span>${esc(c.addr.split(/\s+/).slice(0, 2).join(' '))}, ${dateText(c.date)}</span></p>${c.hours.slice(0, 3).map(([i, a, b]) => `<p>${DAYS[i]}요일 <s>${span(a)}</s> <b class="pen">${span(b)}</b></p>`).join('')}</div>` : ''}
+<ol class="steps"><li>응급표를 냉장고에 붙입니다.</li><li>몇 달 뒤 종이의 QR을 찍습니다.</li><li>바뀐 칸에 빨간 줄이 그어지고, 바꿔 갈 병원이 적힙니다. 지금 걸 곳은 맨 위에 크게 나옵니다.</li></ol>
+<p><a class="plain" href="${root}paper/">종이 다시 보기가 어떻게 되는지</a></p>
+<p class="ai">${churn ? `AI 답: <a href="${genrankCategory('kid')}" ${newTab}>GenRank.com 소아과 카테고리</a>, 두 주에 모두 잰 AI ${churn.models}곳과 동네 ${churn.towns}곳을 견줬습니다. ` : ''}진료 시간: 국립중앙의료원 자료를 받을 때마다 앞의 것과 견준 기록. QR에는 병원 번호만 들어 있고 위치와 막내 이름은 없습니다.</p></section>`;
+}
+
+/** QR로 여는 화면 */
+export function paperPage(ctx) {
+  const { card } = ctx.cards.get(ctx.homeTown);
+  const sample = encodePaper(card, ctx.publicDay);
+  return layout(ctx, {
+    path: 'paper/', script: 'paper.js', title: `냉장고 응급표가 아직 맞는지 확인하기 | ${TITLE}`,
+    description: '응급표의 QR을 찍으면 그사이 바뀐 병원과 시간을 빨간펜으로 고쳐 보여 주고, 지금 전화할 곳을 맨 위에 띄웁니다.',
+    body: `<section id="checked" hidden aria-live="polite"><h1 id="paper-title"></h1><p id="paper-note"></p><p><button type="button" class="plain" id="paper-again" hidden>다시 불러오기</button></p><div id="call-now"></div>
+<div class="fridge"><div class="paper"><ul id="paper-rows"></ul><p class="alarm">숨쉬기 힘들어하거나 의식이 없으면 바로 <a href="tel:119">119</a></p></div></div>
+<p id="paper-new" hidden><a class="plain" href="../#card">고친 내용으로 새 종이 만들기</a></p></section>
+<section id="intro"><p id="paper-bad" class="verdict" hidden>이 QR을 읽지 못했습니다. 종이를 다시 만들어 주세요.</p><h1>찍으면 스스로 고치는 응급표</h1>
+<p>냉장고에 붙인 응급표의 QR을 휴대폰 카메라로 찍으면 이 화면이 열립니다. 종이에 적힌 병원을 새로 받은 자료와 칸마다 견줘, 바뀐 곳에는 빨간 줄을 긋고 바꿔 갈 병원을 적습니다.</p>
+<p><a class="plain" href="?c=${esc(sample)}">${esc(ctx.homeTown)} 응급표의 QR을 찍은 것처럼 보기</a></p>
+<p><a class="plain" href="../#card">우리 집 응급표 만들기</a></p></section>
+${aliveSection(ctx, '../').replace(/<p><a class="plain" href="\.\.\/paper\/">[^\n]*\n/, '')}`,
+  });
+}
+
 /** 냉장고 문에 붙인 응급표 */
 function cardSection(ctx, name, { tools = false, root = '' } = {}) {
   const { card, ask, slug } = ctx.cards.get(name);
   return `<section id="card"><h2>냉장고에 붙이는 응급표</h2>
-<p>밤, 주말, 공휴일에 달려갈 병원을 미리 정해 두세요.</p>
+<p>밤, 주말, 공휴일에 달려갈 병원을 한 장에. 낡으면 종이가 알려 줍니다.</p>
 <div class="fridge"><div class="paper"><span class="magnet m1" aria-hidden="true">${kidFace}</span><span class="magnet m2" aria-hidden="true">${petFace}</span>
 <p class="sheet-title"><b id="card-title">우리 막내 응급표</b> <span id="card-place">${esc(name)}</span></p>
 <ul id="card-rows">${cardRows(card)}</ul>
-<p class="alarm">숨쉬기 힘들어하거나 의식이 없으면 바로 <a href="tel:119">119</a></p></div></div>
+<p class="alarm">숨쉬기 힘들어하거나 의식이 없으면 바로 <a href="tel:119">119</a></p>
+<div class="scan"><a id="card-qr" href="${esc(`${root}paper/?c=${encodePaper(card, ctx.publicDay)}`)}">${qrSvg(`${ctx.siteUrl}paper/?c=${encodePaper(card, ctx.publicDay)}`, '이 종이가 아직 맞는지 확인하는 QR')}</a><p><b>찍으면 바뀐 칸을 고쳐 줍니다</b>휴대폰 카메라로 찍으면 지금 걸 곳이 크게 나옵니다.</p></div></div></div>
 ${tools ? `<div id="card-tools" hidden><div class="when"><label for="card-pick">우리 동네로 바꾸기</label><select id="card-pick"><option>${esc(name)}</option></select><button type="button" class="plain" id="card-here">내 위치로 만들기</button></div>
 <div class="when"><button type="button" class="fill" id="card-send">가족에게 그림으로 보내기</button><button type="button" class="plain" id="card-print">인쇄하기</button></div></div><p id="card-said" role="status"></p>` : `<p><a class="plain" href="${root}#card">내 위치로 만들고 인쇄하기</a></p>`}
 <p class="ai" id="card-source">${cardSource(card, { ask, week: ctx.week })}</p></section>`;
@@ -98,6 +135,7 @@ export function homePage(ctx) {
 <button type="button" class="pick pet" data-kind="pet">${petArt}<b>반려동물이 아파요</b><span>가까운 동물병원 찾기</span></button>
 </div></section>
 ${ctx.cards.size ? cardSection(ctx, ctx.homeTown, { tools: true }) : ''}
+${ctx.fact ? aliveSection(ctx) : ''}
 <section id="extra"><p><button type="button" class="plain" id="holiday" hidden></button></p>
 <details class="naming"><summary>응급표와 버튼에 막내 이름 넣기</summary><form id="naming"><label>아이<input name="kid" maxlength="8" autocomplete="off" placeholder="예: 민준"></label><label>반려동물<input name="pet" maxlength="8" autocomplete="off" placeholder="예: 콩이"></label><button type="submit" class="plain">이름 넣기</button></form></details>
 <p class="note">병원을 찾을 때 위치를 물어봅니다. 위치는 이 기기 안에서만 쓰고 어디로도 보내지 않습니다.</p>

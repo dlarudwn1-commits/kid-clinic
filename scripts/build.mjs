@@ -6,13 +6,13 @@ import { createHash } from 'node:crypto';
 import { parseArgs } from 'node:util';
 import { Resvg } from '@resvg/resvg-js';
 import { cellOf, distance } from '../src/geo.mjs';
-import { match, isAllDay, isOtherField } from '../src/names.mjs';
+import { match, isAllDay, isOtherField, isKidClinic } from '../src/names.mjs';
 import { withArea } from '../src/public.mjs';
 import { ancestry, inRegion, placeWords } from '../src/regions.mjs';
 import { toPlace, clinicPath } from '../src/view.mjs';
 import { makeCard } from '../src/card.mjs';
 import { score, weekTable } from '../src/sheet.mjs';
-import { homePage, regionPage, clinicPage, kindPage, aboutPage, notFoundPage } from '../src/pages.mjs';
+import { homePage, regionPage, clinicPage, kindPage, paperPage, aboutPage, notFoundPage } from '../src/pages.mjs';
 import { ogImage } from './og.mjs';
 
 const { values: args } = parseArgs({ options: { data: { type: 'string', default: 'data' }, out: { type: 'string', default: 'dist' } } });
@@ -100,12 +100,36 @@ const exam = [...heard].map(([m, seen]) => ({ ai: m, all: seen.size, open: [...s
 // 일요일 저녁 8시에, AI가 말한 소아과 가운데 여는 곳이 하나도 없는 동네
 const kidRegions = regions.filter((r) => r.kind === 'kid' && r.sheet.by.length);
 const shut = kidRegions.map((r) => ({ slug: r.slug, name: r.name, ...score(r.sheet, sundayNight).total, week: weekTable(r.sheet) })).filter((r) => r.all && !r.open);
-const ctx = { siteUrl, cards, homeTown, fact, exam, shut, asked: kidRegions.length, models: ai.models ?? {}, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
+// 이전 주 답에 나온 이름 가운데 이번 주에 사라진 것. 두 주에 모두 잰 AI와 동네만 견준다.
+const past = existsSync(at('genrank', 'past')) ? (await readdir(at('genrank', 'past'))).filter((f) => f.endsWith('.json') && f.slice(0, 10) < ai.week).sort() : [];
+let churn = null;
+if (past.length) {
+  const before = await json(at('genrank', 'past', past[0]));
+  const seen = { all: 0, gone: 0, towns: 0 };
+  const models = new Set();
+  for (const b of before.kid) {
+    const n = ai.kid.find((x) => x.slug === b.slug);
+    if (!n?.by) continue;
+    const both = b.by.map(([m]) => m).filter((m) => n.by.some(([x]) => x === m));
+    const names = (by) => new Set(by.filter(([m]) => both.includes(m)).flatMap(([, s]) => s));
+    const [was, is] = [names(b.by), names(n.by)];
+    if (!both.length) continue;
+    both.forEach((m) => models.add(m));
+    seen.towns += 1; seen.all += was.size; seen.gone += [...was].filter((x) => !is.has(x)).length;
+  }
+  if (seen.all) churn = { week: before.week, models: models.size, ...seen };
+}
+const log = (await json(at('public', 'changes.json'), [])).filter((c) => !isOtherField(c.name));
+const kidLog = log.filter((c) => isKidClinic(c.name) && c.hours.some(([i]) => i < 7));
+const changes = { count: new Set(log.map((c) => c.id)).size, from: log[0]?.date, to: log.at(-1)?.date, example: kidLog.at(-1) ?? null };
+const publicDay = new Date(Date.parse(meta.fetchedAt ?? '2026-12-27T00:00:00Z') + 9 * 3600e3).toISOString().slice(0, 10);
+const ctx = { siteUrl, churn, changes, publicDay, cards, homeTown, fact, exam, shut, asked: kidRegions.length, models: ai.models ?? {}, fixture: Boolean(config.fixture), repoUrl: config.repoUrl ?? null, week: ai.week, publicAt: meta.fetchedAt, regions };
 
 await rm(args.out, { recursive: true, force: true });
 for (const d of ['', 'lib', 'og', 'fonts', 'data/kid', 'data/pet']) await mkdir(join(args.out, d), { recursive: true });
 await cp('site', args.out, { recursive: true });
-for (const f of ['geo', 'hours', 'names', 'view', 'sheet', 'card']) await writeFile(join(args.out, 'lib', `${f}.js`), (await readFile(`src/${f}.mjs`, 'utf8')).replace(/(from '\.\/\w+)\.mjs'/g, "$1.js'"));
+for (const f of ['geo', 'hours', 'names', 'view', 'sheet', 'card', 'paper', 'qr']) await writeFile(join(args.out, 'lib', `${f}.js`), (await readFile(`src/${f}.mjs`, 'utf8')).replace(/(from '\.\/\w+)\.mjs'/g, "$1.js'").replace("from 'qrcode-generator'", "from './qrcode.js'"));
+await cp('node_modules/qrcode-generator/dist/qrcode.mjs', join(args.out, 'lib', 'qrcode.js'));
 
 const cells = {};
 for (const kind of ['kid', 'pet']) {
@@ -113,9 +137,9 @@ for (const kind of ['kid', 'pet']) {
   for (const [c, list] of groups) await writeFile(join(args.out, 'data', kind, `${c}.json`), JSON.stringify(list));
   cells[kind] = [...groups.keys()].sort();
 }
-await writeFile(join(args.out, 'data', 'info.json'), JSON.stringify({ week: ai.week, cells, towns }));
+await writeFile(join(args.out, 'data', 'info.json'), JSON.stringify({ week: ai.week, publicAt: publicDay, cells, towns }));
 
-const pages = [['', homePage(ctx)], ['about/', aboutPage(ctx)], ...['kid', 'pet'].map((k) => [`${k}/`, kindPage(ctx, k)]), ...regions.map((r) => [`${r.kind}/${r.slug}/`, regionPage(ctx, r)]), ...[...clinics.values()].map((c) => [c.dir, clinicPage(ctx, { ...c, p: toPlace(c.kind, c.row) }), c.path])];
+const pages = [['', homePage(ctx)], ['about/', aboutPage(ctx)], ...(cards.size ? [['paper/', paperPage(ctx)]] : []), ...['kid', 'pet'].map((k) => [`${k}/`, kindPage(ctx, k)]), ...regions.map((r) => [`${r.kind}/${r.slug}/`, regionPage(ctx, r)]), ...[...clinics.values()].map((c) => [c.dir, clinicPage(ctx, { ...c, p: toPlace(c.kind, c.row) }), c.path])];
 for (const [path, html] of pages) {
   await mkdir(join(args.out, path), { recursive: true });
   await writeFile(join(args.out, path, 'index.html'), html);
@@ -143,7 +167,7 @@ await writeFile(join(args.out, 'fonts.css'), fontCss);
 
 // 앱 틀이 바뀌면 저장해 둔 것을 새로 받게 한다.
 const hash = createHash('sha256');
-for (const f of ['index.html', 'app.js', 'style.css', 'fonts.css', 'lib/view.js', 'lib/hours.js', 'lib/geo.js', 'lib/names.js', 'lib/sheet.js', 'lib/card.js', 'card.js']) hash.update(await readFile(join(args.out, f)));
+for (const f of ['index.html', 'app.js', 'style.css', 'fonts.css', 'lib/view.js', 'lib/hours.js', 'lib/geo.js', 'lib/names.js', 'lib/sheet.js', 'lib/card.js', 'lib/paper.js', 'lib/qr.js', 'card.js', 'paper.js']) hash.update(await readFile(join(args.out, f)));
 await writeFile(join(args.out, 'sw.js'), (await readFile('site/sw.js', 'utf8')).replace('__VERSION__', hash.digest('hex').slice(0, 10)));
 
 if (siteUrl && !ctx.fixture) {

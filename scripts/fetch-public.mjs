@@ -1,7 +1,8 @@
 // 소아청소년과 병·의원과 달빛어린이병원(국립중앙의료원), 영업 중인 동물병원(행정안전부)을 받는다.
-import { writeFile, mkdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import proj4 from 'proj4';
 import { parseItems, kidRow, petRow } from '../src/public.mjs';
+import { diffRows, keepRecent } from '../src/changes.mjs';
 
 const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, ''); // 붙여 넣을 때 섞인 빈칸과 줄바꿈을 뺀다
 if (!key) throw new Error('DATA_GO_KR_KEY가 없습니다.');
@@ -62,7 +63,13 @@ const jobs = {
     const [kidRows, moonRows] = [kids.map(kidRow).filter(Boolean), moon.map(kidRow).filter(Boolean)];
     console.log(`소아청소년과 ${kids.length}곳 중 ${kidRows.length}, 달빛어린이병원 ${moon.length}곳 중 ${moonRows.length}`);
     enough(kidRows, '소아과');
-    await writeFile('data/public/kid.json', lines(byId([...moonRows, ...kidRows])));
+    const next = byId([...moonRows, ...kidRows]);
+    const read = (f) => readFile(`data/public/${f}.json`, 'utf8').then(JSON.parse, () => []);
+    const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+    const found = diffRows(await read('kid'), next, today);
+    console.log(`진료 시간이나 번호가 바뀐 곳 ${found.length}곳`);
+    await writeFile('data/public/changes.json', lines([...keepRecent(await read('changes'), today), ...found]));
+    await writeFile('data/public/kid.json', lines(next));
     await writeFile('data/public/meta.json', `${JSON.stringify({ fetchedAt: new Date().toISOString(), moon: moonRows.map((r) => r[0]).sort() })}\n`);
   },
   동물병원: async () => {

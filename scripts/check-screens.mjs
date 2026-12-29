@@ -32,7 +32,7 @@ const audit = () => {
 };
 const browser = await chromium.launch();
 const problems = [];
-await Promise.all([390, 1280].map(async (width) => {
+await Promise.all([360, 390, 1280].map(async (width) => {
   const me = { latitude: 37.5663, longitude: 126.9779 };
   const ctx = await browser.newContext({ acceptDownloads: true, viewport: { width, height: 844 }, geolocation: me, permissions: ['geolocation'], timezoneId: 'America/New_York', serviceWorkers: 'block' });
   const page = await ctx.newPage();
@@ -68,6 +68,11 @@ await Promise.all([390, 1280].map(async (width) => {
   await page.goto(`${base}kid/sample-gu/`); await page.waitForFunction(() => document.querySelector('[data-at=now]').ariaPressed === 'true'); expect(/2곳 중 문 연 곳은 1곳/.test(await page.innerText('#verdict')), '지금으로 채점'); await page.click('.who-said summary'); await look('region-kid'); expect(await page.locator('.hours button').count() === 112, '헛걸음 시간표'); await page.click('.hours [data-at="6-20"]'); expect(/일요일 20:00/.test(await page.innerText('#sheet-when')), '시간표 칸으로 채점'); await page.click('[data-at=now]');
   await page.click('[data-at="4-21"]'); expect(/1월 1일 금요일 21:00/.test(await page.innerText('#sheet-when')), `금요일 밤: ${await page.innerText('#sheet-when')}`); await page.goto(`${base}kid/sample-gu/?at=2026-12-28T10:00`); expect(/2곳 중 문 연 곳은 2곳/.test(await page.innerText('#verdict')), `공유 주소의 시각: ${await page.innerText('#verdict')}`);
   await page.goto(`${base}kid/clinic/b/`); await page.waitForFunction(() => /22:00까지 진료/.test(document.querySelector('#state').textContent), null, { timeout: 4000 }).catch(() => problems.push(`${width} 실패: 병원 화면의 지금 상태`)); await look('clinic-kid'); await page.goto(`${base}kid/`); await look('kind-kid'); await page.goto(`${base}pet/`); await look('kind-pet'); await page.goto(`${base}pet/clinic/d/`); await look('clinic-pet'); await page.goto(`${base}pet/sample-gu/`); await look('region-pet'); await page.goto(`${base}about/`); await look('about');
+  await page.goto(`${base}paper/`); await look('paper'); await page.goto(`${base}paper/?c=x`); expect(await page.locator('#paper-bad').isVisible(), '깨진 QR 안내');
+  await page.goto(base); const link = await page.getAttribute('#card-qr', 'href'); await page.goto(new URL(link, base).href); await page.waitForSelector('#paper-rows .slot'); expect(/그대로 쓰셔도/.test(await page.innerText('#paper-title')) && /견본달빛/.test(await page.innerText('#call-now')), `종이 그대로: ${await page.innerText('#paper-title')}`); await look('paper-same');
+  await page.route('**/data/kid/*.json', async (r) => { const rows = await (await r.fetch()).json(); for (const x of rows) if (x[1] === '견본달빛아동병원') { x[2] = '02-000-0099'; x[6][6] = [540, 780]; } await r.fulfill({ json: rows }); });
+  await page.reload(); await page.waitForSelector('#paper-rows .slot'); expect(/칸이 바뀌었습니다/.test(await page.innerText('#paper-title')) && await page.locator('#paper-rows s').count() > 0, `바뀐 종이: ${await page.innerText('#paper-title')}`); await look('paper-changed'); await page.unroute('**/data/kid/*.json');
+  await page.route('**/data/**', (r) => r.abort()); await page.reload(); await page.waitForFunction(() => /불러오지 못했습니다/.test(document.querySelector('#paper-title').textContent)); await page.unroute('**/data/**'); await page.click('#paper-again'); await page.waitForSelector('#paper-rows .slot');
   const denied = await (await browser.newContext({ viewport: { width, height: 844 } })).newPage();
   await denied.goto(base); expect((await denied.innerText('.pick.kid span')) === '가까운 소아과 찾기', '허용 전에는 위치를 쓰지 않음'); await denied.click('[data-kind=pet]'); await denied.waitForFunction(() => /위치를 알 수 없습니다/.test(document.querySelector('#result-title').textContent));
   expect(await denied.locator('#town').isVisible(), '동네 고르기 보임'); await denied.selectOption('#town-pick', '견본'); await denied.waitForSelector('#list .place'); expect((await denied.locator('#list h3').first().innerText()).includes('견본'), '동네를 골라 찾기');

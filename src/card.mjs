@@ -10,15 +10,17 @@ export const SLOTS = [
   ['일요일 밤 8시', [6], 1200],
   ['공휴일 오후 3시', [7], 900],
 ];
-const opens = (hours, days, minute) => days.every((d) => hours[d] && minute >= hours[d][0] && minute < hours[d][1]);
+export const opensAt = (hours, days, minute) => days.every((d) => hours[d] && minute >= hours[d][0] && minute < hours[d][1]);
 
+/** 여러 날이면 가장 일찍 끝나는 날의 시각 */
+export const untilAt = (hours, days) => Math.min(...days.map((d) => hours[d][1]));
 /** 10km 안에서 AI가 말한 곳을 먼저, 없으면 20km 안에서 가장 가까운 곳. 전화번호가 있는 곳만 넣는다. places는 가까운 순서로 온다. */
-const nearest = (all) => { const list = all.filter((p) => p.tel); return list.find((p) => p.ai && p.km <= 10) ?? list.find((p) => p.km <= 20) ?? null; };
+export const nearest = (all) => { const list = all.filter((p) => p.tel); return list.find((p) => p.ai && p.km <= 10) ?? list.find((p) => p.km <= 20) ?? null; };
 
 export function makeCard(kids, pets) {
   const rows = SLOTS.map(([when, days, minute]) => {
-    const p = nearest(kids.filter((x) => x.main && opens(x.hours, days, minute)));
-    return { kind: 'kid', when, p, until: p ? Math.min(...days.map((d) => p.hours[d][1])) : null };
+    const p = nearest(kids.filter((x) => x.main && opensAt(x.hours, days, minute)));
+    return { kind: 'kid', when, p, until: p ? untilAt(p.hours, days) : null };
   });
   rows.push({ kind: 'pet', when: '반려동물, 밤에도', p: nearest(pets.filter((x) => x.allDay)), until: null });
   const got = rows.filter((r) => r.p);
@@ -26,7 +28,7 @@ export function makeCard(kids, pets) {
 }
 
 /** 병원마다 어디서 온 이름인지 적고 GenRank의 그 병원·질문 페이지로 잇는다. */
-function origin(p) {
+export function origin(p) {
   if (p.ai) return `<a href="${esc(genrankUrl(p.ai[0]))}" ${newTab}>AI ${p.ai[2]}곳 중 ${p.ai[1]}곳이 말한 병원</a>`;
   if (p.unsaid) return `<a href="${esc(genrankQuestion(p.kind, p.unsaid[1]))}" ${newTab}>AI 답에 없던 병원</a>`;
   return '<span>AI에게 묻지 않은 동네의 병원</span>';

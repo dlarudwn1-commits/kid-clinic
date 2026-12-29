@@ -44,7 +44,7 @@ function locate() {
 }
 
 function show(title, said = '') {
-  delete document.body.dataset.mine; $('start').hidden = true; for (const id of ['fact', 'exam', 'card', 'extra']) if ($(id)) $(id).hidden = true; $('result').hidden = false;
+  delete document.body.dataset.mine; $('start').hidden = true; for (const id of ['fact', 'exam', 'card', 'extra', 'alive']) if ($(id)) $(id).hidden = true; $('result').hidden = false;
   $('result-title').textContent = title; $('said').textContent = said;
 }
 
@@ -166,12 +166,13 @@ function draw() {
 for (const b of document.querySelectorAll('.pick')) b.addEventListener('click', () => find(b.dataset.kind));
 function home() {
   reset(); state = null; document.body.toggleAttribute('data-mine', mine.length > 0);
-  $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; for (const id of ['fact', 'exam', 'card', 'extra']) if ($(id)) $(id).hidden = false;
+  $('sos').hidden = false; $('result').hidden = true; $('start').hidden = false; for (const id of ['fact', 'exam', 'card', 'extra', 'alive']) if ($(id)) $(id).hidden = false;
 }
 
 /** 아래 탭으로 화면을 바꾼다. 스크립트가 없으면 모두 이어서 보인다. */
 function tab(name) {
   if (name === 'home') home();
+  document.body.classList.add('moved');
   document.body.dataset.tab = name;
   for (const b of document.querySelectorAll('.tabs button')) b.toggleAttribute('aria-current', b.dataset.tab === name);
   if (name === 'mine') drawMine();

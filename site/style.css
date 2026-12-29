@@ -1,3 +1,8 @@
+/* 화면 폭 규칙. 휴대폰을 먼저 만들고 넓은 화면에서 자리를 바꾼다. 자세한 규칙은 각 부분의 @media에 있다.
+   360~619px  한 단. 두 버튼을 나란히 두고 응급표가 휴대폰 한 화면에 들어간다. 엄지가 닿는 아래쪽에 탭을 둔다
+   620~999px  한 단. 응급표의 요일을 왼쪽 칸으로 옮긴다
+   1000px~    두 단. 왼쪽에서 찾고 오른쪽에 응급표를 붙여 둔다
+   글자 15px 이상, 누르는 곳 32px 이상(주요 단추 56px 이상), 대비 4.5:1 이상. scripts/check-screens.mjs가 폭 360·390·1280에서 잰다 */
 /* 브라우저의 강제 어둡게 기능이 색을 뒤집지 않게 한다. 밤 화면은 이 앱이 따로 갖고 있다. */
 :root{color-scheme:only light}
 :root{--green:#0B5C4B;--ink:#14231E;--paper:#EFF9F3;--card:#fff;--mute:#466059;--line:#B4CDC3;--link:#0B5C4B;--go:#0B5C4B;--go-ink:#fff;--go-edge:#063A2F;--on:#0B6B45;--off:#8A3B2E;--red:#C8261A;--red-text:#C8261A;--kid:#FFCB52;--kid-edge:#DE9F16;--pet:#A3DBF5;--pet-edge:#5AA9CE;--dark:#14231E;--body:"IBM Plex Sans KR",sans-serif;--round:"Jua","IBM Plex Sans KR",sans-serif}
@@ -27,7 +32,7 @@ h1{font:400 clamp(28px,7.4vw,42px)/1.25 var(--round)}
 h2{font:400 26px/1.3 var(--round)}
 .note{color:var(--mute);font-size:16px}
 .sos{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;border:3px solid var(--red);border-radius:20px;background:var(--card);padding:10px 10px 10px 18px}
-.sos p{flex:1 1 180px;line-height:1.4}
+.sos p{flex:1 1 130px;font-size:17px;line-height:1.35}
 .sos a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--red);color:#fff;font:400 22px/1 var(--round);text-decoration:none;border-radius:14px;box-shadow:0 4px 0 #8C140B}
 .sos a:active{transform:translateY(4px);box-shadow:none}
 
@@ -140,8 +145,8 @@ h1,h2{text-wrap:balance}
 
 /* 앱 화면: 아래 탭 */
 body[data-tab]{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
-body[data-tab=home]:not([data-mine]) #mine,body[data-tab=home] #towns,body[data-tab=mine] :is(#start,#result,#card,#extra,#exam,#fact,#towns,#sos,#install,#install-ios),body[data-tab=towns] :is(#start,#result,#card,#extra,#exam,#fact,#mine,#sos,#install,#install-ios){display:none!important}
-body[data-tab] main>section{animation:page .22s ease-out}
+body[data-tab=home]:not([data-mine]) #mine,body[data-tab=home] #towns,body[data-tab=mine] :is(#start,#result,#card,#extra,#alive,#exam,#fact,#towns,#sos,#install,#install-ios),body[data-tab=towns] :is(#start,#result,#card,#extra,#alive,#exam,#fact,#mine,#sos,#install,#install-ios){display:none!important}
+body.moved main>section{animation:page .22s ease-out}
 @keyframes page{from{opacity:.2;transform:translateY(8px)}}
 .tabs{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(100% - 32px,420px);display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:6px;border-radius:26px;background:var(--dark);z-index:5}
 [data-sky=night] .tabs{background:#0A222B;outline:2px solid var(--line)}
@@ -224,7 +229,28 @@ body[data-tab] main>section{animation:page .22s ease-out}
 #card-tools{display:grid;gap:12px}
 .who-said summary{cursor:pointer;display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--link);text-decoration:underline;text-underline-offset:4px}
 @media (min-width:620px){.fridge{padding:44px 40px 40px 74px}.fridge::before{left:26px;width:16px;height:260px}.paper{padding:40px 34px 24px}.slot{grid-template-columns:172px 1fr;padding:14px 0}.slot h3{grid-row:1/4;display:grid;align-content:start;font-size:20px}.slot h3 span{padding:9px 8px}}
-@media print{body.print-card :is(.skip,.top,footer,.tabs,main>:not(#card),#card>:not(.fridge),.route,.from){display:none!important}body.print-card .fridge{background:none;box-shadow:none;padding:0}body.print-card .fridge::before,body.print-card .magnet{display:none}body.print-card .paper{transform:none;box-shadow:none}body.print-card .tel{background:none;color:#C8261A;font-size:26px;padding:0}body.print-card .slot{padding:16px 0;break-inside:avoid}body.print-card{padding:0!important;background:#fff}body.print-card .slot{grid-template-columns:190px 1fr}body.print-card .slot h3{grid-row:1/4;display:grid;align-content:start;font-size:22px}}
+@media print{body.print-card :is(.skip,.top,footer,.tabs,main>:not(#card),#card>:not(.fridge),.route,.from){display:none!important}body.print-card .fridge{background:none;box-shadow:none;padding:0}body.print-card .fridge::before,body.print-card .magnet{display:none}body.print-card .qr{width:130px;height:130px}body.print-card .paper{transform:none;box-shadow:none}body.print-card .tel{background:none;color:#C8261A;font-size:26px;padding:0}body.print-card .slot{padding:16px 0;break-inside:avoid}body.print-card{padding:0!important;background:#fff}body.print-card .slot{grid-template-columns:190px 1fr}body.print-card .slot h3{grid-row:1/4;display:grid;align-content:start;font-size:22px}}
 /* 휴대폰에서는 두 버튼을 나란히 두어 응급표가 첫 화면에 걸쳐 보이게 한다 */
 @media (max-width:619px){.two{grid-template-columns:1fr 1fr;gap:12px}.pick{grid-template-columns:1fr;justify-items:center;text-align:center;align-content:start;padding:12px 8px 14px;row-gap:4px}.pick svg{grid-row:auto;width:64%;max-width:120px}.pick .art{margin:0 0 -2px}.pick b{font-size:24px}.pick span{font-size:16px;line-height:1.35}.fridge{padding-left:34px}}
 .tel{white-space:nowrap}
+
+/* 종이의 QR과 빨간펜 */
+.scan{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:center;border-top:2px dashed #C9D8CF;margin-top:12px;padding-top:12px}
+.scan a{display:block}.qr{display:block;width:112px;height:112px}
+.scan p{font-size:16px;line-height:1.4;color:#466059}.scan b{display:block;font:400 20px/1.25 var(--round);color:#14231E}
+.pen{font:400 21px/1.3 var(--round);color:var(--red-text)}
+p>.pen{font-size:1.15em}
+.paper .pen,.strip .pen{color:#C8261A}
+.paper .pen b{font-weight:400}.paper .pen span{color:#C8261A}
+s{color:inherit;text-decoration:line-through 3px #C8261A}
+.paper s,.strip s{color:#466059}
+.strip{background:#FFFDF6;color:#14231E;border-radius:4px;padding:16px;transform:rotate(-.6deg);box-shadow:0 4px 0 var(--line);display:grid;gap:4px;justify-self:start}
+.strip h3{font:400 16px/1.3 var(--round);color:#0B5C4B}.strip span{color:#466059;font-size:16px}
+.steps{margin:0;padding-left:1.4em;display:grid;gap:6px}.steps li::marker{font-family:var(--round);color:var(--link)}
+#call-now{display:grid;gap:10px}
+#paper-rows .slot:first-child{border-top:0}
+@media (min-width:1000px){body:has(#card-tools) :is(.top,main,footer){width:min(100% - 64px,1120px)}main:has(>#start:not([hidden])){grid-template-columns:minmax(0,1fr) 560px;column-gap:48px;align-items:start}main:has(>#start:not([hidden]))>*{grid-column:1/-1}main:has(>#start:not([hidden]))>:is(#start,#alive,#extra,#mine){grid-column:1}main:has(>#start:not([hidden]))>#card{grid-column:2;grid-row:2/7}#start .two{grid-template-columns:1fr}#start .pick{grid-template-columns:150px 1fr;justify-items:start;text-align:left;align-content:center;padding:14px 22px 14px 14px}#start .pick svg{grid-row:1/3;width:100%}#start .pick .art{margin:0 0 -14px}main:has(>#start:not([hidden]))>:is(#exam,#fact){max-width:760px}}
+#alive .fact b{font-size:clamp(28px,7.6vw,38px);display:block;line-height:1.2;text-wrap:balance}
+#call-now .call{flex-direction:column;gap:6px;text-align:center}
+@media (min-width:1000px){.tabs{position:absolute;top:7px;bottom:auto;width:330px;padding:4px;border-radius:18px}.tabs button{min-height:42px;grid-auto-flow:column;gap:6px;border-radius:14px}.tabs svg{width:20px;height:20px}.tabs i{top:4px;left:calc(100% - 20px)}body[data-tab]{padding-bottom:0}}
+@media (min-width:1000px){body:has(#card-tools) .top{padding-bottom:14px}}
