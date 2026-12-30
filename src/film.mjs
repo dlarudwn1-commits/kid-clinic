@@ -37,8 +37,11 @@ export function choose(candidates, { year = null, countries = null } = {}) {
   return a.links >= 5 && a.links >= b.links * 3 ? a : null;
 }
 
-/** 판본마다 길이가 다르면 가장 긴 것을 쓴다. 잘 시각을 넘기지 않게 하려는 것이다. */
+/** 판본마다 길이가 다르면 짧은 쪽에서 10% 안의 가장 긴 것을 쓰고, 그보다 긴 확장판은 따로 적는다 */
 export function runtime(minutes) {
-  const ok = minutes.map(Math.round).filter((m) => m >= 40 && m <= 400);
-  return ok.length ? { min: Math.max(...ok), cuts: Math.max(...ok) - Math.min(...ok) > 3 } : null;
+  const ok = minutes.map(Math.round).filter((m) => m >= 40 && m <= 400).sort((a, b) => a - b);
+  if (!ok.length) return null;
+  const min = ok.filter((m) => m <= ok[0] * 1.1).at(-1);
+  const long = ok.at(-1) > min ? ok.at(-1) : null;
+  return { min, ...(long && { long }) };
 }

@@ -31,7 +31,7 @@ const byTitle = new Map();
 for (const n of names.values()) for (const t of n.titles) byTitle.set(t, [...(byTitle.get(t) ?? []), n.slug]);
 for (const part of chunks([...byTitle.keys()], 60)) {
   const values = part.flatMap((t) => [`"${t}"@ko`, `"${t}"@en`]).join(' ');
-  for (const b of await sparql(`SELECT DISTINCT ?l ?f WHERE { VALUES ?l { ${values} } ?f rdfs:label|skos:altLabel ?l . ?f wdt:P2047 [] . }`)) for (const s of byTitle.get(b.l.value) ?? []) ids.get(s).add(idOf(b.f.value));
+  for (const b of await sparql(`SELECT DISTINCT ?l ?f WHERE { VALUES ?l { ${values} } ?f rdfs:label|skos:altLabel ?l . FILTER EXISTS { ?f wdt:P31/wdt:P279* wd:Q11424 } }`)) for (const s of byTitle.get(b.l.value) ?? []) ids.get(s).add(idOf(b.f.value));
   await sleep(500);
 }
 console.log('1단계', [...ids.values()].filter((x) => x.size).length);
@@ -61,14 +61,15 @@ for (const part of chunks([...new Set([...ids.values()].flatMap((s) => [...s]))]
   const rows = await sparql(`SELECT ?f ?amount ?unit ?date ?country ?ko ?links ?wiki ?rating ?genre WHERE {
     VALUES ?f { ${part.map((i) => `wd:${i}`).join(' ')} }
     FILTER EXISTS { ?f wdt:P31/wdt:P279* wd:Q11424 }
-    ?f p:P2047/psv:P2047 [ wikibase:quantityAmount ?amount ; wikibase:quantityUnit ?unit ] ; wikibase:sitelinks ?links .
+    ?f wikibase:sitelinks ?links .
+    OPTIONAL { ?f p:P2047/psv:P2047 [ wikibase:quantityAmount ?amount ; wikibase:quantityUnit ?unit ] }
     OPTIONAL { ?f wdt:P577 ?date } OPTIONAL { ?f wdt:P495/rdfs:label ?country FILTER(LANG(?country)="ko") }
     OPTIONAL { ?f rdfs:label ?ko FILTER(LANG(?ko)="ko") } OPTIONAL { ?wiki schema:about ?f ; schema:isPartOf <https://ko.wikipedia.org/> }
     OPTIONAL { ?f wdt:P3818/rdfs:label ?rating FILTER(LANG(?rating)="en") } }`);
   for (const b of rows) {
     const id = idOf(b.f.value);
     const cur = info.get(id) ?? { qid: id, minutes: new Set(), years: new Set(), countries: new Set(), links: Number(b.links.value), ko: b.ko?.value, wiki: b.wiki?.value, rating: b.rating?.value };
-    const k = { Q7727: 1, Q11574: 1 / 60, Q25235: 60 }[idOf(b.unit.value)];
+    const k = { Q7727: 1, Q11574: 1 / 60, Q25235: 60 }[b.unit && idOf(b.unit.value)];
     if (k) cur.minutes.add(Number(b.amount.value) * k);
     if (b.date) cur.years.add(Number(b.date.value.slice(0, 4)));
     if (b.country) cur.countries.add(b.country.value);
@@ -78,11 +79,17 @@ for (const part of chunks([...new Set([...ids.values()].flatMap((s) => [...s]))]
 }
 const films = []; const missed = [];
 for (const n of names.values()) {
-  const cands = [...ids.get(n.slug)].map((i) => info.get(i)).filter(Boolean).map((c) => ({ ...c, year: c.years.size ? Math.min(...c.years) : null, countries: [...c.countries], time: runtime([...c.minutes]) })).filter((c) => c.time);
+  // 길이가 없는 영화도 함께 견준다. 빼 놓고 고르면 제목만 같은 다른 영화가 남는다
+  const cands = [...ids.get(n.slug)].map((i) => info.get(i)).filter(Boolean).map((c) => ({ ...c, year: c.years.size ? Math.min(...c.years) : null, countries: [...c.countries], time: runtime([...c.minutes]) }));
   const c = choose(cands, { year: n.year, countries: n.countries.size ? [...n.countries] : null });
-  if (!c) { missed.push({ name: n.name, why: cands.length ? '같은 제목 여럿' : ids.get(n.slug).size ? '영화 아님 또는 길이 없음' : '못 찾음' }); continue; }
-  films.push({ slug: n.slug, name: n.name, title: c.ko && /[가-힣]/.test(c.ko) ? c.ko : n.titles[0], year: c.year, min: c.time.min, ...(c.time.cuts && { cuts: true }), countries: c.countries, rating: c.rating, wiki: c.wiki, qid: c.qid });
+  if (!c?.time) { missed.push({ name: n.name, why: c ? '길이 없음' : cands.length ? '같은 제목 여럿' : ids.get(n.slug).size ? '영화 아님' : '못 찾음' }); continue; }
+  const page = c.wiki && decodeURIComponent(c.wiki.split('/wiki/')[1]).replace(/_/g, ' ').replace(/\s*\([^)]*\)$/, '');
+  const same = films.find((f) => f.qid === c.qid);
+  if (same) { same.slugs.push(n.slug); continue; }
+  films.push({ slug: n.slug, slugs: [n.slug], title: page || (/[가-힣]/.test(c.ko ?? '') ? c.ko : n.titles[0]), year: c.year, ...c.time, countries: c.countries, rating: c.rating, wiki: c.wiki, qid: c.qid });
 }
+// 같은 영화의 이름이 여럿이면 한글 이름의 주소를 쓴다
+for (const f of films) f.slug = f.slugs.find((s) => /[가-힣]/.test(s)) ?? f.slugs[0];
 if (films.length < 50) throw new Error(`찾은 영화가 ${films.length}편뿐입니다. 저장된 자료를 그대로 둡니다.`);
 films.sort((a, b) => a.slug.localeCompare(b.slug));
 await writeFile('data/films.json', `${JSON.stringify({ week, checkedAt: new Date().toISOString().slice(0, 10), source: 'Wikidata (CC0)', asked: names.size, films, missed }, null, 1)}\n`);
