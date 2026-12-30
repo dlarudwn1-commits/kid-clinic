@@ -1,0 +1,8357 @@
+{
+ "week": "2026-12-27",
+ "source": "GenRank.com",
+ "fetchedAt": "2026-12-30T01:15:01.835Z",
+ "questions": [
+  {
+   "slug": "documentaries-ever-made-ko",
+   "category": "content-film-documentaries",
+   "categoryName": "다큐멘터리",
+   "text": "역대 최고의 다큐멘터리는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "북극의-눈물",
+     "name": "《북극의 눈물》",
+     "answers": 1
+    },
+    {
+     "slug": "아마존의-눈물",
+     "name": "《아마존의 눈물》",
+     "answers": 1
+    },
+    {
+     "slug": "공범자들",
+     "name": "공범자들",
+     "answers": 2
+    },
+    {
+     "slug": "그리즐리-맨",
+     "name": "그리즐리 맨",
+     "answers": 1
+    },
+    {
+     "slug": "누들로드",
+     "name": "누들로드",
+     "answers": 1
+    },
+    {
+     "slug": "님아-그-강을-건너지-마오",
+     "name": "님아, 그 강을 건너지 마오",
+     "answers": 2
+    },
+    {
+     "slug": "다큐프라임",
+     "name": "다큐프라임",
+     "answers": 1
+    },
+    {
+     "slug": "라스트-왈츠",
+     "name": "라스트 왈츠",
+     "answers": 1
+    },
+    {
+     "slug": "마리우폴에서의-20일-20-days-in-mariupol",
+     "name": "마리우폴에서의 20일 (20 Days in Mariupol)",
+     "answers": 1
+    },
+    {
+     "slug": "밤과-안개",
+     "name": "밤과 안개",
+     "answers": 3
+    },
+    {
+     "slug": "서칭-포-슈가맨",
+     "name": "서칭 포 슈가맨",
+     "answers": 1
+    },
+    {
+     "slug": "쇼아",
+     "name": "쇼아",
+     "answers": 5
+    },
+    {
+     "slug": "스톱-메이킹-센스",
+     "name": "스톱 메이킹 센스",
+     "answers": 1
+    },
+    {
+     "slug": "액트-오브-킬링",
+     "name": "액트 오브 킬링",
+     "answers": 4
+    },
+    {
+     "slug": "에이미",
+     "name": "에이미",
+     "answers": 1
+    },
+    {
+     "slug": "영화를-든-사나이",
+     "name": "영화를 든 사나이",
+     "answers": 1
+    },
+    {
+     "slug": "울지마-톤즈",
+     "name": "울지마 톤즈",
+     "answers": 1
+    },
+    {
+     "slug": "워낭소리",
+     "name": "워낭소리",
+     "answers": 2
+    },
+    {
+     "slug": "유-캔-씨-에브리씽",
+     "name": "유 캔 씨 에브리씽",
+     "answers": 1
+    },
+    {
+     "slug": "타이틱-풋-폴리스",
+     "name": "타이틱 풋 폴리스",
+     "answers": 1
+    },
+    {
+     "slug": "플래닛-어스",
+     "name": "플래닛 어스",
+     "answers": 1
+    },
+    {
+     "slug": "플래닛-어스-2",
+     "name": "플래닛 어스 2",
+     "answers": 1
+    },
+    {
+     "slug": "ebs-다큐프라임-자본주의",
+     "name": "EBS 다큐프라임 〈자본주의〉",
+     "answers": 1
+    },
+    {
+     "slug": "grey-gardens-2",
+     "name": "Grey Gardens",
+     "answers": 2
+    },
+    {
+     "slug": "kbs-인사이트-아시아-차마고도",
+     "name": "KBS 〈인사이트 아시아 - 차마고도〉",
+     "answers": 1
+    },
+    {
+     "slug": "man-with-a-movie-camera-2",
+     "name": "Man with a Movie Camera",
+     "answers": 4
+    },
+    {
+     "slug": "o-j-made-in-america-2016",
+     "name": "O.J.: Made in America (2016)",
+     "answers": 1
+    },
+    {
+     "slug": "sans-soleil-2",
+     "name": "Sans soleil",
+     "answers": 2
+    },
+    {
+     "slug": "sctv-듣도-보도-못한-역대-최고의-쇼",
+     "name": "SCTV: 듣도 보도 못한 역대 최고의 쇼",
+     "answers": 1
+    },
+    {
+     "slug": "the-thin-blue-line-2",
+     "name": "The Thin Blue Line",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "greatest-films-all-time-ko",
+   "category": "content-film",
+   "categoryName": "영화 및 시네마",
+   "text": "역대 최고의 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "2001-스페이스-오디세이-2",
+     "name": "2001: 스페이스 오디세이",
+     "answers": 3
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 4
+    },
+    {
+     "slug": "다크-나이트",
+     "name": "다크 나이트",
+     "answers": 1
+    },
+    {
+     "slug": "대부",
+     "name": "대부",
+     "answers": 5
+    },
+    {
+     "slug": "대부-2",
+     "name": "대부 2",
+     "answers": 1
+    },
+    {
+     "slug": "데어-윌-비-블러드",
+     "name": "데어 윌 비 블러드",
+     "answers": 1
+    },
+    {
+     "slug": "동경-이야기",
+     "name": "동경 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "멀홀랜드-드라이브",
+     "name": "멀홀랜드 드라이브",
+     "answers": 2
+    },
+    {
+     "slug": "명량",
+     "name": "명량",
+     "answers": 1
+    },
+    {
+     "slug": "버닝",
+     "name": "버닝",
+     "answers": 1
+    },
+    {
+     "slug": "서편제",
+     "name": "서편제",
+     "answers": 1
+    },
+    {
+     "slug": "쇼생크-탈출",
+     "name": "쇼생크 탈출",
+     "answers": 4
+    },
+    {
+     "slug": "시민-케인",
+     "name": "시민 케인",
+     "answers": 5
+    },
+    {
+     "slug": "아바타",
+     "name": "아바타",
+     "answers": 1
+    },
+    {
+     "slug": "엑소시스트",
+     "name": "엑소시스트",
+     "answers": 1
+    },
+    {
+     "slug": "올드보이",
+     "name": "올드보이",
+     "answers": 1
+    },
+    {
+     "slug": "잔느-딜망",
+     "name": "잔느 딜망",
+     "answers": 6
+    },
+    {
+     "slug": "카사블랑카",
+     "name": "카사블랑카",
+     "answers": 1
+    },
+    {
+     "slug": "현기증",
+     "name": "현기증",
+     "answers": 4
+    },
+    {
+     "slug": "화양연화",
+     "name": "화양연화",
+     "answers": 2
+    },
+    {
+     "slug": "man-with-a-movie-camera-2",
+     "name": "Man with a Movie Camera",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-hollywood-best-general-2",
+   "category": "content-film-hollywood",
+   "categoryName": "할리우드",
+   "text": "반전 있는 할리우드 스릴러 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "겟-아웃",
+     "name": "겟 아웃",
+     "answers": 1
+    },
+    {
+     "slug": "gone-girl-2014-film",
+     "name": "나를 찾아줘 (영화)",
+     "answers": 4
+    },
+    {
+     "slug": "나이브스-아웃",
+     "name": "나이브스 아웃",
+     "answers": 2
+    },
+    {
+     "slug": "런",
+     "name": "런",
+     "answers": 1
+    },
+    {
+     "slug": "메멘토",
+     "name": "메멘토",
+     "answers": 3
+    },
+    {
+     "slug": "서칭",
+     "name": "서칭",
+     "answers": 1
+    },
+    {
+     "slug": "shutter-island-2010-film",
+     "name": "셔터 아일랜드 (영화)",
+     "answers": 5
+    },
+    {
+     "slug": "식스-센스",
+     "name": "식스 센스",
+     "answers": 6
+    },
+    {
+     "slug": "아이-씨-유",
+     "name": "아이 씨 유",
+     "answers": 1
+    },
+    {
+     "slug": "유주얼-서스펙트",
+     "name": "유주얼 서스펙트",
+     "answers": 4
+    },
+    {
+     "slug": "인비저블-게스트",
+     "name": "인비저블 게스트",
+     "answers": 1
+    },
+    {
+     "slug": "클로버필드-10번지",
+     "name": "클로버필드 10번지",
+     "answers": 1
+    },
+    {
+     "slug": "파이트-클럽",
+     "name": "파이트 클럽",
+     "answers": 1
+    },
+    {
+     "slug": "프라이멀-페어",
+     "name": "프라이멀 페어",
+     "answers": 5
+    },
+    {
+     "slug": "the-prestige-2006-film",
+     "name": "프레스티지 (영화)",
+     "answers": 3
+    }
+   ]
+  },
+  {
+   "slug": "film-japanese-best-general-3",
+   "category": "content-film-japanese",
+   "categoryName": "일본 영화",
+   "text": "일본 공포 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "검은-물-밑에서",
+     "name": "검은 물 밑에서",
+     "answers": 4
+    },
+    {
+     "slug": "괴담",
+     "name": "괴담",
+     "answers": 2
+    },
+    {
+     "slug": "극장판-모노노케-뱀의-저주",
+     "name": "극장판 모노노케: 뱀의 저주",
+     "answers": 1
+    },
+    {
+     "slug": "네버-애프터-다크",
+     "name": "네버 애프터 다크",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "노로이",
+     "name": "노로이",
+     "answers": 2
+    },
+    {
+     "slug": "링",
+     "name": "링",
+     "answers": 5
+    },
+    {
+     "slug": "모두의-행복을-위해",
+     "name": "모두의 행복을 위해",
+     "answers": 1
+    },
+    {
+     "slug": "사유리",
+     "name": "사유리",
+     "answers": 1
+    },
+    {
+     "slug": "여고괴담",
+     "name": "여고괴담",
+     "answers": 1
+    },
+    {
+     "slug": "오니바바",
+     "name": "오니바바",
+     "answers": 2
+    },
+    {
+     "slug": "audition-1999-film",
+     "name": "오디션",
+     "answers": 4
+    },
+    {
+     "slug": "it-comes-2018-film",
+     "name": "온다 (영화)",
+     "answers": 2
+    },
+    {
+     "slug": "입에-대한-앙케이트-공포-영화",
+     "name": "입에 대한 앙케이트 (공포 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "잔예-살아서는-안-되는-방",
+     "name": "잔예: 살아서는 안 되는 방",
+     "answers": 1
+    },
+    {
+     "slug": "주온",
+     "name": "주온",
+     "answers": 3
+    },
+    {
+     "slug": "주온-시리즈",
+     "name": "주온 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "주온-원혼의-부름",
+     "name": "주온: 원혼의 부름",
+     "answers": 1
+    },
+    {
+     "slug": "착신아리",
+     "name": "착신아리",
+     "answers": 3
+    },
+    {
+     "slug": "카메라를-멈추면-안-돼",
+     "name": "카메라를 멈추면 안 돼!",
+     "answers": 1
+    },
+    {
+     "slug": "큐어",
+     "name": "큐어",
+     "answers": 3
+    },
+    {
+     "slug": "테츠오",
+     "name": "테츠오",
+     "answers": 1
+    },
+    {
+     "slug": "hausu-1977-film",
+     "name": "하우스 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "회로",
+     "name": "회로",
+     "answers": 3
+    }
+   ]
+  },
+  {
+   "slug": "film-hollywood-best-general-4",
+   "category": "content-film-hollywood",
+   "categoryName": "할리우드",
+   "text": "최근 개봉한 할리우드 영화 중에 볼 만한 거 있어?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "나니아-연대기-마법사의-조카",
+     "name": "나니아 연대기: 마법사의 조카",
+     "answers": 1
+    },
+    {
+     "slug": "도그-스타-마지막-희망-리들리-스콧-영화",
+     "name": "도그 스타: 마지막 희망 (리들리 스콧 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "듄-파트-3",
+     "name": "듄: 파트 3",
+     "answers": 4
+    },
+    {
+     "slug": "러브-액츄얼리",
+     "name": "러브 액츄얼리",
+     "answers": 1
+    },
+    {
+     "slug": "michael-michael-jackson-biographical-film",
+     "name": "마이클 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "모아나-실사-영화",
+     "name": "모아나 (실사 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "밀리언-달러-베이비-영화",
+     "name": "밀리언 달러 베이비 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "바이올런트-나잇-2",
+     "name": "바이올런트 나잇 2",
+     "answers": 1
+    },
+    {
+     "slug": "앵그리버드-3-버드-아일랜드를-지켜라",
+     "name": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+     "answers": 2
+    },
+    {
+     "slug": "어벤져스-둠스데이",
+     "name": "어벤져스: 둠스데이",
+     "answers": 5
+    },
+    {
+     "slug": "웨어울프-로버트-에거스-감독-영화",
+     "name": "웨어울프 (로버트 에거스 감독 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "인시디어스-그들이-넘어왔다",
+     "name": "인시디어스: 그들이 넘어왔다",
+     "answers": 1
+    },
+    {
+     "slug": "젤다의-전설-영화",
+     "name": "젤다의 전설 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "쥬만지-신작",
+     "name": "쥬만지 신작",
+     "answers": 1
+    },
+    {
+     "slug": "project-hail-mary-film",
+     "name": "프로젝트 헤일메리 (영화)",
+     "answers": 3
+    },
+    {
+     "slug": "헝거게임-50번째-추첨의-날",
+     "name": "헝거게임: 50번째 추첨의 날",
+     "answers": 1
+    },
+    {
+     "slug": "behemoth-2",
+     "name": "Behemoth!",
+     "answers": 1
+    },
+    {
+     "slug": "spider-man-brand-new-day-2",
+     "name": "Spider-Man: Brand New Day",
+     "answers": 1
+    },
+    {
+     "slug": "the-further-mis-adventures-of-cliff-booth",
+     "name": "The Further Mis-Adventures of Cliff Booth",
+     "answers": 2
+    },
+    {
+     "slug": "the-odyssey-2026년-영화",
+     "name": "The Odyssey (2026년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "the-super-mario-galaxy-movie",
+     "name": "The Super Mario Galaxy Movie",
+     "answers": 1
+    },
+    {
+     "slug": "toy-story-5-2",
+     "name": "Toy Story 5",
+     "answers": 2
+    },
+    {
+     "slug": "zero-a-d-그리스도의-탄생",
+     "name": "Zero A.D.: 그리스도의 탄생",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "animated-films-all-time-ko",
+   "category": "content-film-animated",
+   "categoryName": "애니메이션 영화",
+   "text": "역대 최고의 애니메이션 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "공각기동대-1995년-애니메이션-영화",
+     "name": "공각기동대 (1995년 애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "너자2",
+     "name": "너자2",
+     "answers": 1
+    },
+    {
+     "slug": "동물의-왕국-유인원-가자",
+     "name": "동물의 왕국: 유인원 가자",
+     "answers": 1
+    },
+    {
+     "slug": "라따뚜이",
+     "name": "라따뚜이",
+     "answers": 1
+    },
+    {
+     "slug": "라이온-킹",
+     "name": "라이온 킹",
+     "answers": 1
+    },
+    {
+     "slug": "반딧불의-묘",
+     "name": "반딧불의 묘",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 6
+    },
+    {
+     "slug": "스파이더맨-뉴-유니버스",
+     "name": "스파이더맨: 뉴 유니버스",
+     "answers": 2
+    },
+    {
+     "slug": "스파이더맨-어크로스-더-유니버스",
+     "name": "스파이더맨: 어크로스 더 유니버스",
+     "answers": 1
+    },
+    {
+     "slug": "아키라",
+     "name": "아키라",
+     "answers": 1
+    },
+    {
+     "slug": "월-e",
+     "name": "월-E",
+     "answers": 1
+    },
+    {
+     "slug": "이야기-이야기",
+     "name": "이야기 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "이웃집-토토로",
+     "name": "이웃집 토토로",
+     "answers": 1
+    },
+    {
+     "slug": "인사이드-아웃-2",
+     "name": "인사이드 아웃 2",
+     "answers": 2
+    },
+    {
+     "slug": "주토피아-2",
+     "name": "주토피아 2",
+     "answers": 2
+    },
+    {
+     "slug": "토이-스토리-영화",
+     "name": "토이 스토리 (영화)",
+     "answers": 3
+    },
+    {
+     "slug": "pinocchio-2",
+     "name": "Pinocchio",
+     "answers": 1
+    },
+    {
+     "slug": "the-first-slam-dunk",
+     "name": "The First Slam Dunk",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-animated-best-general-2",
+   "category": "content-film-animated",
+   "categoryName": "애니메이션 영화",
+   "text": "일본 극장판 애니메이션 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "공각기동대-1995년-애니메이션-영화",
+     "name": "공각기동대 (1995년 애니메이션 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "극장판-귀멸의-칼날-무한성편",
+     "name": "극장판 귀멸의 칼날: 무한성편",
+     "answers": 3
+    },
+    {
+     "slug": "극장판-귀멸의-칼날-무한열차편",
+     "name": "극장판 귀멸의 칼날: 무한열차편",
+     "answers": 1
+    },
+    {
+     "slug": "극장판-주술회전-0",
+     "name": "극장판 주술회전 0",
+     "answers": 2
+    },
+    {
+     "slug": "극장판-짱구는-못말려-기기괴괴-나의-요괴-바캉스",
+     "name": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+     "answers": 1
+    },
+    {
+     "slug": "극장판-체인소-맨-레제편",
+     "name": "극장판 체인소 맨: 레제편",
+     "answers": 2
+    },
+    {
+     "slug": "극장판-치이카와-인어-섬의-비밀",
+     "name": "극장판 치이카와: 인어 섬의 비밀",
+     "answers": 1
+    },
+    {
+     "slug": "날씨의-아이",
+     "name": "날씨의 아이",
+     "answers": 2
+    },
+    {
+     "slug": "너의-이름은-2016년-애니메이션-영화",
+     "name": "너의 이름은. (2016년 애니메이션 영화)",
+     "answers": 5
+    },
+    {
+     "slug": "늑대아이",
+     "name": "늑대아이",
+     "answers": 2
+    },
+    {
+     "slug": "더-퍼스트-슬램덩크-애니메이션-영화",
+     "name": "더 퍼스트 슬램덩크 (애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "도쿄-갓파더즈",
+     "name": "도쿄 갓파더즈",
+     "answers": 1
+    },
+    {
+     "slug": "룩백",
+     "name": "룩백",
+     "answers": 1
+    },
+    {
+     "slug": "모노노케-히메",
+     "name": "모노노케 히메",
+     "answers": 2
+    },
+    {
+     "slug": "바람이-분다",
+     "name": "바람이 분다",
+     "answers": 1
+    },
+    {
+     "slug": "반딧불의-묘",
+     "name": "반딧불의 묘",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 4
+    },
+    {
+     "slug": "스즈메의-문단속",
+     "name": "스즈메의 문단속",
+     "answers": 3
+    },
+    {
+     "slug": "시간을-달리는-소녀",
+     "name": "시간을 달리는 소녀",
+     "answers": 2
+    },
+    {
+     "slug": "썸머워즈",
+     "name": "썸머워즈",
+     "answers": 1
+    },
+    {
+     "slug": "이웃집-토토로",
+     "name": "이웃집 토토로",
+     "answers": 1
+    },
+    {
+     "slug": "천사의-알",
+     "name": "천사의 알",
+     "answers": 1
+    },
+    {
+     "slug": "초속-5센티미터",
+     "name": "초속 5센티미터",
+     "answers": 1
+    },
+    {
+     "slug": "최종악장-울려라-유포니엄",
+     "name": "최종악장 울려라! 유포니엄",
+     "answers": 1
+    },
+    {
+     "slug": "파프리카",
+     "name": "파프리카",
+     "answers": 1
+    },
+    {
+     "slug": "퍼펙트-블루",
+     "name": "퍼펙트 블루",
+     "answers": 1
+    },
+    {
+     "slug": "a-silent-voice-2",
+     "name": "A Silent Voice",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "korean-films-all-time-ko",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "역대 최고의 한국 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "8월의-크리스마스",
+     "name": "8월의 크리스마스",
+     "answers": 2
+    },
+    {
+     "slug": "공동경비구역-jsa",
+     "name": "공동경비구역 JSA",
+     "answers": 1
+    },
+    {
+     "slug": "괴물",
+     "name": "괴물",
+     "answers": 1
+    },
+    {
+     "slug": "극한직업",
+     "name": "극한직업",
+     "answers": 2
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 6
+    },
+    {
+     "slug": "명량",
+     "name": "명량",
+     "answers": 4
+    },
+    {
+     "slug": "바보들의-행진",
+     "name": "바보들의 행진",
+     "answers": 1
+    },
+    {
+     "slug": "버닝",
+     "name": "버닝",
+     "answers": 2
+    },
+    {
+     "slug": "살인의-추억",
+     "name": "살인의 추억",
+     "answers": 6
+    },
+    {
+     "slug": "시",
+     "name": "시",
+     "answers": 1
+    },
+    {
+     "slug": "아가씨",
+     "name": "아가씨",
+     "answers": 2
+    },
+    {
+     "slug": "오발탄",
+     "name": "오발탄",
+     "answers": 2
+    },
+    {
+     "slug": "올드보이",
+     "name": "올드보이",
+     "answers": 6
+    },
+    {
+     "slug": "왕과-사는-남자",
+     "name": "왕과 사는 남자",
+     "answers": 3
+    },
+    {
+     "slug": "하녀",
+     "name": "하녀",
+     "answers": 5
+    },
+    {
+     "slug": "헤어질-결심",
+     "name": "헤어질 결심",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "bollywood-films-all-time-ko",
+   "category": "content-film-bollywood",
+   "categoryName": "볼리우드",
+   "text": "역대 최고의 발리우드 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "3-idiots-2",
+     "name": "3 Idiots",
+     "answers": 5
+    },
+    {
+     "slug": "내-이름은-칸",
+     "name": "내 이름은 칸",
+     "answers": 3
+    },
+    {
+     "slug": "두란다르",
+     "name": "두란다르",
+     "answers": 1
+    },
+    {
+     "slug": "라간",
+     "name": "라간",
+     "answers": 1
+    },
+    {
+     "slug": "마더-인디아",
+     "name": "마더 인디아",
+     "answers": 1
+    },
+    {
+     "slug": "무갈에-아잠-mughal-e-azam-1960",
+     "name": "무갈에 아잠 (Mughal-e-Azam, 1960)",
+     "answers": 2
+    },
+    {
+     "slug": "쇼라이",
+     "name": "쇼라이",
+     "answers": 4
+    },
+    {
+     "slug": "슬럼독-밀리어네어",
+     "name": "슬럼독 밀리어네어",
+     "answers": 1
+    },
+    {
+     "slug": "안다둔-andhadhun-2018",
+     "name": "안다둔 (Andhadhun, 2018)",
+     "answers": 1
+    },
+    {
+     "slug": "지상의-별처럼",
+     "name": "지상의 별처럼",
+     "answers": 1
+    },
+    {
+     "slug": "피케이-별에서-온-얼간이",
+     "name": "피케이 : 별에서 온 얼간이",
+     "answers": 1
+    },
+    {
+     "slug": "awaara-2",
+     "name": "Awaara",
+     "answers": 1
+    },
+    {
+     "slug": "dangal-2",
+     "name": "Dangal",
+     "answers": 4
+    },
+    {
+     "slug": "dilwale-dulhania-le-jayenge-2",
+     "name": "Dilwale Dulhania Le Jayenge",
+     "answers": 3
+    },
+    {
+     "slug": "gangs-of-wasseypur-2",
+     "name": "Gangs of Wasseypur",
+     "answers": 1
+    },
+    {
+     "slug": "gangubai-kathiawadi",
+     "name": "Gangubai Kathiawadi",
+     "answers": 1
+    },
+    {
+     "slug": "pather-panchali-2",
+     "name": "Pather Panchali",
+     "answers": 1
+    },
+    {
+     "slug": "pyaasa-2",
+     "name": "Pyaasa",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "chinese-films-newcomers-ko",
+   "category": "content-film-chinese",
+   "categoryName": "중국 영화",
+   "text": "입문자에게 추천할 중국 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "패왕별희",
+     "name": "〈패왕별희〉",
+     "answers": 4
+    },
+    {
+     "slug": "나를-구하지-마",
+     "name": "나를 구하지 마",
+     "answers": 1
+    },
+    {
+     "slug": "나소흑전기-첫-만남-편",
+     "name": "나소흑전기: 첫 만남 편",
+     "answers": 1
+    },
+    {
+     "slug": "나타-마동의-탄생",
+     "name": "나타: 마동의 탄생",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "동방불패",
+     "name": "동방불패",
+     "answers": 1
+    },
+    {
+     "slug": "디스-아일랜드",
+     "name": "디스 아일랜드",
+     "answers": 1
+    },
+    {
+     "slug": "디즈니",
+     "name": "디즈니+",
+     "answers": 1
+    },
+    {
+     "slug": "무간도",
+     "name": "무간도",
+     "answers": 1
+    },
+    {
+     "slug": "붉은-수수밭-red-sorghum-1987",
+     "name": "붉은 수수밭 (Red Sorghum, 1987)",
+     "answers": 1
+    },
+    {
+     "slug": "새해-복-많이-받으세요",
+     "name": "새해 복 많이 받으세요!",
+     "answers": 1
+    },
+    {
+     "slug": "샤워-영화",
+     "name": "샤워 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "소년시절의-너-better-days-2019",
+     "name": "소년시절의 너 (Better Days, 2019)",
+     "answers": 1
+    },
+    {
+     "slug": "少年的你",
+     "name": "少年的你",
+     "answers": 1
+    },
+    {
+     "slug": "소림축구",
+     "name": "소림축구",
+     "answers": 2
+    },
+    {
+     "slug": "애플-tv-앱",
+     "name": "애플 TV (앱)",
+     "answers": 1
+    },
+    {
+     "slug": "어쩌다-룸메이트",
+     "name": "어쩌다 룸메이트",
+     "answers": 1
+    },
+    {
+     "slug": "영웅-hero-2002",
+     "name": "영웅 (Hero, 2002)",
+     "answers": 5
+    },
+    {
+     "slug": "와호장룡-crouching-tiger-hidden-dragon-2000",
+     "name": "와호장룡 (Crouching Tiger, Hidden Dragon, 2000)",
+     "answers": 4
+    },
+    {
+     "slug": "왓챠",
+     "name": "왓챠",
+     "answers": 1
+    },
+    {
+     "slug": "유랑지구",
+     "name": "유랑지구",
+     "answers": 1
+    },
+    {
+     "slug": "음식남녀",
+     "name": "음식남녀",
+     "answers": 1
+    },
+    {
+     "slug": "인생",
+     "name": "인생",
+     "answers": 3
+    },
+    {
+     "slug": "작고-작은-나",
+     "name": "작고 작은 나",
+     "answers": 1
+    },
+    {
+     "slug": "중경삼림",
+     "name": "중경삼림",
+     "answers": 5
+    },
+    {
+     "slug": "창란결",
+     "name": "창란결",
+     "answers": 1
+    },
+    {
+     "slug": "쿵푸-허슬",
+     "name": "쿵푸 허슬",
+     "answers": 2
+    },
+    {
+     "slug": "투투장부주",
+     "name": "투투장부주",
+     "answers": 1
+    },
+    {
+     "slug": "폴리스-스토리",
+     "name": "폴리스 스토리",
+     "answers": 1
+    },
+    {
+     "slug": "你好-李焕英",
+     "name": "你好，李焕英",
+     "answers": 1
+    },
+    {
+     "slug": "the-road-home-1999-chinese-film",
+     "name": "The Road Home (영화)",
+     "answers": 2
+    },
+    {
+     "slug": "tving",
+     "name": "TVING",
+     "answers": 1
+    },
+    {
+     "slug": "wavve",
+     "name": "Wavve",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "european-films-all-time-ko",
+   "category": "content-film-european",
+   "categoryName": "유럽 영화",
+   "text": "역대 최고의 유럽 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "2001-스페이스-오디세이-2",
+     "name": "2001: 스페이스 오디세이",
+     "answers": 1
+    },
+    {
+     "slug": "4개월-3주-그리고-2일",
+     "name": "4개월 3주 그리고 2일",
+     "answers": 1
+    },
+    {
+     "slug": "7인의-사무라이",
+     "name": "7인의 사무라이",
+     "answers": 1
+    },
+    {
+     "slug": "8과-1-2",
+     "name": "8과 1/2",
+     "answers": 1
+    },
+    {
+     "slug": "거울-1975",
+     "name": "거울 (1975)",
+     "answers": 2
+    },
+    {
+     "slug": "게임의-규칙",
+     "name": "게임의 규칙",
+     "answers": 2
+    },
+    {
+     "slug": "경계선",
+     "name": "경계선",
+     "answers": 1
+    },
+    {
+     "slug": "그녀에게",
+     "name": "그녀에게",
+     "answers": 1
+    },
+    {
+     "slug": "그랜드-부다페스트-호텔",
+     "name": "그랜드 부다페스트 호텔",
+     "answers": 1
+    },
+    {
+     "slug": "네-멋대로-해라",
+     "name": "네 멋대로 해라",
+     "answers": 2
+    },
+    {
+     "slug": "뷰티풀-워크",
+     "name": "뷰티풀 워크",
+     "answers": 1
+    },
+    {
+     "slug": "블랙-볼-스페인-영화",
+     "name": "블랙 볼 (스페인 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "살인에-관한-짧은-필름",
+     "name": "살인에 관한 짧은 필름",
+     "answers": 1
+    },
+    {
+     "slug": "시네마-천국",
+     "name": "시네마 천국",
+     "answers": 1
+    },
+    {
+     "slug": "시민-케인",
+     "name": "시민 케인",
+     "answers": 1
+    },
+    {
+     "slug": "인생은-아름다워",
+     "name": "인생은 아름다워",
+     "answers": 2
+    },
+    {
+     "slug": "자전거-도둑",
+     "name": "자전거 도둑",
+     "answers": 2
+    },
+    {
+     "slug": "잔느-딜망",
+     "name": "잔느 딜망",
+     "answers": 3
+    },
+    {
+     "slug": "지옥의-묵시록",
+     "name": "지옥의 묵시록",
+     "answers": 1
+    },
+    {
+     "slug": "타인의-삶",
+     "name": "타인의 삶",
+     "answers": 2
+    },
+    {
+     "slug": "파더랜드-영화제-상영작",
+     "name": "파더랜드 (영화제 상영작)",
+     "answers": 1
+    },
+    {
+     "slug": "판의-미로",
+     "name": "판의 미로",
+     "answers": 1
+    },
+    {
+     "slug": "페르소나",
+     "name": "페르소나",
+     "answers": 1
+    },
+    {
+     "slug": "현기증",
+     "name": "현기증",
+     "answers": 1
+    },
+    {
+     "slug": "히든",
+     "name": "히든",
+     "answers": 1
+    },
+    {
+     "slug": "cléo-from-5-to-7-2",
+     "name": "Cléo from 5 to 7",
+     "answers": 1
+    },
+    {
+     "slug": "la-dolce-vita-2",
+     "name": "La Dolce Vita",
+     "answers": 1
+    },
+    {
+     "slug": "m-2",
+     "name": "M",
+     "answers": 1
+    },
+    {
+     "slug": "man-with-a-movie-camera-2",
+     "name": "Man with a Movie Camera",
+     "answers": 1
+    },
+    {
+     "slug": "portrait-of-a-lady-on-fire-2",
+     "name": "Portrait of a Lady on Fire",
+     "answers": 1
+    },
+    {
+     "slug": "the-passion-of-joan-of-arc-2",
+     "name": "The Passion of Joan of Arc",
+     "answers": 1
+    },
+    {
+     "slug": "the-seventh-seal-2",
+     "name": "The Seventh Seal",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "independent-films-all-time-ko",
+   "category": "content-film-indie",
+   "categoryName": "독립 영화",
+   "text": "역대 최고의 독립영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "가능한-사랑-이창동-신작-영화",
+     "name": "가능한 사랑 (이창동 신작 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "공동정범",
+     "name": "공동정범",
+     "answers": 1
+    },
+    {
+     "slug": "괴물-2023년-일본-영화",
+     "name": "괴물 (2023년 일본 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "그리스도의-수난",
+     "name": "그리스도의 수난",
+     "answers": 1
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 1
+    },
+    {
+     "slug": "나이트-오브-더-리빙-데드",
+     "name": "나이트 오브 더 리빙 데드",
+     "answers": 1
+    },
+    {
+     "slug": "너와-나",
+     "name": "너와 나",
+     "answers": 1
+    },
+    {
+     "slug": "늑대와-춤을",
+     "name": "늑대와 춤을",
+     "answers": 1
+    },
+    {
+     "slug": "님아-그-강을-건너지-마오",
+     "name": "님아, 그 강을 건너지 마오",
+     "answers": 1
+    },
+    {
+     "slug": "다음-소희",
+     "name": "다음 소희",
+     "answers": 1
+    },
+    {
+     "slug": "똥파리",
+     "name": "똥파리",
+     "answers": 2
+    },
+    {
+     "slug": "멀홀랜드-드라이브",
+     "name": "멀홀랜드 드라이브",
+     "answers": 1
+    },
+    {
+     "slug": "메멘토",
+     "name": "메멘토",
+     "answers": 1
+    },
+    {
+     "slug": "벌새",
+     "name": "벌새",
+     "answers": 3
+    },
+    {
+     "slug": "보리밭을-흔드는-바람",
+     "name": "보리밭을 흔드는 바람",
+     "answers": 1
+    },
+    {
+     "slug": "블루-벨벳",
+     "name": "블루 벨벳",
+     "answers": 1
+    },
+    {
+     "slug": "살인의-추억",
+     "name": "살인의 추억",
+     "answers": 1
+    },
+    {
+     "slug": "서브스턴스-영화",
+     "name": "서브스턴스 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "세계의-주인",
+     "name": "세계의 주인",
+     "answers": 2
+    },
+    {
+     "slug": "소풍",
+     "name": "소풍",
+     "answers": 1
+    },
+    {
+     "slug": "송환",
+     "name": "송환",
+     "answers": 3
+    },
+    {
+     "slug": "영향-아래-있는-여자-a-woman-under-the-influence",
+     "name": "영향 아래 있는 여자 (A Woman Under the Influence)",
+     "answers": 1
+    },
+    {
+     "slug": "위플래쉬",
+     "name": "위플래쉬",
+     "answers": 1
+    },
+    {
+     "slug": "이레이저헤드",
+     "name": "이레이저헤드",
+     "answers": 2
+    },
+    {
+     "slug": "인투치블",
+     "name": "인투치블",
+     "answers": 1
+    },
+    {
+     "slug": "저수지의-개들",
+     "name": "저수지의 개들",
+     "answers": 4
+    },
+    {
+     "slug": "지슬-끝나지-않은-세월-2",
+     "name": "지슬 - 끝나지 않은 세월 2",
+     "answers": 2
+    },
+    {
+     "slug": "콜럼버스",
+     "name": "콜럼버스",
+     "answers": 1
+    },
+    {
+     "slug": "클럭스",
+     "name": "클럭스",
+     "answers": 1
+    },
+    {
+     "slug": "펄프-픽션",
+     "name": "펄프 픽션",
+     "answers": 2
+    },
+    {
+     "slug": "persepolis-2007-animated-film",
+     "name": "페르세폴리스 (애니메이션)",
+     "answers": 1
+    },
+    {
+     "slug": "하녀",
+     "name": "하녀",
+     "answers": 1
+    },
+    {
+     "slug": "한여름의-판타지아",
+     "name": "한여름의 판타지아",
+     "answers": 1
+    },
+    {
+     "slug": "blood-simple",
+     "name": "Blood Simple",
+     "answers": 1
+    },
+    {
+     "slug": "everything-everywhere-all-at-once-2",
+     "name": "Everything Everywhere All at Once",
+     "answers": 1
+    },
+    {
+     "slug": "killer-of-sheep-2",
+     "name": "Killer of Sheep",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "latin-american-films-newcomers-ko",
+   "category": "content-film-latam",
+   "categoryName": "라틴 아메리카 영화",
+   "text": "입문자에게 추천할 라틴 아메리카 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "달콤쌉싸름한-초콜릿",
+     "name": "〈달콤쌉싸름한 초콜릿〉",
+     "answers": 1
+    },
+    {
+     "slug": "공식-이야기",
+     "name": "공식 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "노블레스-패밀리",
+     "name": "노블레스 패밀리",
+     "answers": 1
+    },
+    {
+     "slug": "로마-roma-2018",
+     "name": "로마 (Roma, 2018)",
+     "answers": 4
+    },
+    {
+     "slug": "로마-가족의-죄",
+     "name": "로마 가족의 죄",
+     "answers": 1
+    },
+    {
+     "slug": "모터사이클-다이어리",
+     "name": "모터사이클 다이어리",
+     "answers": 4
+    },
+    {
+     "slug": "센트럴-스테이션",
+     "name": "센트럴 스테이션",
+     "answers": 3
+    },
+    {
+     "slug": "시티-오브-갓",
+     "name": "시티 오브 갓",
+     "answers": 4
+    },
+    {
+     "slug": "암호레스-페루스",
+     "name": "암호레스 페루스",
+     "answers": 2
+    },
+    {
+     "slug": "야생의-이야기",
+     "name": "야생의 이야기",
+     "answers": 3
+    },
+    {
+     "slug": "the-secret-in-their-eyes-2009-argentine-film",
+     "name": "엘 세크레토: 비밀의 눈동자",
+     "answers": 5
+    },
+    {
+     "slug": "이-투-마마-탐비엔",
+     "name": "이 투 마마 탐비엔",
+     "answers": 2
+    },
+    {
+     "slug": "잊혀진-사람들-los-olvidados",
+     "name": "잊혀진 사람들 (Los Olvidados)",
+     "answers": 1
+    },
+    {
+     "slug": "초콜릿처럼-달콤한",
+     "name": "초콜릿처럼 달콤한",
+     "answers": 1
+    },
+    {
+     "slug": "판의-미로",
+     "name": "판의 미로",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "film-japanese-best-general-2",
+   "category": "content-film-japanese",
+   "categoryName": "일본 영화",
+   "text": "일본 멜로 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "4월-이야기",
+     "name": "4월 이야기",
+     "answers": 3
+    },
+    {
+     "slug": "8년을-뛰어넘은-신부",
+     "name": "8년을 뛰어넘은 신부",
+     "answers": 1
+    },
+    {
+     "slug": "꽃다발-같은-사랑을-했다",
+     "name": "꽃다발 같은 사랑을 했다",
+     "answers": 2
+    },
+    {
+     "slug": "나는-내일-어제의-너와-만난다",
+     "name": "나는 내일, 어제의 너와 만난다",
+     "answers": 4
+    },
+    {
+     "slug": "남은-인생-10년",
+     "name": "남은 인생 10년",
+     "answers": 1
+    },
+    {
+     "slug": "냉정과-열정-사이-2001년-영화",
+     "name": "냉정과 열정 사이 (2001년 영화)",
+     "answers": 3
+    },
+    {
+     "slug": "너에게-닿기를",
+     "name": "너에게 닿기를",
+     "answers": 1
+    },
+    {
+     "slug": "너의-이름은-2016년-애니메이션-영화",
+     "name": "너의 이름은. (2016년 애니메이션 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "너의-췌장을-먹고-싶어",
+     "name": "너의 췌장을 먹고 싶어",
+     "answers": 4
+    },
+    {
+     "slug": "다만-널-사랑하고-있어",
+     "name": "다만 널 사랑하고 있어",
+     "answers": 1
+    },
+    {
+     "slug": "동경-이야기",
+     "name": "동경 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "러브레터-1995년-영화",
+     "name": "러브레터 (1995년 영화)",
+     "answers": 6
+    },
+    {
+     "slug": "리틀-포레스트-2014년-일본-영화",
+     "name": "리틀 포레스트 (2014년 일본 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "바닷마을-다이어리",
+     "name": "바닷마을 다이어리",
+     "answers": 1
+    },
+    {
+     "slug": "세상의-중심에서-사랑을-외치다",
+     "name": "세상의 중심에서 사랑을 외치다",
+     "answers": 1
+    },
+    {
+     "slug": "어느-가족",
+     "name": "어느 가족",
+     "answers": 1
+    },
+    {
+     "slug": "오늘-밤-세계에서-이-사랑이-사라진다-해도-2022년-영화",
+     "name": "오늘 밤, 세계에서 이 사랑이 사라진다 해도 (2022년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "저스트-리멤버링",
+     "name": "저스트 리멤버링",
+     "answers": 1
+    },
+    {
+     "slug": "조제-호랑이-그리고-물고기들",
+     "name": "조제, 호랑이 그리고 물고기들",
+     "answers": 3
+    },
+    {
+     "slug": "지금-만나러-갑니다-2004년작",
+     "name": "지금, 만나러 갑니다 (2004년작)",
+     "answers": 3
+    },
+    {
+     "slug": "태풍이-지나가고",
+     "name": "태풍이 지나가고",
+     "answers": 1
+    },
+    {
+     "slug": "하나와-앨리스",
+     "name": "하나와 앨리스",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "korean-movies-internationally-acclaimed-ko",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "국제적으로 인정받은 한국 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "가능한-사랑",
+     "name": "가능한 사랑",
+     "answers": 4
+    },
+    {
+     "slug": "곡성",
+     "name": "곡성",
+     "answers": 1
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 6
+    },
+    {
+     "slug": "마부",
+     "name": "마부",
+     "answers": 1
+    },
+    {
+     "slug": "미나리",
+     "name": "미나리",
+     "answers": 2
+    },
+    {
+     "slug": "밀양",
+     "name": "밀양",
+     "answers": 3
+    },
+    {
+     "slug": "박쥐",
+     "name": "박쥐",
+     "answers": 3
+    },
+    {
+     "slug": "버닝",
+     "name": "버닝",
+     "answers": 2
+    },
+    {
+     "slug": "부산행",
+     "name": "부산행",
+     "answers": 2
+    },
+    {
+     "slug": "브로커",
+     "name": "브로커",
+     "answers": 2
+    },
+    {
+     "slug": "빈집",
+     "name": "빈집",
+     "answers": 1
+    },
+    {
+     "slug": "살인의-추억",
+     "name": "살인의 추억",
+     "answers": 2
+    },
+    {
+     "slug": "설국열차",
+     "name": "설국열차",
+     "answers": 1
+    },
+    {
+     "slug": "시",
+     "name": "시",
+     "answers": 2
+    },
+    {
+     "slug": "아가씨",
+     "name": "아가씨",
+     "answers": 2
+    },
+    {
+     "slug": "어쩔-수가-없다-박찬욱-감독의-베니스-경쟁작",
+     "name": "어쩔 수가 없다 (박찬욱 감독의 베니스 경쟁작)",
+     "answers": 1
+    },
+    {
+     "slug": "오아시스-2002년-영화",
+     "name": "오아시스 (2002년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "올드보이",
+     "name": "올드보이",
+     "answers": 6
+    },
+    {
+     "slug": "취화선",
+     "name": "취화선",
+     "answers": 4
+    },
+    {
+     "slug": "피에타",
+     "name": "피에타",
+     "answers": 4
+    },
+    {
+     "slug": "헤어질-결심",
+     "name": "헤어질 결심",
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "slug": "film-documentaries-best-general-2",
+   "category": "content-film-documentaries",
+   "categoryName": "다큐멘터리",
+   "text": "한국 다큐멘터리 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "공동정범",
+     "name": "공동정범",
+     "answers": 2
+    },
+    {
+     "slug": "김군",
+     "name": "김군",
+     "answers": 2
+    },
+    {
+     "slug": "김장하",
+     "name": "김장하",
+     "answers": 2
+    },
+    {
+     "slug": "남태령-김현지-감독의-2026년-영화",
+     "name": "남태령 (김현지 감독의 2026년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "너에게-가는-길",
+     "name": "너에게 가는 길",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 2
+    },
+    {
+     "slug": "노란문-세기말-시네필-다큐멘터리",
+     "name": "노란문: 세기말 시네필 다큐멘터리",
+     "answers": 1
+    },
+    {
+     "slug": "노무현입니다",
+     "name": "노무현입니다",
+     "answers": 1
+    },
+    {
+     "slug": "님아-그-강을-건너지-마오",
+     "name": "님아, 그 강을 건너지 마오",
+     "answers": 5
+    },
+    {
+     "slug": "두-개의-문",
+     "name": "두 개의 문",
+     "answers": 1
+    },
+    {
+     "slug": "땐뽀걸즈",
+     "name": "땐뽀걸즈",
+     "answers": 1
+    },
+    {
+     "slug": "무당-산-자와-죽은-자의-화해",
+     "name": "무당: 산 자와 죽은 자의 화해",
+     "answers": 1
+    },
+    {
+     "slug": "미싱타는-여자들",
+     "name": "미싱타는 여자들",
+     "answers": 1
+    },
+    {
+     "slug": "밤과-안개의-존",
+     "name": "밤과 안개의 존",
+     "answers": 1
+    },
+    {
+     "slug": "버블-패밀리",
+     "name": "버블 패밀리",
+     "answers": 1
+    },
+    {
+     "slug": "비대면의-시간-문정현-감독",
+     "name": "비대면의 시간 (문정현 감독)",
+     "answers": 1
+    },
+    {
+     "slug": "서울-열차",
+     "name": "서울 열차",
+     "answers": 1
+    },
+    {
+     "slug": "성덕",
+     "name": "성덕",
+     "answers": 1
+    },
+    {
+     "slug": "송환",
+     "name": "송환",
+     "answers": 2
+    },
+    {
+     "slug": "우리-학교",
+     "name": "우리 학교",
+     "answers": 1
+    },
+    {
+     "slug": "워낭소리",
+     "name": "워낭소리",
+     "answers": 4
+    },
+    {
+     "slug": "이날치-트래디팝의-탄생",
+     "name": "이날치, 트래디팝의 탄생",
+     "answers": 1
+    },
+    {
+     "slug": "이상한-나라의-건설노동자",
+     "name": "이상한 나라의 건설노동자",
+     "answers": 1
+    },
+    {
+     "slug": "잉여들의-히치하이킹",
+     "name": "잉여들의 히치하이킹",
+     "answers": 1
+    },
+    {
+     "slug": "청년-조용기-신을-저주하던-청년-시대를-긋는-종이-되다",
+     "name": "청년 조용기: 신을 저주하던 청년, 시대를 긋는 종이 되다",
+     "answers": 1
+    },
+    {
+     "slug": "호루몽",
+     "name": "호루몽",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "film-hollywood-best-general",
+   "category": "content-film-hollywood",
+   "categoryName": "할리우드",
+   "text": "할리우드 SF 영화 명작 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "2001-스페이스-오디세이-2",
+     "name": "2001: 스페이스 오디세이",
+     "answers": 5
+    },
+    {
+     "slug": "가타카",
+     "name": "가타카",
+     "answers": 1
+    },
+    {
+     "slug": "그래비티",
+     "name": "그래비티",
+     "answers": 2
+    },
+    {
+     "slug": "더-씽",
+     "name": "더 씽",
+     "answers": 1
+    },
+    {
+     "slug": "듄-파트-2",
+     "name": "듄 파트 2",
+     "answers": 1
+    },
+    {
+     "slug": "듄-파트-1",
+     "name": "듄: 파트 1",
+     "answers": 1
+    },
+    {
+     "slug": "디스트릭트-9",
+     "name": "디스트릭트 9",
+     "answers": 1
+    },
+    {
+     "slug": "the-martian-2015-film",
+     "name": "마션 (영화)",
+     "answers": 4
+    },
+    {
+     "slug": "마이너리티-리포트",
+     "name": "마이너리티 리포트",
+     "answers": 1
+    },
+    {
+     "slug": "미지와의-조우",
+     "name": "미지와의 조우",
+     "answers": 1
+    },
+    {
+     "slug": "백-투-더-퓨처",
+     "name": "백 투 더 퓨처",
+     "answers": 2
+    },
+    {
+     "slug": "블레이드-러너",
+     "name": "블레이드 러너",
+     "answers": 3
+    },
+    {
+     "slug": "블레이드-러너-2049",
+     "name": "블레이드 러너 2049",
+     "answers": 3
+    },
+    {
+     "slug": "스타쉽-트루퍼스",
+     "name": "스타쉽 트루퍼스",
+     "answers": 1
+    },
+    {
+     "slug": "아라이벌",
+     "name": "아라이벌",
+     "answers": 1
+    },
+    {
+     "slug": "아바타",
+     "name": "아바타",
+     "answers": 1
+    },
+    {
+     "slug": "에이리언",
+     "name": "에이리언",
+     "answers": 2
+    },
+    {
+     "slug": "엣지-오브-투모로우",
+     "name": "엣지 오브 투모로우",
+     "answers": 1
+    },
+    {
+     "slug": "인터스텔라",
+     "name": "인터스텔라",
+     "answers": 4
+    },
+    {
+     "slug": "제국의-역습",
+     "name": "제국의 역습",
+     "answers": 1
+    },
+    {
+     "slug": "쥬라기-공원",
+     "name": "쥬라기 공원",
+     "answers": 1
+    },
+    {
+     "slug": "arrival-2016-film",
+     "name": "컨택트 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "케이-팩스",
+     "name": "케이 팩스",
+     "answers": 1
+    },
+    {
+     "slug": "콘택트-영화",
+     "name": "콘택트 (영화)",
+     "answers": 3
+    },
+    {
+     "slug": "터미네이터",
+     "name": "터미네이터",
+     "answers": 1
+    },
+    {
+     "slug": "터미네이터-2-심판의-날",
+     "name": "터미네이터 2: 심판의 날",
+     "answers": 5
+    },
+    {
+     "slug": "혹성탈출",
+     "name": "혹성탈출",
+     "answers": 1
+    },
+    {
+     "slug": "a-i",
+     "name": "A.I.",
+     "answers": 1
+    },
+    {
+     "slug": "e-t",
+     "name": "E.T.",
+     "answers": 1
+    },
+    {
+     "slug": "her-2",
+     "name": "Her",
+     "answers": 1
+    },
+    {
+     "slug": "inception-2",
+     "name": "Inception",
+     "answers": 3
+    },
+    {
+     "slug": "the-matrix",
+     "name": "The Matrix",
+     "answers": 5
+    }
+   ]
+  },
+  {
+   "slug": "chinese-films-all-time-ko",
+   "category": "content-film-chinese",
+   "categoryName": "중국 영화",
+   "text": "역대 최고의 중국 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "패왕별희",
+     "name": "〈패왕별희〉",
+     "answers": 5
+    },
+    {
+     "slug": "나타지마동강세-2",
+     "name": "나타지마동강세 2",
+     "answers": 1
+    },
+    {
+     "slug": "나타지마동요해",
+     "name": "나타지마동요해",
+     "answers": 1
+    },
+    {
+     "slug": "나타지마동요해-content",
+     "name": "나타지마동요해 (콘텐츠)",
+     "answers": 1
+    },
+    {
+     "slug": "네자-2",
+     "name": "네자 2",
+     "answers": 1
+    },
+    {
+     "slug": "동방불패",
+     "name": "동방불패",
+     "answers": 1
+    },
+    {
+     "slug": "디파티드",
+     "name": "디파티드",
+     "answers": 1
+    },
+    {
+     "slug": "무간도",
+     "name": "무간도",
+     "answers": 2
+    },
+    {
+     "slug": "붉은-수수밭-red-sorghum-1987",
+     "name": "붉은 수수밭 (Red Sorghum, 1987)",
+     "answers": 1
+    },
+    {
+     "slug": "아비정전",
+     "name": "아비정전",
+     "answers": 1
+    },
+    {
+     "slug": "영웅-hero-2002",
+     "name": "영웅 (Hero, 2002)",
+     "answers": 2
+    },
+    {
+     "slug": "영웅본색",
+     "name": "영웅본색",
+     "answers": 1
+    },
+    {
+     "slug": "영혼의-노래",
+     "name": "영혼의 노래",
+     "answers": 1
+    },
+    {
+     "slug": "와호장룡-crouching-tiger-hidden-dragon-2000",
+     "name": "와호장룡 (Crouching Tiger, Hidden Dragon, 2000)",
+     "answers": 4
+    },
+    {
+     "slug": "인생",
+     "name": "인생",
+     "answers": 5
+    },
+    {
+     "slug": "작은-마을의-봄",
+     "name": "작은 마을의 봄",
+     "answers": 3
+    },
+    {
+     "slug": "저격",
+     "name": "저격",
+     "answers": 1
+    },
+    {
+     "slug": "정무문",
+     "name": "정무문",
+     "answers": 1
+    },
+    {
+     "slug": "중경삼림",
+     "name": "중경삼림",
+     "answers": 1
+    },
+    {
+     "slug": "코끼리는-조용히-앉아-있다",
+     "name": "코끼리는 조용히 앉아 있다",
+     "answers": 1
+    },
+    {
+     "slug": "쿵푸-허슬",
+     "name": "쿵푸 허슬",
+     "answers": 1
+    },
+    {
+     "slug": "터치-오브-젠",
+     "name": "터치 오브 젠",
+     "answers": 1
+    },
+    {
+     "slug": "표인-풍기대막",
+     "name": "표인: 풍기대막",
+     "answers": 1
+    },
+    {
+     "slug": "화양연화",
+     "name": "화양연화",
+     "answers": 3
+    }
+   ]
+  },
+  {
+   "slug": "hollywood-films-modern-era-ko",
+   "category": "content-film-hollywood",
+   "categoryName": "할리우드",
+   "text": "현대 최고의 할리우드 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "2001-스페이스-오디세이-2",
+     "name": "2001: 스페이스 오디세이",
+     "answers": 1
+    },
+    {
+     "slug": "가능한-사랑-이창동-신작-영화",
+     "name": "가능한 사랑 (이창동 신작 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "그랜드-부다페스트-호텔",
+     "name": "그랜드 부다페스트 호텔",
+     "answers": 1
+    },
+    {
+     "slug": "다크-나이트",
+     "name": "다크 나이트",
+     "answers": 2
+    },
+    {
+     "slug": "대부",
+     "name": "대부",
+     "answers": 2
+    },
+    {
+     "slug": "데어-윌-비-블러드",
+     "name": "데어 윌 비 블러드",
+     "answers": 2
+    },
+    {
+     "slug": "듄-파트-3",
+     "name": "듄: 파트 3",
+     "answers": 1
+    },
+    {
+     "slug": "멀홀랜드-드라이브",
+     "name": "멀홀랜드 드라이브",
+     "answers": 2
+    },
+    {
+     "slug": "밀리언-달러-베이비-영화",
+     "name": "밀리언 달러 베이비 (영화)",
+     "answers": 2
+    },
+    {
+     "slug": "반지의-제왕-왕의-귀환",
+     "name": "반지의 제왕: 왕의 귀환",
+     "answers": 1
+    },
+    {
+     "slug": "백-투-더-퓨처",
+     "name": "백 투 더 퓨처",
+     "answers": 1
+    },
+    {
+     "slug": "보이후드",
+     "name": "보이후드",
+     "answers": 1
+    },
+    {
+     "slug": "소셜-네트워크",
+     "name": "소셜 네트워크",
+     "answers": 1
+    },
+    {
+     "slug": "쇼생크-탈출",
+     "name": "쇼생크 탈출",
+     "answers": 2
+    },
+    {
+     "slug": "쉰들러-리스트",
+     "name": "쉰들러 리스트",
+     "answers": 1
+    },
+    {
+     "slug": "스타워즈-새로운-희망",
+     "name": "스타워즈: 새로운 희망",
+     "answers": 1
+    },
+    {
+     "slug": "시민-케인",
+     "name": "시민 케인",
+     "answers": 1
+    },
+    {
+     "slug": "용서받지-못한-자",
+     "name": "용서받지 못한 자",
+     "answers": 1
+    },
+    {
+     "slug": "인터스텔라",
+     "name": "인터스텔라",
+     "answers": 1
+    },
+    {
+     "slug": "죠스",
+     "name": "죠스",
+     "answers": 2
+    },
+    {
+     "slug": "타이타닉",
+     "name": "타이타닉",
+     "answers": 1
+    },
+    {
+     "slug": "택시-드라이버",
+     "name": "택시 드라이버",
+     "answers": 1
+    },
+    {
+     "slug": "펄프-픽션",
+     "name": "펄프 픽션",
+     "answers": 1
+    },
+    {
+     "slug": "avengers-endgame",
+     "name": "Avengers: Endgame",
+     "answers": 1
+    },
+    {
+     "slug": "inception-2",
+     "name": "Inception",
+     "answers": 1
+    },
+    {
+     "slug": "one-battle-after-another",
+     "name": "One Battle After Another",
+     "answers": 1
+    },
+    {
+     "slug": "sinners",
+     "name": "Sinners",
+     "answers": 2
+    },
+    {
+     "slug": "the-further-mis-adventures-of-cliff-booth",
+     "name": "The Further Mis-Adventures of Cliff Booth",
+     "answers": 1
+    },
+    {
+     "slug": "the-matrix",
+     "name": "The Matrix",
+     "answers": 2
+    },
+    {
+     "slug": "the-odyssey-2026년-영화",
+     "name": "The Odyssey (2026년 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "you-can-see-everything-film",
+     "name": "You Can See Everything",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "indie-films-newcomers-ko",
+   "category": "content-film-indie",
+   "categoryName": "독립 영화",
+   "text": "입문자에게 추천할 독립영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "2x9",
+     "name": "2X9",
+     "answers": 1
+    },
+    {
+     "slug": "남매의-여름밤",
+     "name": "남매의 여름밤",
+     "answers": 2
+    },
+    {
+     "slug": "너와-나",
+     "name": "너와 나",
+     "answers": 1
+    },
+    {
+     "slug": "눈을-가진-죄",
+     "name": "눈을 가진 죄",
+     "answers": 1
+    },
+    {
+     "slug": "다음-소희",
+     "name": "다음 소희",
+     "answers": 2
+    },
+    {
+     "slug": "딸에-대하여-영화",
+     "name": "딸에 대하여 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "메기",
+     "name": "메기",
+     "answers": 1
+    },
+    {
+     "slug": "반짝이는-박수소리",
+     "name": "반짝이는 박수소리",
+     "answers": 2
+    },
+    {
+     "slug": "벌새",
+     "name": "벌새",
+     "answers": 4
+    },
+    {
+     "slug": "서브마린",
+     "name": "서브마린",
+     "answers": 1
+    },
+    {
+     "slug": "세계의-주인",
+     "name": "세계의 주인",
+     "answers": 1
+    },
+    {
+     "slug": "소공녀",
+     "name": "소공녀",
+     "answers": 3
+    },
+    {
+     "slug": "애플-tv-앱",
+     "name": "애플 TV (앱)",
+     "answers": 1
+    },
+    {
+     "slug": "우리들",
+     "name": "우리들",
+     "answers": 6
+    },
+    {
+     "slug": "원스",
+     "name": "원스",
+     "answers": 1
+    },
+    {
+     "slug": "인디그라운드",
+     "name": "인디그라운드",
+     "answers": 1
+    },
+    {
+     "slug": "족구왕",
+     "name": "족구왕",
+     "answers": 2
+    },
+    {
+     "slug": "콜럼버스",
+     "name": "콜럼버스",
+     "answers": 1
+    },
+    {
+     "slug": "파수꾼-bleak-night",
+     "name": "파수꾼 (Bleak Night)",
+     "answers": 1
+    },
+    {
+     "slug": "할머니의-먼-집",
+     "name": "할머니의 먼 집",
+     "answers": 1
+    },
+    {
+     "slug": "함진아비",
+     "name": "함진아비",
+     "answers": 1
+    },
+    {
+     "slug": "tving",
+     "name": "TVING",
+     "answers": 1
+    },
+    {
+     "slug": "wavve",
+     "name": "Wavve",
+     "answers": 1
+    },
+    {
+     "slug": "youtube-2",
+     "name": "YouTube",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "animated-movies-all-ages-ko",
+   "category": "content-film-animated",
+   "categoryName": "애니메이션 영화",
+   "text": "온 가족이 보기 좋은 애니메이션 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "겨울왕국",
+     "name": "겨울왕국",
+     "answers": 1
+    },
+    {
+     "slug": "겨울왕국-2",
+     "name": "겨울왕국 2",
+     "answers": 1
+    },
+    {
+     "slug": "고양이의-보은",
+     "name": "고양이의 보은",
+     "answers": 1
+    },
+    {
+     "slug": "그린치",
+     "name": "그린치",
+     "answers": 2
+    },
+    {
+     "slug": "극장판-짱구는-못말려-기기괴괴-나의-요괴-바캉스",
+     "name": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+     "answers": 1
+    },
+    {
+     "slug": "니모를-찾아서",
+     "name": "니모를 찾아서",
+     "answers": 1
+    },
+    {
+     "slug": "마당을-나온-암탉",
+     "name": "마당을 나온 암탉",
+     "answers": 1
+    },
+    {
+     "slug": "마루-밑-아리에티",
+     "name": "마루 밑 아리에티",
+     "answers": 1
+    },
+    {
+     "slug": "모아나",
+     "name": "모아나",
+     "answers": 1
+    },
+    {
+     "slug": "미니언즈-2015년-영화",
+     "name": "미니언즈 (2015년 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "미션-산타",
+     "name": "미션 산타",
+     "answers": 1
+    },
+    {
+     "slug": "미첼-가족",
+     "name": "미첼 가족",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 1
+    },
+    {
+     "slug": "슈퍼배드-시리즈",
+     "name": "슈퍼배드 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "씨-비스트",
+     "name": "씨 비스트",
+     "answers": 1
+    },
+    {
+     "slug": "아기상어-크리스마스-스페셜-산타-선발-대회",
+     "name": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+     "answers": 1
+    },
+    {
+     "slug": "아더-크리스마스",
+     "name": "아더 크리스마스",
+     "answers": 2
+    },
+    {
+     "slug": "아보미네이션",
+     "name": "아보미네이션",
+     "answers": 1
+    },
+    {
+     "slug": "앵그리버드-3-버드-아일랜드를-지켜라",
+     "name": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+     "answers": 1
+    },
+    {
+     "slug": "엘리멘탈",
+     "name": "엘리멘탈",
+     "answers": 1
+    },
+    {
+     "slug": "이웃집-토토로",
+     "name": "이웃집 토토로",
+     "answers": 1
+    },
+    {
+     "slug": "인사이드-아웃",
+     "name": "인사이드 아웃",
+     "answers": 3
+    },
+    {
+     "slug": "인사이드-아웃-2",
+     "name": "인사이드 아웃 2",
+     "answers": 1
+    },
+    {
+     "slug": "주토피아",
+     "name": "주토피아",
+     "answers": 1
+    },
+    {
+     "slug": "주토피아-2",
+     "name": "주토피아 2",
+     "answers": 1
+    },
+    {
+     "slug": "쥬만지",
+     "name": "쥬만지",
+     "answers": 1
+    },
+    {
+     "slug": "코코",
+     "name": "코코",
+     "answers": 2
+    },
+    {
+     "slug": "클라우스",
+     "name": "클라우스",
+     "answers": 3
+    },
+    {
+     "slug": "토이-스토리",
+     "name": "토이 스토리",
+     "answers": 2
+    },
+    {
+     "slug": "피노키오-2022년-애니메이션-영화",
+     "name": "피노키오 (2022년 애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "the-super-mario-bros-movie",
+     "name": "The Super Mario Bros. Movie",
+     "answers": 1
+    },
+    {
+     "slug": "toy-story-5-2",
+     "name": "Toy Story 5",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "bollywood-films-newcomers-ko",
+   "category": "content-film-bollywood",
+   "categoryName": "볼리우드",
+   "text": "입문자에게 추천할 발리우드 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "3-idiots-2",
+     "name": "3 Idiots",
+     "answers": 6
+    },
+    {
+     "slug": "라간",
+     "name": "라간",
+     "answers": 2
+    },
+    {
+     "slug": "라브-네-바나-디-조디",
+     "name": "라브 네 바나 디 조디",
+     "answers": 1
+    },
+    {
+     "slug": "런치박스-the-lunchbox",
+     "name": "런치박스 (The Lunchbox)",
+     "answers": 1
+    },
+    {
+     "slug": "바지-가르",
+     "name": "바지 가르",
+     "answers": 1
+    },
+    {
+     "slug": "바후발리-시리즈",
+     "name": "바후발리 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "비욘드-러브-뮤지컬-로맨스-영화",
+     "name": "비욘드 러브 (뮤지컬 로맨스 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "슬럼독-밀리어네어",
+     "name": "슬럼독 밀리어네어",
+     "answers": 1
+    },
+    {
+     "slug": "안다둔-andhadhun-2018",
+     "name": "안다둔 (Andhadhun, 2018)",
+     "answers": 1
+    },
+    {
+     "slug": "옴-샨티-옴",
+     "name": "옴 샨티 옴",
+     "answers": 2
+    },
+    {
+     "slug": "웨이크-업-시드",
+     "name": "웨이크 업 시드",
+     "answers": 1
+    },
+    {
+     "slug": "웰컴-영화",
+     "name": "웰컴 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "피케이-별에서-온-얼간이",
+     "name": "피케이 : 별에서 온 얼간이",
+     "answers": 2
+    },
+    {
+     "slug": "dangal-2",
+     "name": "Dangal",
+     "answers": 4
+    },
+    {
+     "slug": "devdas-2",
+     "name": "Devdas",
+     "answers": 1
+    },
+    {
+     "slug": "dhoom-시리즈",
+     "name": "Dhoom 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "dilwale-dulhania-le-jayenge-2",
+     "name": "Dilwale Dulhania Le Jayenge",
+     "answers": 1
+    },
+    {
+     "slug": "don-2",
+     "name": "Don",
+     "answers": 1
+    },
+    {
+     "slug": "jab-we-met-2",
+     "name": "Jab We Met",
+     "answers": 1
+    },
+    {
+     "slug": "kal-ho-naa-ho-2",
+     "name": "Kal Ho Naa Ho",
+     "answers": 3
+    },
+    {
+     "slug": "kuch-kuch-hota-hai-2",
+     "name": "Kuch Kuch Hota Hai",
+     "answers": 2
+    },
+    {
+     "slug": "queen-2013-hindi-film",
+     "name": "Queen (영화)",
+     "answers": 2
+    },
+    {
+     "slug": "rrr-라이즈-로어-리볼트-rrr",
+     "name": "RRR: 라이즈 로어 리볼트 (RRR)",
+     "answers": 1
+    },
+    {
+     "slug": "salaam-bombay",
+     "name": "Salaam Bombay!",
+     "answers": 1
+    },
+    {
+     "slug": "veer-zaara-2",
+     "name": "Veer-Zaara",
+     "answers": 1
+    },
+    {
+     "slug": "zindagi-na-milegi-dobara-2",
+     "name": "Zindagi Na Milegi Dobara",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "european-films-newcomers-ko",
+   "category": "content-film-european",
+   "categoryName": "유럽 영화",
+   "text": "입문자에게 추천할 유럽 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "그랜드-부다페스트-호텔",
+     "name": "그랜드 부다페스트 호텔",
+     "answers": 2
+    },
+    {
+     "slug": "냉정과-열정-사이-2001년-영화",
+     "name": "냉정과 열정 사이 (2001년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "노팅힐",
+     "name": "노팅힐",
+     "answers": 1
+    },
+    {
+     "slug": "달려라-로라",
+     "name": "달려라 로라",
+     "answers": 1
+    },
+    {
+     "slug": "라이프-이즈-뷰티풀",
+     "name": "라이프 이즈 뷰티풀",
+     "answers": 1
+    },
+    {
+     "slug": "러브-미-이프-유-데어",
+     "name": "러브 미 이프 유 데어",
+     "answers": 1
+    },
+    {
+     "slug": "레옹",
+     "name": "레옹",
+     "answers": 1
+    },
+    {
+     "slug": "미녀와-야수-la-belle-et-la-bête-1946-film",
+     "name": "미녀와 야수 (1946)",
+     "answers": 1
+    },
+    {
+     "slug": "밀레니엄-시리즈-영화",
+     "name": "밀레니엄 시리즈 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "베를린-천사의-시",
+     "name": "베를린 천사의 시",
+     "answers": 1
+    },
+    {
+     "slug": "비포-3부작",
+     "name": "비포 3부작",
+     "answers": 1
+    },
+    {
+     "slug": "빌리-엘리어트",
+     "name": "빌리 엘리어트",
+     "answers": 2
+    },
+    {
+     "slug": "세-개의-색-블루",
+     "name": "세 개의 색: 블루",
+     "answers": 1
+    },
+    {
+     "slug": "스페인-아파트먼트",
+     "name": "스페인 아파트먼트",
+     "answers": 1
+    },
+    {
+     "slug": "시네마-천국",
+     "name": "시네마 천국",
+     "answers": 4
+    },
+    {
+     "slug": "시라노",
+     "name": "시라노",
+     "answers": 1
+    },
+    {
+     "slug": "아멜리에",
+     "name": "아멜리에",
+     "answers": 5
+    },
+    {
+     "slug": "어나더-라운드",
+     "name": "어나더 라운드",
+     "answers": 1
+    },
+    {
+     "slug": "어네스트와-셀레스틴",
+     "name": "어네스트와 셀레스틴",
+     "answers": 1
+    },
+    {
+     "slug": "어바웃-타임",
+     "name": "어바웃 타임",
+     "answers": 1
+    },
+    {
+     "slug": "오만과-편견-2005년-영화",
+     "name": "오만과 편견 (2005년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "웰컴-투-더-스틱스",
+     "name": "웰컴 투 더 스틱스",
+     "answers": 1
+    },
+    {
+     "slug": "인비저블-게스트",
+     "name": "인비저블 게스트",
+     "answers": 1
+    },
+    {
+     "slug": "인생은-아름다워",
+     "name": "인생은 아름다워",
+     "answers": 2
+    },
+    {
+     "slug": "인투치블",
+     "name": "인투치블",
+     "answers": 2
+    },
+    {
+     "slug": "타인의-삶",
+     "name": "타인의 삶",
+     "answers": 1
+    },
+    {
+     "slug": "파리-텍사스",
+     "name": "파리, 텍사스",
+     "answers": 1
+    },
+    {
+     "slug": "프랑스-1900",
+     "name": "프랑스 1900",
+     "answers": 1
+    },
+    {
+     "slug": "good-bye-lenin",
+     "name": "Good Bye, Lenin!",
+     "answers": 1
+    },
+    {
+     "slug": "the-400-blows-2",
+     "name": "The 400 Blows",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "japanese-films-newcomers-ko",
+   "category": "content-film-japanese",
+   "categoryName": "일본 영화",
+   "text": "입문자에게 추천할 일본 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "7인의-사무라이",
+     "name": "7인의 사무라이",
+     "answers": 2
+    },
+    {
+     "slug": "귀를-기울이면",
+     "name": "귀를 기울이면",
+     "answers": 1
+    },
+    {
+     "slug": "그렇게-아버지가-된다",
+     "name": "그렇게 아버지가 된다",
+     "answers": 2
+    },
+    {
+     "slug": "나는-내일-어제의-너와-만난다",
+     "name": "나는 내일, 어제의 너와 만난다",
+     "answers": 1
+    },
+    {
+     "slug": "너의-이름은-2016년-애니메이션-영화",
+     "name": "너의 이름은. (2016년 애니메이션 영화)",
+     "answers": 5
+    },
+    {
+     "slug": "더-퍼스트-슬램덩크-애니메이션-영화",
+     "name": "더 퍼스트 슬램덩크 (애니메이션 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "동경-이야기",
+     "name": "동경 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "라쇼몽",
+     "name": "라쇼몽",
+     "answers": 2
+    },
+    {
+     "slug": "러브레터-1995년-영화",
+     "name": "러브레터 (1995년 영화)",
+     "answers": 3
+    },
+    {
+     "slug": "리틀-포레스트-2014년-일본-영화",
+     "name": "리틀 포레스트 (2014년 일본 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "마녀-배달부-키키",
+     "name": "마녀 배달부 키키",
+     "answers": 1
+    },
+    {
+     "slug": "바닷마을-다이어리",
+     "name": "바닷마을 다이어리",
+     "answers": 3
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 3
+    },
+    {
+     "slug": "쉘-위-댄스",
+     "name": "쉘 위 댄스",
+     "answers": 1
+    },
+    {
+     "slug": "스윙걸즈",
+     "name": "스윙걸즈",
+     "answers": 1
+    },
+    {
+     "slug": "스즈메의-문단속",
+     "name": "스즈메의 문단속",
+     "answers": 1
+    },
+    {
+     "slug": "아무도-모른다",
+     "name": "아무도 모른다",
+     "answers": 1
+    },
+    {
+     "slug": "안녕하세요-1959년-영화",
+     "name": "안녕하세요 (1959년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "어느-가족",
+     "name": "어느 가족",
+     "answers": 5
+    },
+    {
+     "slug": "오쿠리비토",
+     "name": "오쿠리비토",
+     "answers": 1
+    },
+    {
+     "slug": "왓챠",
+     "name": "왓챠",
+     "answers": 1
+    },
+    {
+     "slug": "이웃집-토토로",
+     "name": "이웃집 토토로",
+     "answers": 1
+    },
+    {
+     "slug": "조제-호랑이-그리고-물고기들",
+     "name": "조제, 호랑이 그리고 물고기들",
+     "answers": 1
+    },
+    {
+     "slug": "카메라를-멈추면-안-돼",
+     "name": "카메라를 멈추면 안 돼!",
+     "answers": 2
+    },
+    {
+     "slug": "카모메-식당",
+     "name": "카모메 식당",
+     "answers": 2
+    },
+    {
+     "slug": "큐어",
+     "name": "큐어",
+     "answers": 1
+    },
+    {
+     "slug": "탄포포",
+     "name": "탄포포",
+     "answers": 1
+    },
+    {
+     "slug": "tving",
+     "name": "TVING",
+     "answers": 1
+    },
+    {
+     "slug": "wavve",
+     "name": "Wavve",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "latin-american-films-all-time-ko",
+   "category": "content-film-latam",
+   "categoryName": "라틴 아메리카 영화",
+   "text": "역대 최고의 라틴 아메리카 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "로마-roma-2018",
+     "name": "로마 (Roma, 2018)",
+     "answers": 5
+    },
+    {
+     "slug": "마카리오",
+     "name": "마카리오",
+     "answers": 1
+    },
+    {
+     "slug": "모터사이클-다이어리",
+     "name": "모터사이클 다이어리",
+     "answers": 1
+    },
+    {
+     "slug": "the-hour-of-the-furnaces-la-hora-de-los-hornos",
+     "name": "불타는 시간의 연대기",
+     "answers": 1
+    },
+    {
+     "slug": "블랙-갓-화이트-데블-black-god-white-devil",
+     "name": "블랙 갓, 화이트 데블 (Black God, White Devil)",
+     "answers": 1
+    },
+    {
+     "slug": "센트럴-스테이션",
+     "name": "센트럴 스테이션",
+     "answers": 1
+    },
+    {
+     "slug": "시티-오브-갓",
+     "name": "시티 오브 갓",
+     "answers": 5
+    },
+    {
+     "slug": "암호레스-페루스",
+     "name": "암호레스 페루스",
+     "answers": 4
+    },
+    {
+     "slug": "야생의-이야기",
+     "name": "야생의 이야기",
+     "answers": 2
+    },
+    {
+     "slug": "the-secret-in-their-eyes-2009-argentine-film",
+     "name": "엘 세크레토: 비밀의 눈동자",
+     "answers": 4
+    },
+    {
+     "slug": "이-투-마마-탐비엔",
+     "name": "이 투 마마 탐비엔",
+     "answers": 3
+    },
+    {
+     "slug": "잊혀진-사람들-los-olvidados",
+     "name": "잊혀진 사람들 (Los Olvidados)",
+     "answers": 3
+    },
+    {
+     "slug": "주어진-말-약속의-키퍼",
+     "name": "주어진 말/약속의 키퍼",
+     "answers": 1
+    },
+    {
+     "slug": "타락한-땅",
+     "name": "타락한 땅",
+     "answers": 1
+    },
+    {
+     "slug": "판의-미로",
+     "name": "판의 미로",
+     "answers": 2
+    },
+    {
+     "slug": "la-ciénaga-2",
+     "name": "La ciénaga",
+     "answers": 1
+    },
+    {
+     "slug": "memorias-del-subdesarrollo",
+     "name": "Memorias del subdesarrollo",
+     "answers": 2
+    },
+    {
+     "slug": "redes",
+     "name": "Redes",
+     "answers": 1
+    },
+    {
+     "slug": "the-exterminating-angel-2",
+     "name": "The Exterminating Angel",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-hollywood-best-general-3",
+   "category": "content-film-hollywood",
+   "categoryName": "할리우드",
+   "text": "할리우드 로맨틱 코미디 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "10-things-i-hate-about-you",
+     "name": "10 Things I Hate About You",
+     "answers": 2
+    },
+    {
+     "slug": "10일-안에-남자-친구에게-차이는-법",
+     "name": "10일 안에 남자 친구에게 차이는 법",
+     "answers": 1
+    },
+    {
+     "slug": "500일의-썸머",
+     "name": "500일의 썸머",
+     "answers": 1
+    },
+    {
+     "slug": "귀여운-여인",
+     "name": "귀여운 여인",
+     "answers": 1
+    },
+    {
+     "slug": "to-all-the-boys-i-ve-loved-before-2018-film",
+     "name": "내가 사랑했던 모든 남자들에게 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "노팅힐",
+     "name": "노팅힐",
+     "answers": 6
+    },
+    {
+     "slug": "당신이-잠든-사이에",
+     "name": "당신이 잠든 사이에",
+     "answers": 1
+    },
+    {
+     "slug": "더-프로포절",
+     "name": "더 프로포절",
+     "answers": 2
+    },
+    {
+     "slug": "러브-액츄얼리",
+     "name": "러브 액츄얼리",
+     "answers": 1
+    },
+    {
+     "slug": "러브-하이포서시스-영화",
+     "name": "러브 하이포서시스 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "로마의-휴일",
+     "name": "로마의 휴일",
+     "answers": 1
+    },
+    {
+     "slug": "로맨틱-홀리데이",
+     "name": "로맨틱 홀리데이",
+     "answers": 3
+    },
+    {
+     "slug": "문스트럭-영화",
+     "name": "문스트럭 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "브리짓-존스의-일기-영화",
+     "name": "브리짓 존스의 일기 (영화)",
+     "answers": 2
+    },
+    {
+     "slug": "사랑할-때-버려야-할-아까운-것들",
+     "name": "사랑할 때 버려야 할 아까운 것들",
+     "answers": 1
+    },
+    {
+     "slug": "상사에-대처하는-로맨틱한-자세",
+     "name": "상사에 대처하는 로맨틱한 자세",
+     "answers": 1
+    },
+    {
+     "slug": "스타의-보디가드",
+     "name": "스타의 보디가드",
+     "answers": 1
+    },
+    {
+     "slug": "시애틀의-잠-못-이루는-밤",
+     "name": "시애틀의 잠 못 이루는 밤",
+     "answers": 1
+    },
+    {
+     "slug": "실버-라이닝-플레이북",
+     "name": "실버 라이닝 플레이북",
+     "answers": 1
+    },
+    {
+     "slug": "아파트-열쇠를-빌려드립니다",
+     "name": "아파트 열쇠를 빌려드립니다",
+     "answers": 1
+    },
+    {
+     "slug": "애니-홀",
+     "name": "애니 홀",
+     "answers": 1
+    },
+    {
+     "slug": "어바웃-어-보이",
+     "name": "어바웃 어 보이",
+     "answers": 1
+    },
+    {
+     "slug": "어바웃-타임",
+     "name": "어바웃 타임",
+     "answers": 1
+    },
+    {
+     "slug": "웨딩-싱어",
+     "name": "웨딩 싱어",
+     "answers": 1
+    },
+    {
+     "slug": "웨딩-크래셔스",
+     "name": "웨딩 크래셔스",
+     "answers": 1
+    },
+    {
+     "slug": "유브-갓-메일",
+     "name": "유브 갓 메일",
+     "answers": 1
+    },
+    {
+     "slug": "이지-에이",
+     "name": "이지 에이",
+     "answers": 1
+    },
+    {
+     "slug": "인턴",
+     "name": "인턴",
+     "answers": 1
+    },
+    {
+     "slug": "크레이지-리치-아시안",
+     "name": "크레이지 리치 아시안",
+     "answers": 3
+    },
+    {
+     "slug": "해리가-샐리를-만났을-때",
+     "name": "해리가 샐리를 만났을 때",
+     "answers": 4
+    },
+    {
+     "slug": "begin-again",
+     "name": "Begin Again",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-animated-best-general-4",
+   "category": "content-film-animated",
+   "categoryName": "애니메이션 영화",
+   "text": "요즘 극장에서 하는 애니메이션 영화 중에 볼 만한 거 있어?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "극장판-마법소녀-마도카-마기카-발푸르기스의-회천",
+     "name": "극장판 마법소녀 마도카☆마기카 발푸르기스의 회천",
+     "answers": 1
+    },
+    {
+     "slug": "극장판-짱구는-못말려-기기괴괴-나의-요괴-바캉스",
+     "name": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+     "answers": 5
+    },
+    {
+     "slug": "극장판-치이카와-인어-섬의-비밀",
+     "name": "극장판 치이카와: 인어 섬의 비밀",
+     "answers": 5
+    },
+    {
+     "slug": "레이-건",
+     "name": "레이 건",
+     "answers": 1
+    },
+    {
+     "slug": "레이-군-ray-gunn",
+     "name": "레이 군 (Ray Gunn)",
+     "answers": 1
+    },
+    {
+     "slug": "아기상어-크리스마스-스페셜-산타-선발-대회",
+     "name": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+     "answers": 2
+    },
+    {
+     "slug": "앵그리버드-3-버드-아일랜드를-지켜라",
+     "name": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+     "answers": 5
+    },
+    {
+     "slug": "크리스마스에-기적을-만날-확률",
+     "name": "크리스마스에 기적을 만날 확률",
+     "answers": 1
+    },
+    {
+     "slug": "헥스-마녀왕국-디즈니-애니메이션",
+     "name": "헥스: 마녀왕국 (디즈니 애니메이션)",
+     "answers": 3
+    },
+    {
+     "slug": "the-cat-in-the-hat-애니메이션-영화",
+     "name": "The Cat in the Hat (애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "wildwood",
+     "name": "Wildwood",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-korean-best-general",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "천만 관객 넘은 한국 영화 뭐 있어?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "7번방의-선물",
+     "name": "7번방의 선물",
+     "answers": 4
+    },
+    {
+     "slug": "광해-왕이-된-남자",
+     "name": "광해, 왕이 된 남자",
+     "answers": 5
+    },
+    {
+     "slug": "괴물",
+     "name": "괴물",
+     "answers": 5
+    },
+    {
+     "slug": "국제시장",
+     "name": "국제시장",
+     "answers": 6
+    },
+    {
+     "slug": "극한직업",
+     "name": "극한직업",
+     "answers": 6
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 3
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "도둑들",
+     "name": "도둑들",
+     "answers": 5
+    },
+    {
+     "slug": "명량",
+     "name": "명량",
+     "answers": 6
+    },
+    {
+     "slug": "범죄도시2",
+     "name": "범죄도시2",
+     "answers": 5
+    },
+    {
+     "slug": "범죄도시3",
+     "name": "범죄도시3",
+     "answers": 3
+    },
+    {
+     "slug": "범죄도시4",
+     "name": "범죄도시4",
+     "answers": 4
+    },
+    {
+     "slug": "베테랑",
+     "name": "베테랑",
+     "answers": 5
+    },
+    {
+     "slug": "변호인",
+     "name": "변호인",
+     "answers": 4
+    },
+    {
+     "slug": "부산행",
+     "name": "부산행",
+     "answers": 4
+    },
+    {
+     "slug": "서울의-봄",
+     "name": "서울의 봄",
+     "answers": 6
+    },
+    {
+     "slug": "신과함께-인과-연",
+     "name": "신과함께-인과 연",
+     "answers": 4
+    },
+    {
+     "slug": "신과함께-죄와-벌",
+     "name": "신과함께: 죄와 벌",
+     "answers": 6
+    },
+    {
+     "slug": "실미도-영화",
+     "name": "실미도 (영화)",
+     "answers": 4
+    },
+    {
+     "slug": "암살",
+     "name": "암살",
+     "answers": 5
+    },
+    {
+     "slug": "왕과-사는-남자",
+     "name": "왕과 사는 남자",
+     "answers": 6
+    },
+    {
+     "slug": "왕의-남자",
+     "name": "왕의 남자",
+     "answers": 4
+    },
+    {
+     "slug": "태극기-휘날리며",
+     "name": "태극기 휘날리며",
+     "answers": 4
+    },
+    {
+     "slug": "택시운전사",
+     "name": "택시운전사",
+     "answers": 4
+    },
+    {
+     "slug": "파묘",
+     "name": "파묘",
+     "answers": 4
+    },
+    {
+     "slug": "해운대-2009년-영화",
+     "name": "해운대 (2009년 영화)",
+     "answers": 4
+    },
+    {
+     "slug": "tving",
+     "name": "TVING",
+     "answers": 1
+    },
+    {
+     "slug": "wavve",
+     "name": "Wavve",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-korean-best-general-2",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "한국 범죄 스릴러 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "감시자들",
+     "name": "감시자들",
+     "answers": 1
+    },
+    {
+     "slug": "그녀가-죽었다",
+     "name": "그녀가 죽었다",
+     "answers": 1
+    },
+    {
+     "slug": "기억의-밤",
+     "name": "기억의 밤",
+     "answers": 1
+    },
+    {
+     "slug": "길복순",
+     "name": "길복순",
+     "answers": 1
+    },
+    {
+     "slug": "끝까지-간다-2014년-영화",
+     "name": "끝까지 간다 (2014년 영화)",
+     "answers": 3
+    },
+    {
+     "slug": "낙원의-밤",
+     "name": "낙원의 밤",
+     "answers": 1
+    },
+    {
+     "slug": "내부자들",
+     "name": "내부자들",
+     "answers": 2
+    },
+    {
+     "slug": "더-길티-content",
+     "name": "더 길티 (콘텐츠)",
+     "answers": 1
+    },
+    {
+     "slug": "독전",
+     "name": "독전",
+     "answers": 1
+    },
+    {
+     "slug": "마더-2009",
+     "name": "마더 (2009)",
+     "answers": 1
+    },
+    {
+     "slug": "목격자",
+     "name": "목격자",
+     "answers": 1
+    },
+    {
+     "slug": "밀정",
+     "name": "밀정",
+     "answers": 1
+    },
+    {
+     "slug": "범죄도시-시리즈",
+     "name": "범죄도시 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "범죄의-재구성-2004년-영화",
+     "name": "범죄의 재구성 (2004년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "살인의-추억",
+     "name": "살인의 추억",
+     "answers": 4
+    },
+    {
+     "slug": "살인자의-기억법-2017년-영화",
+     "name": "살인자의 기억법 (2017년 영화)",
+     "answers": 3
+    },
+    {
+     "slug": "소리도-없이",
+     "name": "소리도 없이",
+     "answers": 1
+    },
+    {
+     "slug": "신세계-2013년-영화",
+     "name": "신세계 (2013년 영화)",
+     "answers": 3
+    },
+    {
+     "slug": "아가씨",
+     "name": "아가씨",
+     "answers": 1
+    },
+    {
+     "slug": "악마를-보았다",
+     "name": "악마를 보았다",
+     "answers": 2
+    },
+    {
+     "slug": "암살자들-허진호-감독-영화",
+     "name": "암살자들 (허진호 감독 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "암수살인",
+     "name": "암수살인",
+     "answers": 1
+    },
+    {
+     "slug": "올드보이",
+     "name": "올드보이",
+     "answers": 1
+    },
+    {
+     "slug": "인정사정-볼-것-없다",
+     "name": "인정사정 볼 것 없다",
+     "answers": 1
+    },
+    {
+     "slug": "추격자",
+     "name": "추격자",
+     "answers": 4
+    },
+    {
+     "slug": "콜",
+     "name": "콜",
+     "answers": 2
+    },
+    {
+     "slug": "타짜-벨제붑의-노래",
+     "name": "타짜: 벨제붑의 노래",
+     "answers": 1
+    },
+    {
+     "slug": "화차-2012년-영화",
+     "name": "화차 (2012년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "황해",
+     "name": "황해",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "film-korean-best-general-3",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "한국 로맨스 영화 명작 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "20세기-소녀",
+     "name": "20세기 소녀",
+     "answers": 1
+    },
+    {
+     "slug": "8월의-크리스마스",
+     "name": "8월의 크리스마스",
+     "answers": 5
+    },
+    {
+     "slug": "건축학개론",
+     "name": "건축학개론",
+     "answers": 5
+    },
+    {
+     "slug": "내-머리-속의-지우개",
+     "name": "내 머리 속의 지우개",
+     "answers": 4
+    },
+    {
+     "slug": "너는-내-운명",
+     "name": "너는 내 운명",
+     "answers": 1
+    },
+    {
+     "slug": "너의-결혼식-2018년-한국-영화",
+     "name": "너의 결혼식 (2018년 한국 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "러브-와이파이-궁",
+     "name": "러브 와이파이 궁",
+     "answers": 1
+    },
+    {
+     "slug": "미술관-옆-동물원",
+     "name": "미술관 옆 동물원",
+     "answers": 1
+    },
+    {
+     "slug": "번지점프를-하다",
+     "name": "번지점프를 하다",
+     "answers": 1
+    },
+    {
+     "slug": "봄날은-간다",
+     "name": "봄날은 간다",
+     "answers": 5
+    },
+    {
+     "slug": "시월애",
+     "name": "시월애",
+     "answers": 3
+    },
+    {
+     "slug": "연애의-온도",
+     "name": "연애의 온도",
+     "answers": 1
+    },
+    {
+     "slug": "엽기적인-그녀",
+     "name": "엽기적인 그녀",
+     "answers": 5
+    },
+    {
+     "slug": "우리는-매일매일",
+     "name": "우리는 매일매일",
+     "answers": 1
+    },
+    {
+     "slug": "접속",
+     "name": "접속",
+     "answers": 1
+    },
+    {
+     "slug": "클래식-2003년-한국-영화",
+     "name": "클래식 (2003년 한국 영화)",
+     "answers": 5
+    },
+    {
+     "slug": "헤어질-결심",
+     "name": "헤어질 결심",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-korean-best-general-4",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "무서운 한국 공포 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "검은-사제들",
+     "name": "검은 사제들",
+     "answers": 3
+    },
+    {
+     "slug": "곡성",
+     "name": "곡성",
+     "answers": 4
+    },
+    {
+     "slug": "곤지암-2018년-영화",
+     "name": "곤지암 (2018년 영화)",
+     "answers": 5
+    },
+    {
+     "slug": "군체-2026년-한국-영화",
+     "name": "군체 (2026년 한국 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "기담",
+     "name": "기담",
+     "answers": 2
+    },
+    {
+     "slug": "미드소마",
+     "name": "미드소마",
+     "answers": 1
+    },
+    {
+     "slug": "부산행",
+     "name": "부산행",
+     "answers": 2
+    },
+    {
+     "slug": "불신지옥",
+     "name": "불신지옥",
+     "answers": 1
+    },
+    {
+     "slug": "사바하",
+     "name": "사바하",
+     "answers": 1
+    },
+    {
+     "slug": "살목지",
+     "name": "살목지",
+     "answers": 1
+    },
+    {
+     "slug": "알포인트",
+     "name": "알포인트",
+     "answers": 3
+    },
+    {
+     "slug": "여고괴담",
+     "name": "여고괴담",
+     "answers": 2
+    },
+    {
+     "slug": "hereditary-2018-film",
+     "name": "유전",
+     "answers": 1
+    },
+    {
+     "slug": "장화-홍련",
+     "name": "장화, 홍련",
+     "answers": 5
+    },
+    {
+     "slug": "지옥",
+     "name": "지옥",
+     "answers": 1
+    },
+    {
+     "slug": "파묘",
+     "name": "파묘",
+     "answers": 5
+    }
+   ]
+  },
+  {
+   "slug": "film-korean-best-general-5",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "요즘 극장에서 볼 만한 한국 영화 뭐 있어?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "군체-2026년-한국-영화",
+     "name": "군체 (2026년 한국 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "극장판-치이카와-인어-섬의-비밀",
+     "name": "극장판 치이카와: 인어 섬의 비밀",
+     "answers": 1
+    },
+    {
+     "slug": "내일의-민재",
+     "name": "내일의 민재",
+     "answers": 2
+    },
+    {
+     "slug": "듄-파트-3",
+     "name": "듄: 파트 3",
+     "answers": 1
+    },
+    {
+     "slug": "러브-와이파이-궁",
+     "name": "러브 와이파이 궁",
+     "answers": 1
+    },
+    {
+     "slug": "명탐정-코난-30호-살인-사건-명탐정-코난-극장판-척안의-잔상",
+     "name": "명탐정 코난: 30호 살인 사건, 명탐정 코난 극장판 척안의 잔상",
+     "answers": 1
+    },
+    {
+     "slug": "미망교실",
+     "name": "미망교실",
+     "answers": 1
+    },
+    {
+     "slug": "부활남-더-레드-2026년-한국-액션-영화",
+     "name": "부활남: 더 레드 (2026년 한국 액션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "살목지",
+     "name": "살목지",
+     "answers": 1
+    },
+    {
+     "slug": "서울의-밤-계엄-다큐멘터리",
+     "name": "서울의 밤 (계엄 다큐멘터리)",
+     "answers": 2
+    },
+    {
+     "slug": "슬픈-열대-박해수-주연-영화",
+     "name": "슬픈 열대 (박해수 주연 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "신병-더-무비-군병원에-귀신이-산다",
+     "name": "신병 더 무비: 군병원에 귀신이 산다",
+     "answers": 3
+    },
+    {
+     "slug": "실연당한-사람들을-위한-일곱-시-조찬모임",
+     "name": "실연당한 사람들을 위한 일곱 시 조찬모임",
+     "answers": 2
+    },
+    {
+     "slug": "아기상어-크리스마스-스페셜-산타-선발-대회",
+     "name": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+     "answers": 1
+    },
+    {
+     "slug": "암살자들-허진호-감독-영화",
+     "name": "암살자들 (허진호 감독 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "어벤져스-둠스데이",
+     "name": "어벤져스: 둠스데이",
+     "answers": 1
+    },
+    {
+     "slug": "와일드-씽-코미디-영화",
+     "name": "와일드 씽 (코미디 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "왕과-사는-남자",
+     "name": "왕과 사는 남자",
+     "answers": 2
+    },
+    {
+     "slug": "지우러-가는-길",
+     "name": "지우러 가는 길",
+     "answers": 3
+    },
+    {
+     "slug": "청어",
+     "name": "청어",
+     "answers": 1
+    },
+    {
+     "slug": "최종면접-2026년-한국-미스터리-영화",
+     "name": "최종면접 (2026년 한국 미스터리 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "타짜-벨제붑의-노래",
+     "name": "타짜: 벨제붑의 노래",
+     "answers": 1
+    },
+    {
+     "slug": "폭설-미스터리-영화",
+     "name": "폭설 (미스터리 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "호프",
+     "name": "호프",
+     "answers": 1
+    },
+    {
+     "slug": "the-odyssey-2026년-영화",
+     "name": "The Odyssey (2026년 영화)",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-korean-best-general-6",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "가족이랑 같이 보기 좋은 한국 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "7번방의-선물",
+     "name": "7번방의 선물",
+     "answers": 3
+    },
+    {
+     "slug": "가방을-든-남자-미국-영화",
+     "name": "가방을 든 남자 (미국 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "가족여행",
+     "name": "가족여행",
+     "answers": 1
+    },
+    {
+     "slug": "과속스캔들",
+     "name": "과속스캔들",
+     "answers": 1
+    },
+    {
+     "slug": "국제시장",
+     "name": "국제시장",
+     "answers": 3
+    },
+    {
+     "slug": "극장판-짱구는-못말려",
+     "name": "극장판 짱구는 못말려",
+     "answers": 1
+    },
+    {
+     "slug": "극장판-치이카와-인어-섬의-비밀",
+     "name": "극장판 치이카와: 인어 섬의 비밀",
+     "answers": 1
+    },
+    {
+     "slug": "극한직업",
+     "name": "극한직업",
+     "answers": 4
+    },
+    {
+     "slug": "기적",
+     "name": "기적",
+     "answers": 1
+    },
+    {
+     "slug": "담보",
+     "name": "담보",
+     "answers": 2
+    },
+    {
+     "slug": "리틀-포레스트",
+     "name": "리틀 포레스트",
+     "answers": 3
+    },
+    {
+     "slug": "마당을-나온-암탉",
+     "name": "마당을 나온 암탉",
+     "answers": 2
+    },
+    {
+     "slug": "말모이",
+     "name": "말모이",
+     "answers": 1
+    },
+    {
+     "slug": "미나리",
+     "name": "미나리",
+     "answers": 1
+    },
+    {
+     "slug": "미션-산타",
+     "name": "미션 산타",
+     "answers": 1
+    },
+    {
+     "slug": "수상한-그녀",
+     "name": "수상한 그녀",
+     "answers": 3
+    },
+    {
+     "slug": "수연의-선율",
+     "name": "수연의 선율",
+     "answers": 1
+    },
+    {
+     "slug": "아이-캔-스피크-2017년-영화",
+     "name": "아이 캔 스피크 (2017년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "엑시트",
+     "name": "엑시트",
+     "answers": 3
+    },
+    {
+     "slug": "완득이",
+     "name": "완득이",
+     "answers": 2
+    },
+    {
+     "slug": "집으로",
+     "name": "집으로…",
+     "answers": 2
+    },
+    {
+     "slug": "toy-story-5-2",
+     "name": "Toy Story 5",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-documentaries-best-general",
+   "category": "content-film-documentaries",
+   "categoryName": "다큐멘터리",
+   "text": "사회 문제를 다룬 다큐멘터리 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "13th-2",
+     "name": "13th",
+     "answers": 3
+    },
+    {
+     "slug": "가능한-사랑-content",
+     "name": "가능한 사랑 (콘텐츠)",
+     "answers": 1
+    },
+    {
+     "slug": "공동정범",
+     "name": "공동정범",
+     "answers": 1
+    },
+    {
+     "slug": "공범자들",
+     "name": "공범자들",
+     "answers": 1
+    },
+    {
+     "slug": "김복동",
+     "name": "김복동",
+     "answers": 1
+    },
+    {
+     "slug": "나의-문어-선생님",
+     "name": "나의 문어 선생님",
+     "answers": 1
+    },
+    {
+     "slug": "다이빙벨-the-diving-bell",
+     "name": "다이빙벨 (The Diving Bell)",
+     "answers": 1
+    },
+    {
+     "slug": "더-그레이트-해크",
+     "name": "더 그레이트 해크",
+     "answers": 1
+    },
+    {
+     "slug": "머니-쇼트-금융-위기-영화",
+     "name": "머니 쇼트 (금융 위기 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "an-inconvenient-truth-documentary-film",
+     "name": "불편한 진실",
+     "answers": 2
+    },
+    {
+     "slug": "블랙피쉬",
+     "name": "블랙피쉬",
+     "answers": 1
+    },
+    {
+     "slug": "비포-더-플러드",
+     "name": "비포 더 플러드",
+     "answers": 1
+    },
+    {
+     "slug": "사마에게",
+     "name": "사마에게",
+     "answers": 1
+    },
+    {
+     "slug": "사이버-지옥-n번방을-무너뜨려라",
+     "name": "사이버 지옥: n번방을 무너뜨려라",
+     "answers": 1
+    },
+    {
+     "slug": "소셜-딜레마",
+     "name": "소셜 딜레마",
+     "answers": 3
+    },
+    {
+     "slug": "송환",
+     "name": "송환",
+     "answers": 1
+    },
+    {
+     "slug": "액트-오브-킬링",
+     "name": "액트 오브 킬링",
+     "answers": 2
+    },
+    {
+     "slug": "완벽한-이웃-2025년-다큐멘터리",
+     "name": "완벽한 이웃 (2025년 다큐멘터리)",
+     "answers": 1
+    },
+    {
+     "slug": "위로공단",
+     "name": "위로공단",
+     "answers": 1
+    },
+    {
+     "slug": "인사이드-잡",
+     "name": "인사이드 잡",
+     "answers": 2
+    },
+    {
+     "slug": "증발-다큐멘터리",
+     "name": "증발 (다큐멘터리)",
+     "answers": 1
+    },
+    {
+     "slug": "크립-캠프-장애인-캠프가-이룬-혁명",
+     "name": "크립 캠프: 장애인 캠프가 이룬 혁명",
+     "answers": 1
+    },
+    {
+     "slug": "학교-가는-길-a-long-way-to-school",
+     "name": "학교 가는 길 (A Long Way to School)",
+     "answers": 2
+    },
+    {
+     "slug": "호루몽",
+     "name": "호루몽",
+     "answers": 1
+    },
+    {
+     "slug": "화씨-9-11",
+     "name": "화씨 9/11",
+     "answers": 1
+    },
+    {
+     "slug": "american-doctor",
+     "name": "American Doctor",
+     "answers": 1
+    },
+    {
+     "slug": "food-inc-2",
+     "name": "Food, Inc.",
+     "answers": 1
+    },
+    {
+     "slug": "fyre-the-greatest-party-that-never-happened",
+     "name": "FYRE: The Greatest Party That Never Happened",
+     "answers": 1
+    },
+    {
+     "slug": "louis-theroux-inside-the-manosphere",
+     "name": "Louis Theroux: Inside The Manosphere",
+     "answers": 1
+    },
+    {
+     "slug": "miss-representation",
+     "name": "Miss Representation",
+     "answers": 1
+    },
+    {
+     "slug": "no-other-land-2",
+     "name": "No Other Land",
+     "answers": 1
+    },
+    {
+     "slug": "nuisance-bear",
+     "name": "Nuisance Bear",
+     "answers": 1
+    },
+    {
+     "slug": "rehearsals-for-a-revolution",
+     "name": "Rehearsals for a Revolution",
+     "answers": 1
+    },
+    {
+     "slug": "seaspiracy-2",
+     "name": "Seaspiracy",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "greatest-hollywood-films-ever-made-ko",
+   "category": "content-film-hollywood",
+   "categoryName": "할리우드",
+   "text": "역대 최고의 할리우드 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "2001-스페이스-오디세이-2",
+     "name": "2001: 스페이스 오디세이",
+     "answers": 2
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 1
+    },
+    {
+     "slug": "노인을-위한-나라는-없다",
+     "name": "노인을 위한 나라는 없다",
+     "answers": 1
+    },
+    {
+     "slug": "대부",
+     "name": "대부",
+     "answers": 6
+    },
+    {
+     "slug": "데어-윌-비-블러드",
+     "name": "데어 윌 비 블러드",
+     "answers": 1
+    },
+    {
+     "slug": "미션-임파서블-파이널-레코닝",
+     "name": "미션 임파서블: 파이널 레코닝",
+     "answers": 1
+    },
+    {
+     "slug": "바람과-함께-사라지다-1939년-영화",
+     "name": "바람과 함께 사라지다 (1939년 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "소셜-네트워크",
+     "name": "소셜 네트워크",
+     "answers": 1
+    },
+    {
+     "slug": "쇼생크-탈출",
+     "name": "쇼생크 탈출",
+     "answers": 1
+    },
+    {
+     "slug": "쉰들러-리스트",
+     "name": "쉰들러 리스트",
+     "answers": 1
+    },
+    {
+     "slug": "스타워즈-깨어난-포스",
+     "name": "스타워즈: 깨어난 포스",
+     "answers": 1
+    },
+    {
+     "slug": "스타워즈-새로운-희망",
+     "name": "스타워즈: 새로운 희망",
+     "answers": 1
+    },
+    {
+     "slug": "시민-케인",
+     "name": "시민 케인",
+     "answers": 5
+    },
+    {
+     "slug": "아바타",
+     "name": "아바타",
+     "answers": 2
+    },
+    {
+     "slug": "잔느-딜망",
+     "name": "잔느 딜망",
+     "answers": 1
+    },
+    {
+     "slug": "죠스",
+     "name": "죠스",
+     "answers": 1
+    },
+    {
+     "slug": "카사블랑카",
+     "name": "카사블랑카",
+     "answers": 2
+    },
+    {
+     "slug": "케이팝-데몬-헌터스",
+     "name": "케이팝 데몬 헌터스",
+     "answers": 1
+    },
+    {
+     "slug": "타이타닉",
+     "name": "타이타닉",
+     "answers": 1
+    },
+    {
+     "slug": "현기증",
+     "name": "현기증",
+     "answers": 1
+    },
+    {
+     "slug": "avengers-endgame",
+     "name": "Avengers: Endgame",
+     "answers": 2
+    },
+    {
+     "slug": "the-matrix",
+     "name": "The Matrix",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "japanese-films-all-time-ko",
+   "category": "content-film-japanese",
+   "categoryName": "일본 영화",
+   "text": "역대 최고의 일본 영화는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "7인의-사무라이",
+     "name": "7인의 사무라이",
+     "answers": 6
+    },
+    {
+     "slug": "고질라-마이너스-제로-2026년-영화",
+     "name": "고질라 마이너스 제로 (2026년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "국보-2025년-일본-영화",
+     "name": "국보 (2025년 일본 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "극장판-귀멸의-칼날-무한성편",
+     "name": "극장판 귀멸의 칼날: 무한성편",
+     "answers": 2
+    },
+    {
+     "slug": "극장판-귀멸의-칼날-무한열차편",
+     "name": "극장판 귀멸의 칼날: 무한열차편",
+     "answers": 2
+    },
+    {
+     "slug": "동경-이야기",
+     "name": "동경 이야기",
+     "answers": 5
+    },
+    {
+     "slug": "드라이브-마이-카",
+     "name": "드라이브 마이 카",
+     "answers": 1
+    },
+    {
+     "slug": "라쇼몽",
+     "name": "라쇼몽",
+     "answers": 4
+    },
+    {
+     "slug": "모노노케-히메",
+     "name": "모노노케 히메",
+     "answers": 1
+    },
+    {
+     "slug": "모두의-행복을-위해",
+     "name": "모두의 행복을 위해",
+     "answers": 1
+    },
+    {
+     "slug": "모래의-여자-영화",
+     "name": "모래의 여자 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "반딧불의-묘",
+     "name": "반딧불의 묘",
+     "answers": 1
+    },
+    {
+     "slug": "산쇼다유",
+     "name": "산쇼다유",
+     "answers": 2
+    },
+    {
+     "slug": "살다",
+     "name": "살다",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 4
+    },
+    {
+     "slug": "아키라-구로사와-akira-kurosawa",
+     "name": "아키라 구로사와 (Akira Kurosawa)",
+     "answers": 1
+    },
+    {
+     "slug": "audition-1999-film",
+     "name": "오디션",
+     "answers": 1
+    },
+    {
+     "slug": "우게츠-이야기",
+     "name": "우게츠 이야기",
+     "answers": 2
+    },
+    {
+     "slug": "탐포포",
+     "name": "탐포포",
+     "answers": 1
+    },
+    {
+     "slug": "vivant-극장판",
+     "name": "VIVANT (극장판)",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-japanese-best-general",
+   "category": "content-film-japanese",
+   "categoryName": "일본 영화",
+   "text": "잔잔하고 따뜻한 일본 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "4월-이야기",
+     "name": "4월 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "걸어도-걸어도",
+     "name": "걸어도 걸어도",
+     "answers": 1
+    },
+    {
+     "slug": "귀를-기울이면",
+     "name": "귀를 기울이면",
+     "answers": 1
+    },
+    {
+     "slug": "동경-이야기",
+     "name": "동경 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "러브레터-1995년-영화",
+     "name": "러브레터 (1995년 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "리틀-포레스트-2014년-일본-영화",
+     "name": "리틀 포레스트 (2014년 일본 영화)",
+     "answers": 3
+    },
+    {
+     "slug": "리틀-포레스트-여름-가을-겨울-봄",
+     "name": "리틀 포레스트: 여름/가을 & 겨울/봄",
+     "answers": 1
+    },
+    {
+     "slug": "리틀-포레스트-여름과-가을-2014년-일본-영화",
+     "name": "리틀 포레스트: 여름과 가을 (2014년 일본 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "바닷마을-다이어리",
+     "name": "바닷마을 다이어리",
+     "answers": 4
+    },
+    {
+     "slug": "심야식당-영화",
+     "name": "심야식당 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "안경-2007년-일본-영화",
+     "name": "안경 (2007년 일본 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "앙-an-2015년-일본-영화",
+     "name": "앙 (An, 2015년 일본 영화)",
+     "answers": 3
+    },
+    {
+     "slug": "오늘-밤-세계에서-이-사랑이-사라진다-해도-2022년-영화",
+     "name": "오늘 밤, 세계에서 이 사랑이 사라진다 해도 (2022년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "원더풀-라이프",
+     "name": "원더풀 라이프",
+     "answers": 1
+    },
+    {
+     "slug": "이웃집-토토로",
+     "name": "이웃집 토토로",
+     "answers": 1
+    },
+    {
+     "slug": "치히로-상",
+     "name": "치히로 상",
+     "answers": 1
+    },
+    {
+     "slug": "카모메-식당",
+     "name": "카모메 식당",
+     "answers": 6
+    },
+    {
+     "slug": "퍼펙트-데이즈",
+     "name": "퍼펙트 데이즈",
+     "answers": 2
+    },
+    {
+     "slug": "행복한-빵",
+     "name": "행복한 빵",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-animated-best-general",
+   "category": "content-film-animated",
+   "categoryName": "애니메이션 영화",
+   "text": "어른이 봐도 감동적인 애니메이션 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "가구야-공주-이야기",
+     "name": "가구야 공주 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "그대들은-어떻게-살-것인가",
+     "name": "그대들은 어떻게 살 것인가",
+     "answers": 1
+    },
+    {
+     "slug": "날씨의-아이",
+     "name": "날씨의 아이",
+     "answers": 1
+    },
+    {
+     "slug": "너의-이름은-2016년-애니메이션-영화",
+     "name": "너의 이름은. (2016년 애니메이션 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "늑대아이",
+     "name": "늑대아이",
+     "answers": 5
+    },
+    {
+     "slug": "더-브레드위너",
+     "name": "더 브레드위너",
+     "answers": 1
+    },
+    {
+     "slug": "도쿄-갓파더즈",
+     "name": "도쿄 갓파더즈",
+     "answers": 1
+    },
+    {
+     "slug": "마당을-나온-암탉",
+     "name": "마당을 나온 암탉",
+     "answers": 1
+    },
+    {
+     "slug": "반딧불의-묘",
+     "name": "반딧불의 묘",
+     "answers": 1
+    },
+    {
+     "slug": "비밀의-화원-애니메이션-영화",
+     "name": "비밀의 화원 (애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 4
+    },
+    {
+     "slug": "소년과-두더지와-여우와-말-애니메이션-영화",
+     "name": "소년과 두더지와 여우와 말 (애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "소울",
+     "name": "소울",
+     "answers": 4
+    },
+    {
+     "slug": "시간을-달리는-소녀",
+     "name": "시간을 달리는 소녀",
+     "answers": 1
+    },
+    {
+     "slug": "업-up-2009",
+     "name": "업 (Up, 2009)",
+     "answers": 4
+    },
+    {
+     "slug": "월-e",
+     "name": "월-E",
+     "answers": 1
+    },
+    {
+     "slug": "인사이드-아웃",
+     "name": "인사이드 아웃",
+     "answers": 3
+    },
+    {
+     "slug": "인사이드-아웃-영화-시리즈",
+     "name": "인사이드 아웃 영화 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "추억은-방울방울",
+     "name": "추억은 방울방울",
+     "answers": 1
+    },
+    {
+     "slug": "코코",
+     "name": "코코",
+     "answers": 4
+    },
+    {
+     "slug": "클라우스",
+     "name": "클라우스",
+     "answers": 3
+    },
+    {
+     "slug": "flow-2024-animated-film",
+     "name": "플로우 (애니메이션)",
+     "answers": 1
+    },
+    {
+     "slug": "a-silent-voice-2",
+     "name": "A Silent Voice",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "film-chinese-best-general",
+   "category": "content-film-chinese",
+   "categoryName": "중국 영화",
+   "text": "홍콩 영화 명작 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "패왕별희",
+     "name": "〈패왕별희〉",
+     "answers": 2
+    },
+    {
+     "slug": "당산대형",
+     "name": "당산대형",
+     "answers": 1
+    },
+    {
+     "slug": "도신",
+     "name": "도신",
+     "answers": 1
+    },
+    {
+     "slug": "동방불패",
+     "name": "동방불패",
+     "answers": 1
+    },
+    {
+     "slug": "동사서독",
+     "name": "동사서독",
+     "answers": 1
+    },
+    {
+     "slug": "무간도",
+     "name": "무간도",
+     "answers": 3
+    },
+    {
+     "slug": "소림축구",
+     "name": "소림축구",
+     "answers": 1
+    },
+    {
+     "slug": "아비정전",
+     "name": "아비정전",
+     "answers": 2
+    },
+    {
+     "slug": "엽문",
+     "name": "엽문",
+     "answers": 1
+    },
+    {
+     "slug": "영웅본색",
+     "name": "영웅본색",
+     "answers": 5
+    },
+    {
+     "slug": "용쟁호투",
+     "name": "용쟁호투",
+     "answers": 2
+    },
+    {
+     "slug": "용형호제-2",
+     "name": "용형호제 2",
+     "answers": 1
+    },
+    {
+     "slug": "유리의-성",
+     "name": "유리의 성",
+     "answers": 1
+    },
+    {
+     "slug": "중경삼림",
+     "name": "중경삼림",
+     "answers": 5
+    },
+    {
+     "slug": "지존무상",
+     "name": "지존무상",
+     "answers": 1
+    },
+    {
+     "slug": "천녀유혼",
+     "name": "천녀유혼",
+     "answers": 3
+    },
+    {
+     "slug": "첨밀밀",
+     "name": "첨밀밀",
+     "answers": 5
+    },
+    {
+     "slug": "첩혈쌍웅",
+     "name": "첩혈쌍웅",
+     "answers": 2
+    },
+    {
+     "slug": "취권",
+     "name": "취권",
+     "answers": 2
+    },
+    {
+     "slug": "쿵푸-허슬",
+     "name": "쿵푸 허슬",
+     "answers": 2
+    },
+    {
+     "slug": "타락천사",
+     "name": "타락천사",
+     "answers": 1
+    },
+    {
+     "slug": "폴리스-스토리",
+     "name": "폴리스 스토리",
+     "answers": 4
+    },
+    {
+     "slug": "해피-투게더-1997년-영화",
+     "name": "해피 투게더 (1997년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "화양연화",
+     "name": "화양연화",
+     "answers": 6
+    },
+    {
+     "slug": "황비홍",
+     "name": "황비홍",
+     "answers": 3
+    },
+    {
+     "slug": "city-on-fire-2",
+     "name": "City on Fire",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-chinese-best-general-2",
+   "category": "content-film-chinese",
+   "categoryName": "중국 영화",
+   "text": "중화권 청춘 로맨스 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "그-시절-우리가-좋아했던-소녀",
+     "name": "그 시절 우리가 좋아했던 소녀",
+     "answers": 6
+    },
+    {
+     "slug": "나의-소녀시대",
+     "name": "나의 소녀시대",
+     "answers": 5
+    },
+    {
+     "slug": "나의-청춘은-너의-것",
+     "name": "나의 청춘은 너의 것",
+     "answers": 1
+    },
+    {
+     "slug": "너를-만난-여름",
+     "name": "너를 만난 여름",
+     "answers": 1
+    },
+    {
+     "slug": "네-마음에-새겨진-이름",
+     "name": "네 마음에 새겨진 이름",
+     "answers": 1
+    },
+    {
+     "slug": "말할-수-없는-비밀",
+     "name": "말할 수 없는 비밀",
+     "answers": 5
+    },
+    {
+     "slug": "먼-훗날-우리",
+     "name": "먼 훗날 우리",
+     "answers": 3
+    },
+    {
+     "slug": "소년시절의-너-better-days-2019",
+     "name": "소년시절의 너 (Better Days, 2019)",
+     "answers": 4
+    },
+    {
+     "slug": "썸머-블루-아워-중화권-영화",
+     "name": "썸머 블루 아워 (중화권 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "안녕-나의-소울메이트",
+     "name": "안녕, 나의 소울메이트",
+     "answers": 1
+    },
+    {
+     "slug": "暗恋橘生淮南",
+     "name": "暗恋橘生淮南",
+     "answers": 1
+    },
+    {
+     "slug": "여름날-우리",
+     "name": "여름날 우리",
+     "answers": 2
+    },
+    {
+     "slug": "우리가-잃어버릴-청춘",
+     "name": "우리가 잃어버릴 청춘",
+     "answers": 1
+    },
+    {
+     "slug": "이별계약",
+     "name": "이별계약",
+     "answers": 1
+    },
+    {
+     "slug": "일주일간-친구-중국-영화",
+     "name": "일주일간 친구 (중국 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "장난스런-키스",
+     "name": "장난스런 키스",
+     "answers": 1
+    },
+    {
+     "slug": "중경삼림",
+     "name": "중경삼림",
+     "answers": 1
+    },
+    {
+     "slug": "청설",
+     "name": "청설",
+     "answers": 5
+    },
+    {
+     "slug": "청춘-18x2-너에게로-통하는-길",
+     "name": "청춘 18X2 너에게로 통하는 길",
+     "answers": 2
+    },
+    {
+     "slug": "청춘적니",
+     "name": "청춘적니",
+     "answers": 1
+    },
+    {
+     "slug": "take-me-to-the-moon-2017-taiwanese-film",
+     "name": "Take Me to the Moon (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "with-you",
+     "name": "With You",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-indie-best-general",
+   "category": "content-film-indie",
+   "categoryName": "독립 영화",
+   "text": "해외 독립영화 중에 볼 만한 거 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "45-years",
+     "name": "45 Years",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "노매드랜드",
+     "name": "노매드랜드",
+     "answers": 1
+    },
+    {
+     "slug": "더-구ilty-범죄의-시간",
+     "name": "더 구ilty / 범죄의 시간",
+     "answers": 1
+    },
+    {
+     "slug": "더-플로리다-프로젝트",
+     "name": "더 플로리다 프로젝트",
+     "answers": 1
+    },
+    {
+     "slug": "라-그라디바",
+     "name": "라 그라디바",
+     "answers": 1
+    },
+    {
+     "slug": "라-볼라-네그라",
+     "name": "라 볼라 네그라",
+     "answers": 2
+    },
+    {
+     "slug": "룸",
+     "name": "룸",
+     "answers": 1
+    },
+    {
+     "slug": "룸-넥스트-도어",
+     "name": "룸 넥스트 도어",
+     "answers": 2
+    },
+    {
+     "slug": "말없는-소녀",
+     "name": "말없는 소녀",
+     "answers": 1
+    },
+    {
+     "slug": "사랑은-낙엽을-타고",
+     "name": "사랑은 낙엽을 타고",
+     "answers": 1
+    },
+    {
+     "slug": "사랑할-땐-누구나-최악이-된다",
+     "name": "사랑할 땐 누구나 최악이 된다",
+     "answers": 1
+    },
+    {
+     "slug": "아노라",
+     "name": "아노라",
+     "answers": 1
+    },
+    {
+     "slug": "어느-가족",
+     "name": "어느 가족",
+     "answers": 1
+    },
+    {
+     "slug": "와일드-호스-나인-할리우드-영화",
+     "name": "와일드 호스 나인 (할리우드 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "우리가-빛이라-상상하는-모든-것",
+     "name": "우리가 빛이라 상상하는 모든 것",
+     "answers": 1
+    },
+    {
+     "slug": "프로스펙트",
+     "name": "프로스펙트",
+     "answers": 1
+    },
+    {
+     "slug": "a-girl-walks-home-alone-at-night-2",
+     "name": "A Girl Walks Home Alone at Night",
+     "answers": 1
+    },
+    {
+     "slug": "a-woman-s-life",
+     "name": "A Woman's Life",
+     "answers": 1
+    },
+    {
+     "slug": "aftersun-2",
+     "name": "Aftersun",
+     "answers": 3
+    },
+    {
+     "slug": "all-of-a-sudden-2026년-영화",
+     "name": "All of a Sudden (2026년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "captain-fantastic-2",
+     "name": "Captain Fantastic",
+     "answers": 1
+    },
+    {
+     "slug": "clarissa",
+     "name": "Clarissa",
+     "answers": 1
+    },
+    {
+     "slug": "diary-of-a-chambermaid",
+     "name": "Diary of a Chambermaid",
+     "answers": 1
+    },
+    {
+     "slug": "frances-ha-2",
+     "name": "Frances Ha",
+     "answers": 1
+    },
+    {
+     "slug": "hunt-for-the-wilderpeople-2",
+     "name": "Hunt for the Wilderpeople",
+     "answers": 1
+    },
+    {
+     "slug": "lady-bird-2",
+     "name": "Lady Bird",
+     "answers": 2
+    },
+    {
+     "slug": "minotaur-2026년-영화",
+     "name": "Minotaur (2026년 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "my-undesirable-friends-part-ii-exile",
+     "name": "My Undesirable Friends: Part II – Exile",
+     "answers": 1
+    },
+    {
+     "slug": "only-lovers-left-alive",
+     "name": "Only Lovers Left Alive",
+     "answers": 1
+    },
+    {
+     "slug": "past-lives-2",
+     "name": "Past Lives",
+     "answers": 1
+    },
+    {
+     "slug": "short-term-12-2",
+     "name": "Short Term 12",
+     "answers": 1
+    },
+    {
+     "slug": "sirāt",
+     "name": "Sirāt",
+     "answers": 1
+    },
+    {
+     "slug": "we-are-all-strangers",
+     "name": "We Are All Strangers",
+     "answers": 1
+    },
+    {
+     "slug": "woman-unknown",
+     "name": "Woman Unknown",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-indie-best-general-2",
+   "category": "content-film-indie",
+   "categoryName": "독립 영화",
+   "text": "한국 독립영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "공동정범",
+     "name": "공동정범",
+     "answers": 1
+    },
+    {
+     "slug": "남매의-여름밤",
+     "name": "남매의 여름밤",
+     "answers": 1
+    },
+    {
+     "slug": "너와-나",
+     "name": "너와 나",
+     "answers": 3
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 2
+    },
+    {
+     "slug": "노바디-느와르",
+     "name": "노바디 느와르",
+     "answers": 1
+    },
+    {
+     "slug": "다음-소희",
+     "name": "다음 소희",
+     "answers": 2
+    },
+    {
+     "slug": "똥파리",
+     "name": "똥파리",
+     "answers": 1
+    },
+    {
+     "slug": "메기",
+     "name": "메기",
+     "answers": 1
+    },
+    {
+     "slug": "바나나-얼음-땡",
+     "name": "바나나 얼음 땡",
+     "answers": 1
+    },
+    {
+     "slug": "박화영",
+     "name": "박화영",
+     "answers": 2
+    },
+    {
+     "slug": "벌새",
+     "name": "벌새",
+     "answers": 4
+    },
+    {
+     "slug": "선희와-슬기",
+     "name": "선희와 슬기",
+     "answers": 1
+    },
+    {
+     "slug": "세-자매",
+     "name": "세 자매",
+     "answers": 1
+    },
+    {
+     "slug": "세계의-주인",
+     "name": "세계의 주인",
+     "answers": 2
+    },
+    {
+     "slug": "소공녀",
+     "name": "소공녀",
+     "answers": 2
+    },
+    {
+     "slug": "십개월의-미래",
+     "name": "십개월의 미래",
+     "answers": 1
+    },
+    {
+     "slug": "언더그라운드",
+     "name": "언더그라운드",
+     "answers": 1
+    },
+    {
+     "slug": "왓챠",
+     "name": "왓챠",
+     "answers": 1
+    },
+    {
+     "slug": "용순",
+     "name": "용순",
+     "answers": 1
+    },
+    {
+     "slug": "우리들",
+     "name": "우리들",
+     "answers": 5
+    },
+    {
+     "slug": "은하해방전선",
+     "name": "은하해방전선",
+     "answers": 1
+    },
+    {
+     "slug": "인디그라운드",
+     "name": "인디그라운드",
+     "answers": 1
+    },
+    {
+     "slug": "장손-오정민-감독-영화",
+     "name": "장손 (오정민 감독 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "절해고도",
+     "name": "절해고도",
+     "answers": 1
+    },
+    {
+     "slug": "지슬",
+     "name": "지슬",
+     "answers": 1
+    },
+    {
+     "slug": "지우러-가는-길",
+     "name": "지우러 가는 길",
+     "answers": 1
+    },
+    {
+     "slug": "찬실이는-복도-많지-lucky-chan-sil",
+     "name": "찬실이는 복도 많지 (Lucky Chan-sil)",
+     "answers": 2
+    },
+    {
+     "slug": "파수꾼-bleak-night",
+     "name": "파수꾼 (Bleak Night)",
+     "answers": 2
+    },
+    {
+     "slug": "하나하나의-세계",
+     "name": "하나하나의 세계",
+     "answers": 1
+    },
+    {
+     "slug": "한공주",
+     "name": "한공주",
+     "answers": 1
+    },
+    {
+     "slug": "한여름의-판타지아",
+     "name": "한여름의 판타지아",
+     "answers": 1
+    },
+    {
+     "slug": "해야-할-일",
+     "name": "해야 할 일",
+     "answers": 2
+    },
+    {
+     "slug": "휴가",
+     "name": "휴가",
+     "answers": 1
+    },
+    {
+     "slug": "흐르는-여정",
+     "name": "흐르는 여정",
+     "answers": 1
+    },
+    {
+     "slug": "tving",
+     "name": "TVING",
+     "answers": 1
+    },
+    {
+     "slug": "wavve",
+     "name": "Wavve",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "hollywood-blockbusters-considered-classics-ko",
+   "category": "content-film-hollywood",
+   "categoryName": "할리우드",
+   "text": "고전으로 평가받는 할리우드 블록버스터는?",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "글래디에이터",
+     "name": "글래디에이터",
+     "answers": 1
+    },
+    {
+     "slug": "다이-하드",
+     "name": "다이 하드",
+     "answers": 2
+    },
+    {
+     "slug": "다크-나이트",
+     "name": "다크 나이트",
+     "answers": 2
+    },
+    {
+     "slug": "라이온-킹",
+     "name": "라이온 킹",
+     "answers": 1
+    },
+    {
+     "slug": "레이더스",
+     "name": "레이더스",
+     "answers": 4
+    },
+    {
+     "slug": "미이라",
+     "name": "미이라",
+     "answers": 1
+    },
+    {
+     "slug": "바람과-함께-사라지다-1939년-영화",
+     "name": "바람과 함께 사라지다 (1939년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "반지의-제왕-3부작",
+     "name": "반지의 제왕 3부작",
+     "answers": 3
+    },
+    {
+     "slug": "백-투-더-퓨처",
+     "name": "백 투 더 퓨처",
+     "answers": 5
+    },
+    {
+     "slug": "벤허",
+     "name": "벤허",
+     "answers": 2
+    },
+    {
+     "slug": "스타워즈-새로운-희망",
+     "name": "스타워즈: 새로운 희망",
+     "answers": 5
+    },
+    {
+     "slug": "아바타",
+     "name": "아바타",
+     "answers": 2
+    },
+    {
+     "slug": "인디펜던스-데이",
+     "name": "인디펜던스 데이",
+     "answers": 2
+    },
+    {
+     "slug": "제국의-역습",
+     "name": "제국의 역습",
+     "answers": 1
+    },
+    {
+     "slug": "죠스",
+     "name": "죠스",
+     "answers": 5
+    },
+    {
+     "slug": "쥬라기-공원",
+     "name": "쥬라기 공원",
+     "answers": 5
+    },
+    {
+     "slug": "킹콩-1933년-영화",
+     "name": "킹콩 (1933년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "타이타닉",
+     "name": "타이타닉",
+     "answers": 4
+    },
+    {
+     "slug": "터미네이터-2-심판의-날",
+     "name": "터미네이터 2: 심판의 날",
+     "answers": 3
+    },
+    {
+     "slug": "avengers-endgame",
+     "name": "Avengers: Endgame",
+     "answers": 1
+    },
+    {
+     "slug": "e-t",
+     "name": "E.T.",
+     "answers": 4
+    },
+    {
+     "slug": "the-matrix",
+     "name": "The Matrix",
+     "answers": 2
+    },
+    {
+     "slug": "top-gun-maverick-2",
+     "name": "Top Gun: Maverick",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "film-animated-best-general-3",
+   "category": "content-film-animated",
+   "categoryName": "애니메이션 영화",
+   "text": "한국 애니메이션 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "고스트밴드",
+     "name": "고스트밴드",
+     "answers": 1
+    },
+    {
+     "slug": "광장-애니메이션-영화",
+     "name": "광장 (애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "그해-크리스마스에는",
+     "name": "그해 크리스마스에는",
+     "answers": 1
+    },
+    {
+     "slug": "기기괴괴-성형수",
+     "name": "기기괴괴 성형수",
+     "answers": 1
+    },
+    {
+     "slug": "너의-이름은-2016년-애니메이션-영화",
+     "name": "너의 이름은. (2016년 애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 2
+    },
+    {
+     "slug": "돼지의-왕",
+     "name": "돼지의 왕",
+     "answers": 3
+    },
+    {
+     "slug": "로보트-태권브이",
+     "name": "로보트 태권브이",
+     "answers": 1
+    },
+    {
+     "slug": "마당을-나온-암탉",
+     "name": "마당을 나온 암탉",
+     "answers": 5
+    },
+    {
+     "slug": "부산행",
+     "name": "부산행",
+     "answers": 1
+    },
+    {
+     "slug": "사랑의-하츄핑",
+     "name": "사랑의 하츄핑",
+     "answers": 1
+    },
+    {
+     "slug": "서울역-2016년-애니메이션-영화",
+     "name": "서울역 (2016년 애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 1
+    },
+    {
+     "slug": "소중한-날의-꿈",
+     "name": "소중한 날의 꿈",
+     "answers": 2
+    },
+    {
+     "slug": "스튜디오-지브리",
+     "name": "스튜디오 지브리",
+     "answers": 1
+    },
+    {
+     "slug": "아가미",
+     "name": "아가미",
+     "answers": 1
+    },
+    {
+     "slug": "아기공룡-둘리-얼음별-대모험-리마스터링",
+     "name": "아기공룡 둘리 : 얼음별 대모험 리마스터링",
+     "answers": 1
+    },
+    {
+     "slug": "아기상어-크리스마스-스페셜-산타-선발-대회",
+     "name": "아기상어 크리스마스 스페셜: 산타 선발 대회",
+     "answers": 1
+    },
+    {
+     "slug": "아치와-씨팍",
+     "name": "아치와 씨팍",
+     "answers": 1
+    },
+    {
+     "slug": "언더독",
+     "name": "언더독",
+     "answers": 1
+    },
+    {
+     "slug": "엄마의-땅-그리샤와-숲의-주인",
+     "name": "엄마의 땅: 그리샤와 숲의 주인",
+     "answers": 1
+    },
+    {
+     "slug": "연의-편지-2025년-애니메이션-영화",
+     "name": "연의 편지 (2025년 애니메이션 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "오세암",
+     "name": "오세암",
+     "answers": 1
+    },
+    {
+     "slug": "이-별에-우린",
+     "name": "이 별에 우린",
+     "answers": 2
+    },
+    {
+     "slug": "이선희",
+     "name": "이선희",
+     "answers": 1
+    },
+    {
+     "slug": "전자오락수호대",
+     "name": "전자오락수호대",
+     "answers": 1
+    },
+    {
+     "slug": "지옥",
+     "name": "지옥",
+     "answers": 1
+    },
+    {
+     "slug": "천년여우-여우비",
+     "name": "천년여우 여우비",
+     "answers": 3
+    },
+    {
+     "slug": "킹-오브-킹스-애니메이션",
+     "name": "킹 오브 킹스 (애니메이션)",
+     "answers": 2
+    },
+    {
+     "slug": "퇴마록-애니메이션-영화",
+     "name": "퇴마록 (애니메이션 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "파닥파닥",
+     "name": "파닥파닥",
+     "answers": 1
+    },
+    {
+     "slug": "헥스-마녀왕국-디즈니-애니메이션",
+     "name": "헥스: 마녀왕국 (디즈니 애니메이션)",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-best-general",
+   "category": "content-film",
+   "categoryName": "영화 및 시네마",
+   "text": "요즘 볼 만한 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "28-years-later-the-bone-temple-2",
+     "name": "28 Years Later: The Bone Temple",
+     "answers": 1
+    },
+    {
+     "slug": "가방을-든-남자-미국-영화",
+     "name": "가방을 든 남자 (미국 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "경주기행-content",
+     "name": "경주기행 (콘텐츠)",
+     "answers": 1
+    },
+    {
+     "slug": "극장판-짱구는-못말려-기기괴괴-나의-요괴-바캉스",
+     "name": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
+     "answers": 3
+    },
+    {
+     "slug": "기브-미-섬-슈가",
+     "name": "기브 미 섬 슈가",
+     "answers": 1
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 1
+    },
+    {
+     "slug": "nightcrawler-film",
+     "name": "나이트 크롤러",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 4
+    },
+    {
+     "slug": "노바디",
+     "name": "노바디",
+     "answers": 1
+    },
+    {
+     "slug": "노인을-위한-나라는-없다",
+     "name": "노인을 위한 나라는 없다",
+     "answers": 1
+    },
+    {
+     "slug": "더-레킹-크루",
+     "name": "더 레킹 크루",
+     "answers": 1
+    },
+    {
+     "slug": "듄-파트-3",
+     "name": "듄: 파트 3",
+     "answers": 4
+    },
+    {
+     "slug": "디즈니",
+     "name": "디즈니+",
+     "answers": 1
+    },
+    {
+     "slug": "러브-액츄얼리",
+     "name": "러브 액츄얼리",
+     "answers": 1
+    },
+    {
+     "slug": "레이-군-ray-gunn",
+     "name": "레이 군 (Ray Gunn)",
+     "answers": 1
+    },
+    {
+     "slug": "롯데시네마",
+     "name": "롯데시네마",
+     "answers": 1
+    },
+    {
+     "slug": "만약에-우리",
+     "name": "만약에 우리",
+     "answers": 1
+    },
+    {
+     "slug": "미션-산타",
+     "name": "미션 산타",
+     "answers": 1
+    },
+    {
+     "slug": "배드-데이",
+     "name": "배드 데이",
+     "answers": 1
+    },
+    {
+     "slug": "신병-더-무비-군병원에-귀신이-산다",
+     "name": "신병 더 무비: 군병원에 귀신이 산다",
+     "answers": 1
+    },
+    {
+     "slug": "실연당한-사람들을-위한-일곱-시-조찬모임",
+     "name": "실연당한 사람들을 위한 일곱 시 조찬모임",
+     "answers": 1
+    },
+    {
+     "slug": "아바타",
+     "name": "아바타",
+     "answers": 1
+    },
+    {
+     "slug": "앵그리버드-3-버드-아일랜드를-지켜라",
+     "name": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+     "answers": 1
+    },
+    {
+     "slug": "어벤져스-둠스데이",
+     "name": "어벤져스: 둠스데이",
+     "answers": 4
+    },
+    {
+     "slug": "오케이-마담2",
+     "name": "오케이 마담2",
+     "answers": 1
+    },
+    {
+     "slug": "인터스텔라",
+     "name": "인터스텔라",
+     "answers": 1
+    },
+    {
+     "slug": "코코",
+     "name": "코코",
+     "answers": 1
+    },
+    {
+     "slug": "크로스-2",
+     "name": "크로스 2",
+     "answers": 1
+    },
+    {
+     "slug": "투-올-더-보이즈-시리즈",
+     "name": "투 올 더 보이즈 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "project-hail-mary-film",
+     "name": "프로젝트 헤일메리 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "호프-나홍진-감독-영화",
+     "name": "호프 (나홍진 감독 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "amazon-prime-video-2",
+     "name": "Amazon Prime Video",
+     "answers": 1
+    },
+    {
+     "slug": "apple-tv-app-2",
+     "name": "Apple TV app",
+     "answers": 1
+    },
+    {
+     "slug": "hoppers",
+     "name": "Hoppers",
+     "answers": 1
+    },
+    {
+     "slug": "spider-man-brand-new-day-2",
+     "name": "Spider-Man: Brand New Day",
+     "answers": 2
+    },
+    {
+     "slug": "tving",
+     "name": "TVING",
+     "answers": 1
+    },
+    {
+     "slug": "wavve",
+     "name": "Wavve",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-bollywood-best-general",
+   "category": "content-film-bollywood",
+   "categoryName": "볼리우드",
+   "text": "노래와 춤이 신나는 발리우드 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "3-idiots-2",
+     "name": "3 Idiots",
+     "answers": 4
+    },
+    {
+     "slug": "딜-차타-하이-dil-chahta-hai-2001",
+     "name": "딜 차타 하이 (Dil Chahta Hai, 2001)",
+     "answers": 1
+    },
+    {
+     "slug": "딜-토-파갈-헤",
+     "name": "딜 토 파갈 헤",
+     "answers": 1
+    },
+    {
+     "slug": "로키-aur-라니-키-프렘-카하니",
+     "name": "로키 aur 라니 키 프렘 카하니",
+     "answers": 1
+    },
+    {
+     "slug": "베스트-오브-베스트",
+     "name": "베스트 오브 베스트",
+     "answers": 1
+    },
+    {
+     "slug": "슬럼독-밀리어네어",
+     "name": "슬럼독 밀리어네어",
+     "answers": 1
+    },
+    {
+     "slug": "옴-샨티-옴",
+     "name": "옴 샨티 옴",
+     "answers": 5
+    },
+    {
+     "slug": "abcd-2",
+     "name": "ABCD 2",
+     "answers": 1
+    },
+    {
+     "slug": "abcd-애니-바디-캔-댄스",
+     "name": "ABCD: 애니 바디 캔 댄스",
+     "answers": 1
+    },
+    {
+     "slug": "bajirao-mastani",
+     "name": "Bajirao Mastani",
+     "answers": 1
+    },
+    {
+     "slug": "dangal-2",
+     "name": "Dangal",
+     "answers": 2
+    },
+    {
+     "slug": "dhoom-2-2",
+     "name": "Dhoom 2",
+     "answers": 1
+    },
+    {
+     "slug": "dilwale-dulhania-le-jayenge-2",
+     "name": "Dilwale Dulhania Le Jayenge",
+     "answers": 2
+    },
+    {
+     "slug": "happy-new-year",
+     "name": "Happy New Year",
+     "answers": 2
+    },
+    {
+     "slug": "kabhi-khushi-kabhie-gham-2",
+     "name": "Kabhi Khushi Kabhie Gham",
+     "answers": 1
+    },
+    {
+     "slug": "kuch-kuch-hota-hai-2",
+     "name": "Kuch Kuch Hota Hai",
+     "answers": 2
+    },
+    {
+     "slug": "pathaan",
+     "name": "Pathaan",
+     "answers": 1
+    },
+    {
+     "slug": "rrr-라이즈-로어-리볼트-rrr",
+     "name": "RRR: 라이즈 로어 리볼트 (RRR)",
+     "answers": 3
+    },
+    {
+     "slug": "yeh-jawaani-hai-deewani-2",
+     "name": "Yeh Jawaani Hai Deewani",
+     "answers": 4
+    },
+    {
+     "slug": "zindagi-na-milegi-dobara-2",
+     "name": "Zindagi Na Milegi Dobara",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-documentaries-best-general-3",
+   "category": "content-film-documentaries",
+   "categoryName": "다큐멘터리",
+   "text": "환경 문제를 다룬 다큐멘터리 영화 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "2040",
+     "name": "2040",
+     "answers": 2
+    },
+    {
+     "slug": "나무의-노래",
+     "name": "나무의 노래",
+     "answers": 1
+    },
+    {
+     "slug": "나의-문어-선생님",
+     "name": "나의 문어 선생님",
+     "answers": 2
+    },
+    {
+     "slug": "대지에-키스를",
+     "name": "대지에 키스를",
+     "answers": 1
+    },
+    {
+     "slug": "더-게임-체인저스-the-game-changers",
+     "name": "더 게임 체인저스 (The Game Changers)",
+     "answers": 1
+    },
+    {
+     "slug": "더-테리토리",
+     "name": "더 테리토리",
+     "answers": 1
+    },
+    {
+     "slug": "데이비드-애튼버러-우리의-지구를-위하여",
+     "name": "데이비드 애튼버러: 우리의 지구를 위하여",
+     "answers": 1
+    },
+    {
+     "slug": "돈-룩-업-영화",
+     "name": "돈 룩 업 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "모노노케-히메",
+     "name": "모노노케 히메",
+     "answers": 1
+    },
+    {
+     "slug": "바람을-길들인-풍차소년",
+     "name": "바람을 길들인 풍차소년",
+     "answers": 1
+    },
+    {
+     "slug": "an-inconvenient-truth-documentary-film",
+     "name": "불편한 진실",
+     "answers": 2
+    },
+    {
+     "slug": "비룽가",
+     "name": "비룽가",
+     "answers": 1
+    },
+    {
+     "slug": "비포-더-플러드",
+     "name": "비포 더 플러드",
+     "answers": 3
+    },
+    {
+     "slug": "산호초를-따라서",
+     "name": "산호초를 따라서",
+     "answers": 4
+    },
+    {
+     "slug": "씨그널-바다의-마지막-경고",
+     "name": "씨그널: 바다의 마지막 경고",
+     "answers": 1
+    },
+    {
+     "slug": "월-e",
+     "name": "월-E",
+     "answers": 1
+    },
+    {
+     "slug": "치킨-런-너겟의-탄생",
+     "name": "치킨 런: 너겟의 탄생",
+     "answers": 1
+    },
+    {
+     "slug": "카우스피러시",
+     "name": "카우스피러시",
+     "answers": 2
+    },
+    {
+     "slug": "플라스틱-바다를-삼키다",
+     "name": "플라스틱, 바다를 삼키다",
+     "answers": 3
+    },
+    {
+     "slug": "a-gorilla-story-told-by-david-attenborough-2",
+     "name": "A Gorilla Story: Told by David Attenborough",
+     "answers": 1
+    },
+    {
+     "slug": "chasing-ice-2",
+     "name": "Chasing Ice",
+     "answers": 1
+    },
+    {
+     "slug": "mission-blue",
+     "name": "Mission Blue",
+     "answers": 1
+    },
+    {
+     "slug": "our-planet-2",
+     "name": "Our Planet",
+     "answers": 1
+    },
+    {
+     "slug": "seaspiracy-2",
+     "name": "Seaspiracy",
+     "answers": 5
+    },
+    {
+     "slug": "the-lake-2026",
+     "name": "The Lake (2026)",
+     "answers": 1
+    },
+    {
+     "slug": "the-plastic-detox-2",
+     "name": "The Plastic Detox",
+     "answers": 1
+    },
+    {
+     "slug": "the-shopping-conspiracy",
+     "name": "The Shopping Conspiracy",
+     "answers": 1
+    },
+    {
+     "slug": "to-hold-a-mountain",
+     "name": "To Hold a Mountain",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "film-european-best-general",
+   "category": "content-film-european",
+   "categoryName": "유럽 영화",
+   "text": "프랑스 영화 명작 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "가장-따뜻한-색-블루",
+     "name": "가장 따뜻한 색, 블루",
+     "answers": 3
+    },
+    {
+     "slug": "거꾸로-가는-남자-프랑스-영화",
+     "name": "거꾸로 가는 남자 (프랑스 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "게임의-규칙",
+     "name": "게임의 규칙",
+     "answers": 2
+    },
+    {
+     "slug": "그-남자와-그-여자",
+     "name": "그 남자와 그 여자",
+     "answers": 1
+    },
+    {
+     "slug": "그랑-블루-le-grand-bleu-1988-film",
+     "name": "그랑 블루",
+     "answers": 2
+    },
+    {
+     "slug": "네-멋대로-해라",
+     "name": "네 멋대로 해라",
+     "answers": 4
+    },
+    {
+     "slug": "라비앙-로즈-영화",
+     "name": "라비앙 로즈 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "레옹",
+     "name": "레옹",
+     "answers": 3
+    },
+    {
+     "slug": "마담-프루스트의-비밀정원",
+     "name": "마담 프루스트의 비밀정원",
+     "answers": 1
+    },
+    {
+     "slug": "미녀와-야수-la-belle-et-la-bête-1946-film",
+     "name": "미녀와 야수 (1946)",
+     "answers": 1
+    },
+    {
+     "slug": "베티-블루-37-2",
+     "name": "베티 블루 37.2",
+     "answers": 1
+    },
+    {
+     "slug": "사무라이-영화",
+     "name": "사무라이 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "세-가지-색-삼부작",
+     "name": "세 가지 색 삼부작",
+     "answers": 1
+    },
+    {
+     "slug": "세상의-모든-아침-1991",
+     "name": "세상의 모든 아침 (1991)",
+     "answers": 1
+    },
+    {
+     "slug": "셰르부르의-우산",
+     "name": "셰르부르의 우산",
+     "answers": 4
+    },
+    {
+     "slug": "아멜리에",
+     "name": "아멜리에",
+     "answers": 5
+    },
+    {
+     "slug": "에이전트-a-k-a",
+     "name": "에이전트 A.K.A.",
+     "answers": 1
+    },
+    {
+     "slug": "이브-생-로랑",
+     "name": "이브 생 로랑",
+     "answers": 1
+    },
+    {
+     "slug": "인투치블",
+     "name": "인투치블",
+     "answers": 4
+    },
+    {
+     "slug": "줄-앤-짐",
+     "name": "줄 앤 짐",
+     "answers": 1
+    },
+    {
+     "slug": "증오",
+     "name": "증오",
+     "answers": 2
+    },
+    {
+     "slug": "천국의-아이들-les-enfants-du-paradis-1945-film",
+     "name": "천국의 아이들",
+     "answers": 2
+    },
+    {
+     "slug": "코러스",
+     "name": "코러스",
+     "answers": 1
+    },
+    {
+     "slug": "파리-13구",
+     "name": "파리, 13구",
+     "answers": 1
+    },
+    {
+     "slug": "판의-미로",
+     "name": "판의 미로",
+     "answers": 1
+    },
+    {
+     "slug": "퐁네프의-연인들",
+     "name": "퐁네프의 연인들",
+     "answers": 1
+    },
+    {
+     "slug": "히로시마-내-사랑",
+     "name": "히로시마 내 사랑",
+     "answers": 1
+    },
+    {
+     "slug": "anatomie-d-une-chute",
+     "name": "Anatomie d'une chute",
+     "answers": 1
+    },
+    {
+     "slug": "cléo-from-5-to-7-2",
+     "name": "Cléo from 5 to 7",
+     "answers": 1
+    },
+    {
+     "slug": "portrait-of-a-lady-on-fire-2",
+     "name": "Portrait of a Lady on Fire",
+     "answers": 4
+    },
+    {
+     "slug": "the-400-blows-2",
+     "name": "The 400 Blows",
+     "answers": 4
+    }
+   ]
+  },
+  {
+   "slug": "film-latam-best-general",
+   "category": "content-film-latam",
+   "categoryName": "라틴 아메리카 영화",
+   "text": "멕시코 영화 명작 추천해 줘",
+   "week": "2026-12-27",
+   "answers": 6,
+   "names": [
+    {
+     "slug": "달콤쌉싸름한-초콜릿",
+     "name": "〈달콤쌉싸름한 초콜릿〉",
+     "answers": 2
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "로마-roma-2018",
+     "name": "로마 (Roma, 2018)",
+     "answers": 6
+    },
+    {
+     "slug": "마리아-칸델라리아",
+     "name": "마리아 칸델라리아",
+     "answers": 1
+    },
+    {
+     "slug": "마카리오",
+     "name": "마카리오",
+     "answers": 2
+    },
+    {
+     "slug": "비리디아나",
+     "name": "비리디아나",
+     "answers": 1
+    },
+    {
+     "slug": "산타-상그레",
+     "name": "산타 상그레",
+     "answers": 1
+    },
+    {
+     "slug": "암호레스-페루스",
+     "name": "암호레스 페루스",
+     "answers": 4
+    },
+    {
+     "slug": "애쉬즈-2026-디에고-루나",
+     "name": "애쉬즈 (2026, 디에고 루나)",
+     "answers": 1
+    },
+    {
+     "slug": "에나모라다",
+     "name": "에나모라다",
+     "answers": 1
+    },
+    {
+     "slug": "왓챠",
+     "name": "왓챠",
+     "answers": 1
+    },
+    {
+     "slug": "이-투-마마-탐비엔",
+     "name": "이 투 마마 탐비엔",
+     "answers": 4
+    },
+    {
+     "slug": "잊혀진-사람들-los-olvidados",
+     "name": "잊혀진 사람들 (Los Olvidados)",
+     "answers": 3
+    },
+    {
+     "slug": "코코",
+     "name": "코코",
+     "answers": 1
+    },
+    {
+     "slug": "크로노스",
+     "name": "크로노스",
+     "answers": 1
+    },
+    {
+     "slug": "판의-미로",
+     "name": "판의 미로",
+     "answers": 3
+    },
+    {
+     "slug": "헬리",
+     "name": "헬리",
+     "answers": 1
+    },
+    {
+     "slug": "호랑이는-겁이-없지",
+     "name": "호랑이는 겁이 없지",
+     "answers": 1
+    },
+    {
+     "slug": "el-angel-exterminador",
+     "name": "El angel exterminador",
+     "answers": 3
+    },
+    {
+     "slug": "once-upon-a-time-in-mexico",
+     "name": "Once Upon a Time in Mexico",
+     "answers": 1
+    },
+    {
+     "slug": "tving",
+     "name": "TVING",
+     "answers": 1
+    },
+    {
+     "slug": "wavve",
+     "name": "Wavve",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "movies-considered-essential-viewing-ko",
+   "category": "content-film",
+   "categoryName": "영화 및 시네마",
+   "text": "꼭 봐야 할 필람 영화는?",
+   "week": "2026-10-25",
+   "answers": 8,
+   "names": [
+    {
+     "slug": "12인의-성난-사람들",
+     "name": "12인의 성난 사람들",
+     "answers": 1
+    },
+    {
+     "slug": "7인의-사무라이",
+     "name": "7인의 사무라이",
+     "answers": 1
+    },
+    {
+     "slug": "경주기행",
+     "name": "경주기행",
+     "answers": 1
+    },
+    {
+     "slug": "공동경비구역-jsa",
+     "name": "공동경비구역 JSA",
+     "answers": 1
+    },
+    {
+     "slug": "극한직업",
+     "name": "극한직업",
+     "answers": 1
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 5
+    },
+    {
+     "slug": "김성수",
+     "name": "김성수",
+     "answers": 1
+    },
+    {
+     "slug": "김지운",
+     "name": "김지운",
+     "answers": 1
+    },
+    {
+     "slug": "김혜자",
+     "name": "김혜자",
+     "answers": 1
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "다크-나이트",
+     "name": "다크 나이트",
+     "answers": 1
+    },
+    {
+     "slug": "a-bittersweet-life-2005-film",
+     "name": "달콤한 인생 (영화)",
+     "answers": 1
+    },
+    {
+     "slug": "대도시의-사랑법",
+     "name": "대도시의 사랑법",
+     "answers": 1
+    },
+    {
+     "slug": "대부",
+     "name": "대부",
+     "answers": 2
+    },
+    {
+     "slug": "laura-1944-film",
+     "name": "로라",
+     "answers": 1
+    },
+    {
+     "slug": "리틀-포레스트",
+     "name": "리틀 포레스트",
+     "answers": 1
+    },
+    {
+     "slug": "the-maltese-falcon-1941-film",
+     "name": "말타의 매 (영화)",
+     "answers": 2
+    },
+    {
+     "slug": "매드맥스-분노의-도로",
+     "name": "매드맥스: 분노의 도로",
+     "answers": 1
+    },
+    {
+     "slug": "미나리",
+     "name": "미나리",
+     "answers": 1
+    },
+    {
+     "slug": "미야자키-하야오",
+     "name": "미야자키 하야오",
+     "answers": 2
+    },
+    {
+     "slug": "박찬욱",
+     "name": "박찬욱",
+     "answers": 3
+    },
+    {
+     "slug": "박해일",
+     "name": "박해일",
+     "answers": 1
+    },
+    {
+     "slug": "범죄도시-시리즈",
+     "name": "범죄도시 시리즈",
+     "answers": 1
+    },
+    {
+     "slug": "베테랑",
+     "name": "베테랑",
+     "answers": 1
+    },
+    {
+     "slug": "변성현",
+     "name": "변성현",
+     "answers": 1
+    },
+    {
+     "slug": "봉준호",
+     "name": "봉준호",
+     "answers": 2
+    },
+    {
+     "slug": "불한당-나쁜-놈들의-세상",
+     "name": "불한당: 나쁜 놈들의 세상",
+     "answers": 1
+    },
+    {
+     "slug": "빅-슬립-1946년-영화",
+     "name": "빅 슬립 (1946년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "빌리-와일더",
+     "name": "빌리 와일더",
+     "answers": 1
+    },
+    {
+     "slug": "살인의-추억",
+     "name": "살인의 추억",
+     "answers": 3
+    },
+    {
+     "slug": "서울의-봄",
+     "name": "서울의 봄",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 3
+    },
+    {
+     "slug": "송일곤",
+     "name": "송일곤",
+     "answers": 1
+    },
+    {
+     "slug": "쇼생크-탈출",
+     "name": "쇼생크 탈출",
+     "answers": 3
+    },
+    {
+     "slug": "스튜디오-지브리",
+     "name": "스튜디오 지브리",
+     "answers": 1
+    },
+    {
+     "slug": "시노미야-요시토시",
+     "name": "시노미야 요시토시",
+     "answers": 1
+    },
+    {
+     "slug": "신세계-2013년-영화",
+     "name": "신세계 (2013년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "아비정전-4k-리마스터링",
+     "name": "아비정전 4K 리마스터링",
+     "answers": 1
+    },
+    {
+     "slug": "아저씨-2010년-영화",
+     "name": "아저씨 (2010년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "아카데미-작품상",
+     "name": "아카데미 작품상",
+     "answers": 1
+    },
+    {
+     "slug": "아카데미상",
+     "name": "아카데미상",
+     "answers": 2
+    },
+    {
+     "slug": "암살자들-허진호-감독-영화",
+     "name": "암살자들 (허진호 감독 영화)",
+     "answers": 2
+    },
+    {
+     "slug": "앵무새-죽이기-1962년-영화",
+     "name": "앵무새 죽이기 (1962년 영화)",
+     "answers": 1
+    },
+    {
+     "slug": "양조위",
+     "name": "양조위",
+     "answers": 1
+    },
+    {
+     "slug": "어바웃-타임",
+     "name": "어바웃 타임",
+     "answers": 1
+    },
+    {
+     "slug": "여전히-찬란하게",
+     "name": "여전히 찬란하게",
+     "answers": 1
+    },
+    {
+     "slug": "오토-프레밍거",
+     "name": "오토 프레밍거",
+     "answers": 1
+    },
+    {
+     "slug": "올드보이",
+     "name": "올드보이",
+     "answers": 4
+    },
+    {
+     "slug": "왕가위",
+     "name": "왕가위",
+     "answers": 1
+    },
+    {
+     "slug": "우리-태양을-흔들자",
+     "name": "우리, 태양을 흔들자",
+     "answers": 1
+    },
+    {
+     "slug": "우리들의-일기",
+     "name": "우리들의 일기",
+     "answers": 1
+    },
+    {
+     "slug": "우리의-열-번째-여름",
+     "name": "우리의 열 번째 여름",
+     "answers": 1
+    },
+    {
+     "slug": "웰컴-투-동막골",
+     "name": "웰컴 투 동막골",
+     "answers": 1
+    },
+    {
+     "slug": "유덕화",
+     "name": "유덕화",
+     "answers": 1
+    },
+    {
+     "slug": "유해진",
+     "name": "유해진",
+     "answers": 1
+    },
+    {
+     "slug": "이민호",
+     "name": "이민호",
+     "answers": 1
+    },
+    {
+     "slug": "이브의-모든-것",
+     "name": "이브의 모든 것",
+     "answers": 1
+    },
+    {
+     "slug": "이중-배상",
+     "name": "이중 배상",
+     "answers": 1
+    },
+    {
+     "slug": "인터스텔라",
+     "name": "인터스텔라",
+     "answers": 2
+    },
+    {
+     "slug": "잃어버린-주말",
+     "name": "잃어버린 주말",
+     "answers": 1
+    },
+    {
+     "slug": "장국영",
+     "name": "장국영",
+     "answers": 1
+    },
+    {
+     "slug": "장만옥",
+     "name": "장만옥",
+     "answers": 1
+    },
+    {
+     "slug": "장화-홍련",
+     "name": "장화, 홍련",
+     "answers": 1
+    },
+    {
+     "slug": "조셉-맨키비츠",
+     "name": "조셉 맨키비츠",
+     "answers": 1
+    },
+    {
+     "slug": "지옥의-묵시록",
+     "name": "지옥의 묵시록",
+     "answers": 1
+    },
+    {
+     "slug": "진주귀걸이를-한-소녀",
+     "name": "진주귀걸이를 한 소녀",
+     "answers": 1
+    },
+    {
+     "slug": "추격자",
+     "name": "추격자",
+     "answers": 1
+    },
+    {
+     "slug": "칸-영화제",
+     "name": "칸 영화제",
+     "answers": 3
+    },
+    {
+     "slug": "캐럴-리드",
+     "name": "캐럴 리드",
+     "answers": 1
+    },
+    {
+     "slug": "코코",
+     "name": "코코",
+     "answers": 1
+    },
+    {
+     "slug": "크리스토퍼-놀란",
+     "name": "크리스토퍼 놀란",
+     "answers": 2
+    },
+    {
+     "slug": "파리스-그린이-밝는-날에",
+     "name": "파리스 그린이 밝는 날에",
+     "answers": 1
+    },
+    {
+     "slug": "포레스트-검프",
+     "name": "포레스트 검프",
+     "answers": 1
+    },
+    {
+     "slug": "프란시스-포드-코폴라",
+     "name": "프란시스 포드 코폴라",
+     "answers": 1
+    },
+    {
+     "slug": "프랭크-다라본트",
+     "name": "프랭크 다라본트",
+     "answers": 1
+    },
+    {
+     "slug": "프렌치-수프",
+     "name": "프렌치 수프",
+     "answers": 1
+    },
+    {
+     "slug": "한란",
+     "name": "한란",
+     "answers": 1
+    },
+    {
+     "slug": "한스-짐머",
+     "name": "한스 짐머",
+     "answers": 1
+    },
+    {
+     "slug": "허진호",
+     "name": "허진호",
+     "answers": 1
+    },
+    {
+     "slug": "화양연화",
+     "name": "화양연화",
+     "answers": 1
+    },
+    {
+     "slug": "히스-레저",
+     "name": "히스 레저",
+     "answers": 1
+    },
+    {
+     "slug": "amazon-prime-video-2",
+     "name": "Amazon Prime Video",
+     "answers": 1
+    },
+    {
+     "slug": "eternal-sunshine-of-the-spotless-mind-2",
+     "name": "Eternal Sunshine of the Spotless Mind",
+     "answers": 1
+    },
+    {
+     "slug": "inception-2",
+     "name": "Inception",
+     "answers": 1
+    },
+    {
+     "slug": "john-huston",
+     "name": "John Huston",
+     "answers": 1
+    },
+    {
+     "slug": "la-la-land",
+     "name": "La La Land",
+     "answers": 1
+    },
+    {
+     "slug": "the-matrix",
+     "name": "The Matrix",
+     "answers": 1
+    },
+    {
+     "slug": "the-third-man-2",
+     "name": "The Third Man",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "nature-documentaries-ko",
+   "category": "content-film-documentaries",
+   "categoryName": "다큐멘터리",
+   "text": "가장 좋은 자연 다큐멘터리는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "나의-문어-선생님",
+     "name": "나의 문어 선생님",
+     "answers": 1
+    },
+    {
+     "slug": "다이너스티",
+     "name": "다이너스티",
+     "answers": 1
+    },
+    {
+     "slug": "블루-플래닛",
+     "name": "블루 플래닛",
+     "answers": 1
+    },
+    {
+     "slug": "플래닛-어스",
+     "name": "플래닛 어스",
+     "answers": 2
+    },
+    {
+     "slug": "플래닛-어스-2",
+     "name": "플래닛 어스 2",
+     "answers": 2
+    },
+    {
+     "slug": "blue-planet-ii-2",
+     "name": "Blue Planet II",
+     "answers": 1
+    },
+    {
+     "slug": "frozen-planet-ii-2",
+     "name": "Frozen Planet II",
+     "answers": 1
+    },
+    {
+     "slug": "our-planet-2",
+     "name": "Our Planet",
+     "answers": 2
+    },
+    {
+     "slug": "the-hunt-2",
+     "name": "The Hunt",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "korean-films-newcomers-ko",
+   "category": "content-film-korean",
+   "categoryName": "한국 영화",
+   "text": "입문자에게 추천할 한국 영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "1987",
+     "name": "1987",
+     "answers": 1
+    },
+    {
+     "slug": "8월의-크리스마스",
+     "name": "8월의 크리스마스",
+     "answers": 1
+    },
+    {
+     "slug": "건축학개론",
+     "name": "건축학개론",
+     "answers": 1
+    },
+    {
+     "slug": "곡성",
+     "name": "곡성",
+     "answers": 1
+    },
+    {
+     "slug": "국제시장",
+     "name": "국제시장",
+     "answers": 1
+    },
+    {
+     "slug": "극한직업",
+     "name": "극한직업",
+     "answers": 3
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 3
+    },
+    {
+     "slug": "남산의-부장들",
+     "name": "남산의 부장들",
+     "answers": 1
+    },
+    {
+     "slug": "내-머리-속의-지우개",
+     "name": "내 머리 속의 지우개",
+     "answers": 1
+    },
+    {
+     "slug": "리틀-포레스트",
+     "name": "리틀 포레스트",
+     "answers": 2
+    },
+    {
+     "slug": "버닝",
+     "name": "버닝",
+     "answers": 1
+    },
+    {
+     "slug": "벌새",
+     "name": "벌새",
+     "answers": 1
+    },
+    {
+     "slug": "베테랑",
+     "name": "베테랑",
+     "answers": 1
+    },
+    {
+     "slug": "변호인",
+     "name": "변호인",
+     "answers": 2
+    },
+    {
+     "slug": "봄날은-간다",
+     "name": "봄날은 간다",
+     "answers": 1
+    },
+    {
+     "slug": "부산행",
+     "name": "부산행",
+     "answers": 3
+    },
+    {
+     "slug": "뷰티-인사이드",
+     "name": "뷰티 인사이드",
+     "answers": 1
+    },
+    {
+     "slug": "살인의-추억",
+     "name": "살인의 추억",
+     "answers": 3
+    },
+    {
+     "slug": "아가씨",
+     "name": "아가씨",
+     "answers": 3
+    },
+    {
+     "slug": "암살",
+     "name": "암살",
+     "answers": 1
+    },
+    {
+     "slug": "엑시트",
+     "name": "엑시트",
+     "answers": 1
+    },
+    {
+     "slug": "올드보이",
+     "name": "올드보이",
+     "answers": 2
+    },
+    {
+     "slug": "우리들",
+     "name": "우리들",
+     "answers": 1
+    },
+    {
+     "slug": "추격자",
+     "name": "추격자",
+     "answers": 1
+    },
+    {
+     "slug": "택시운전사",
+     "name": "택시운전사",
+     "answers": 3
+    },
+    {
+     "slug": "헤어질-결심",
+     "name": "헤어질 결심",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "bollywood-movies-essential-viewing-ko",
+   "category": "content-film-bollywood",
+   "categoryName": "볼리우드",
+   "text": "꼭 봐야 할 발리우드 영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "gully-boy-2",
+     "name": "〈Gully Boy〉",
+     "answers": 1
+    },
+    {
+     "slug": "3-idiots-2",
+     "name": "3 Idiots",
+     "answers": 3
+    },
+    {
+     "slug": "내-이름은-칸",
+     "name": "내 이름은 칸",
+     "answers": 1
+    },
+    {
+     "slug": "드리쉬얌-drishyam-2015",
+     "name": "드리쉬얌 (Drishyam, 2015)",
+     "answers": 1
+    },
+    {
+     "slug": "딜-차타-하이-dil-chahta-hai-2001",
+     "name": "딜 차타 하이 (Dil Chahta Hai, 2001)",
+     "answers": 1
+    },
+    {
+     "slug": "라간",
+     "name": "라간",
+     "answers": 2
+    },
+    {
+     "slug": "런치박스-the-lunchbox",
+     "name": "런치박스 (The Lunchbox)",
+     "answers": 1
+    },
+    {
+     "slug": "무갈에-아잠-mughal-e-azam-1960",
+     "name": "무갈에 아잠 (Mughal-e-Azam, 1960)",
+     "answers": 1
+    },
+    {
+     "slug": "바즈랑기-바이잔",
+     "name": "바즈랑기 바이잔",
+     "answers": 1
+    },
+    {
+     "slug": "바후발리-1",
+     "name": "바후발리 1",
+     "answers": 1
+    },
+    {
+     "slug": "블랙-black-2005",
+     "name": "블랙 (Black, 2005)",
+     "answers": 1
+    },
+    {
+     "slug": "쇼라이",
+     "name": "쇼라이",
+     "answers": 2
+    },
+    {
+     "slug": "안다둔-andhadhun-2018",
+     "name": "안다둔 (Andhadhun, 2018)",
+     "answers": 1
+    },
+    {
+     "slug": "지상의-별처럼",
+     "name": "지상의 별처럼",
+     "answers": 1
+    },
+    {
+     "slug": "baahubali-2",
+     "name": "Baahubali 2",
+     "answers": 1
+    },
+    {
+     "slug": "dangal-2",
+     "name": "Dangal",
+     "answers": 2
+    },
+    {
+     "slug": "dilwale-dulhania-le-jayenge-2",
+     "name": "Dilwale Dulhania Le Jayenge",
+     "answers": 2
+    },
+    {
+     "slug": "pyaasa-2",
+     "name": "Pyaasa",
+     "answers": 1
+    },
+    {
+     "slug": "rang-de-basanti-2",
+     "name": "Rang De Basanti",
+     "answers": 1
+    },
+    {
+     "slug": "rrr-라이즈-로어-리볼트-rrr",
+     "name": "RRR: 라이즈 로어 리볼트 (RRR)",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "acclaimed-animated-feature-films-ko",
+   "category": "content-film-animated",
+   "categoryName": "애니메이션 영화",
+   "text": "가장 호평받은 장편 애니메이션 영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "미녀와-야수",
+     "name": "미녀와 야수",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 2
+    },
+    {
+     "slug": "스파이더맨-뉴-유니버스",
+     "name": "스파이더맨: 뉴 유니버스",
+     "answers": 1
+    },
+    {
+     "slug": "토이-스토리",
+     "name": "토이 스토리",
+     "answers": 1
+    },
+    {
+     "slug": "토이-스토리-2",
+     "name": "토이 스토리 2",
+     "answers": 2
+    },
+    {
+     "slug": "pinocchio-2",
+     "name": "Pinocchio",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "chinese-movies-internationally-acclaimed-ko",
+   "category": "content-film-chinese",
+   "categoryName": "중국 영화",
+   "text": "국제적으로 인정받은 중국 영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "백일염화-black-coal-thin-ice",
+     "name": "〈백일염화(Black Coal, Thin Ice)〉",
+     "answers": 3
+    },
+    {
+     "slug": "투야의-결혼",
+     "name": "〈투야의 결혼〉",
+     "answers": 1
+    },
+    {
+     "slug": "패왕별희",
+     "name": "〈패왕별희〉",
+     "answers": 3
+    },
+    {
+     "slug": "귀신이-온다-devils-on-the-doorstep-2000",
+     "name": "귀신이 온다 (Devils on the Doorstep, 2000)",
+     "answers": 1
+    },
+    {
+     "slug": "귀주-이야기",
+     "name": "귀주 이야기",
+     "answers": 2
+    },
+    {
+     "slug": "베네치아-국제영화제",
+     "name": "베네치아 국제영화제",
+     "answers": 1
+    },
+    {
+     "slug": "베를린국제영화제",
+     "name": "베를린국제영화제",
+     "answers": 1
+    },
+    {
+     "slug": "붉은-수수밭-red-sorghum-1987",
+     "name": "붉은 수수밭 (Red Sorghum, 1987)",
+     "answers": 3
+    },
+    {
+     "slug": "비정성시-a-city-of-sadness",
+     "name": "비정성시 A City of Sadness",
+     "answers": 1
+    },
+    {
+     "slug": "색-계",
+     "name": "색, 계",
+     "answers": 1
+    },
+    {
+     "slug": "스틸-라이프-still-life-2006",
+     "name": "스틸 라이프 (Still Life, 2006)",
+     "answers": 1
+    },
+    {
+     "slug": "아카데미상",
+     "name": "아카데미상",
+     "answers": 1
+    },
+    {
+     "slug": "애쉬-이즈-퓨어리스트-화이트",
+     "name": "애쉬 이즈 퓨어리스트 화이트",
+     "answers": 1
+    },
+    {
+     "slug": "영웅-hero-2002",
+     "name": "영웅 (Hero, 2002)",
+     "answers": 1
+    },
+    {
+     "slug": "와호장룡-crouching-tiger-hidden-dragon-2000",
+     "name": "와호장룡 (Crouching Tiger, Hidden Dragon, 2000)",
+     "answers": 3
+    },
+    {
+     "slug": "인생",
+     "name": "인생",
+     "answers": 3
+    },
+    {
+     "slug": "천주",
+     "name": "천주",
+     "answers": 1
+    },
+    {
+     "slug": "칸-영화제",
+     "name": "칸 영화제",
+     "answers": 1
+    },
+    {
+     "slug": "터치-오브-젠",
+     "name": "터치 오브 젠",
+     "answers": 1
+    },
+    {
+     "slug": "하나도-빠짐없이-not-one-less-1999",
+     "name": "하나도 빠짐없이 (Not One Less, 1999)",
+     "answers": 1
+    },
+    {
+     "slug": "향혼녀",
+     "name": "향혼녀",
+     "answers": 1
+    },
+    {
+     "slug": "화양연화",
+     "name": "화양연화",
+     "answers": 3
+    },
+    {
+     "slug": "the-assassin-2",
+     "name": "The Assassin",
+     "answers": 2
+    },
+    {
+     "slug": "yi-yi-2",
+     "name": "Yi Yi",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "indie-films-critically-acclaimed-ko",
+   "category": "content-film-indie",
+   "categoryName": "독립 영화",
+   "text": "평단에서 가장 호평받은 독립영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "김병규",
+     "name": "김병규",
+     "answers": 1
+    },
+    {
+     "slug": "김보라",
+     "name": "김보라",
+     "answers": 1
+    },
+    {
+     "slug": "늦더위",
+     "name": "늦더위",
+     "answers": 1
+    },
+    {
+     "slug": "다니엘스",
+     "name": "다니엘스",
+     "answers": 1
+    },
+    {
+     "slug": "도빌-아시아-영화제-대상",
+     "name": "도빌 아시아 영화제 대상",
+     "answers": 1
+    },
+    {
+     "slug": "똥파리",
+     "name": "똥파리",
+     "answers": 1
+    },
+    {
+     "slug": "로테르담-국제영화제-타이거상",
+     "name": "로테르담 국제영화제 타이거상",
+     "answers": 1
+    },
+    {
+     "slug": "리처드-링클레이터",
+     "name": "리처드 링클레이터",
+     "answers": 1
+    },
+    {
+     "slug": "메멘토",
+     "name": "메멘토",
+     "answers": 1
+    },
+    {
+     "slug": "미키-매디슨",
+     "name": "미키 매디슨",
+     "answers": 1
+    },
+    {
+     "slug": "배리-젠킨스",
+     "name": "배리 젠킨스",
+     "answers": 2
+    },
+    {
+     "slug": "벌새",
+     "name": "벌새",
+     "answers": 1
+    },
+    {
+     "slug": "벗어날-탈",
+     "name": "벗어날 탈",
+     "answers": 1
+    },
+    {
+     "slug": "베를린-국제영화제-제너레이션-14plus-대상",
+     "name": "베를린 국제영화제 제너레이션 14plus 대상",
+     "answers": 1
+    },
+    {
+     "slug": "베를린-영화제-은곰상",
+     "name": "베를린 영화제 은곰상",
+     "answers": 1
+    },
+    {
+     "slug": "보이후드",
+     "name": "보이후드",
+     "answers": 2
+    },
+    {
+     "slug": "부산국제영화제",
+     "name": "부산국제영화제",
+     "answers": 1
+    },
+    {
+     "slug": "선댄스-영화제-각본상",
+     "name": "선댄스 영화제 각본상",
+     "answers": 1
+    },
+    {
+     "slug": "선댄스-영화제-월드시네마-극영화-부문-심사위원-대상",
+     "name": "선댄스 영화제 월드시네마 극영화 부문 심사위원 대상",
+     "answers": 1
+    },
+    {
+     "slug": "섹스-거짓말-그리고-비디오테이프",
+     "name": "섹스, 거짓말, 그리고 비디오테이프",
+     "answers": 1
+    },
+    {
+     "slug": "숀-베이커",
+     "name": "숀 베이커",
+     "answers": 1
+    },
+    {
+     "slug": "수라",
+     "name": "수라",
+     "answers": 1
+    },
+    {
+     "slug": "아노라",
+     "name": "아노라",
+     "answers": 1
+    },
+    {
+     "slug": "아카데미-작품상",
+     "name": "아카데미 작품상",
+     "answers": 1
+    },
+    {
+     "slug": "아카데미상",
+     "name": "아카데미상",
+     "answers": 1
+    },
+    {
+     "slug": "양익준",
+     "name": "양익준",
+     "answers": 1
+    },
+    {
+     "slug": "오멸",
+     "name": "오멸",
+     "answers": 1
+    },
+    {
+     "slug": "윤성현",
+     "name": "윤성현",
+     "answers": 1
+    },
+    {
+     "slug": "잔느-딜망",
+     "name": "잔느 딜망",
+     "answers": 1
+    },
+    {
+     "slug": "제77회-칸-영화제",
+     "name": "제77회 칸 영화제",
+     "answers": 1
+    },
+    {
+     "slug": "제97회-미국-아카데미-시상식",
+     "name": "제97회 미국 아카데미 시상식",
+     "answers": 1
+    },
+    {
+     "slug": "지슬-끝나지-않은-세월-2",
+     "name": "지슬 - 끝나지 않은 세월 2",
+     "answers": 1
+    },
+    {
+     "slug": "쿠엔틴-타란티노",
+     "name": "쿠엔틴 타란티노",
+     "answers": 1
+    },
+    {
+     "slug": "크리스토퍼-놀란",
+     "name": "크리스토퍼 놀란",
+     "answers": 1
+    },
+    {
+     "slug": "텍사스-전기톱-학살",
+     "name": "텍사스 전기톱 학살",
+     "answers": 1
+    },
+    {
+     "slug": "트라이베카-영화제-최우수-국제장편영화상",
+     "name": "트라이베카 영화제 최우수 국제장편영화상",
+     "answers": 1
+    },
+    {
+     "slug": "파수꾼-bleak-night",
+     "name": "파수꾼 (Bleak Night)",
+     "answers": 1
+    },
+    {
+     "slug": "펄프-픽션",
+     "name": "펄프 픽션",
+     "answers": 1
+    },
+    {
+     "slug": "황금종려상",
+     "name": "황금종려상",
+     "answers": 2
+    },
+    {
+     "slug": "황윤",
+     "name": "황윤",
+     "answers": 1
+    },
+    {
+     "slug": "a24",
+     "name": "A24",
+     "answers": 1
+    },
+    {
+     "slug": "dga",
+     "name": "DGA",
+     "answers": 1
+    },
+    {
+     "slug": "everything-everywhere-all-at-once-2",
+     "name": "Everything Everywhere All at Once",
+     "answers": 1
+    },
+    {
+     "slug": "frances-ha-2",
+     "name": "Frances Ha",
+     "answers": 1
+    },
+    {
+     "slug": "independent-spirit-awards",
+     "name": "Independent Spirit Awards",
+     "answers": 2
+    },
+    {
+     "slug": "moonlight-2",
+     "name": "Moonlight",
+     "answers": 2
+    },
+    {
+     "slug": "producers-guild-of-america",
+     "name": "Producers Guild of America",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "latin-american-movies-acclaimed-ko",
+   "category": "content-film-latam",
+   "categoryName": "라틴 아메리카 영화",
+   "text": "가장 호평받는 라틴 아메리카 영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "거미-여인의-키스",
+     "name": "거미 여인의 키스",
+     "answers": 1
+    },
+    {
+     "slug": "그녀의-눈",
+     "name": "그녀의 눈",
+     "answers": 1
+    },
+    {
+     "slug": "로마-roma-2018",
+     "name": "로마 (Roma, 2018)",
+     "answers": 3
+    },
+    {
+     "slug": "사일런트-라이트",
+     "name": "사일런트 라이트",
+     "answers": 1
+    },
+    {
+     "slug": "센트럴-스테이션",
+     "name": "센트럴 스테이션",
+     "answers": 1
+    },
+    {
+     "slug": "시티-오브-갓",
+     "name": "시티 오브 갓",
+     "answers": 3
+    },
+    {
+     "slug": "암호레스-페루스",
+     "name": "암호레스 페루스",
+     "answers": 1
+    },
+    {
+     "slug": "잊혀진-사람들-los-olvidados",
+     "name": "잊혀진 사람들 (Los Olvidados)",
+     "answers": 2
+    },
+    {
+     "slug": "칠레-전투",
+     "name": "칠레 전투",
+     "answers": 1
+    },
+    {
+     "slug": "판의-미로",
+     "name": "판의 미로",
+     "answers": 1
+    },
+    {
+     "slug": "la-ciénaga-2",
+     "name": "La ciénaga",
+     "answers": 1
+    },
+    {
+     "slug": "memorias-del-subdesarrollo",
+     "name": "Memorias del subdesarrollo",
+     "answers": 2
+    }
+   ]
+  },
+  {
+   "slug": "documentaries-eye-opening-ko",
+   "category": "content-film-documentaries",
+   "categoryName": "다큐멘터리",
+   "text": "가장 시야를 넓혀주는 다큐멘터리는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "13th-2",
+     "name": "13th",
+     "answers": 2
+    },
+    {
+     "slug": "구글",
+     "name": "구글",
+     "answers": 1
+    },
+    {
+     "slug": "나의-문어-선생님",
+     "name": "나의 문어 선생님",
+     "answers": 2
+    },
+    {
+     "slug": "넷플릭스",
+     "name": "넷플릭스",
+     "answers": 1
+    },
+    {
+     "slug": "바라카",
+     "name": "바라카",
+     "answers": 1
+    },
+    {
+     "slug": "소셜-딜레마",
+     "name": "소셜 딜레마",
+     "answers": 2
+    },
+    {
+     "slug": "실리콘밸리",
+     "name": "실리콘밸리",
+     "answers": 1
+    },
+    {
+     "slug": "액트-오브-킬링",
+     "name": "액트 오브 킬링",
+     "answers": 2
+    },
+    {
+     "slug": "얀-아르튀스-베르트랑",
+     "name": "얀 아르튀스-베르트랑",
+     "answers": 1
+    },
+    {
+     "slug": "업-시리즈-up-series",
+     "name": "업 시리즈 (Up Series)",
+     "answers": 1
+    },
+    {
+     "slug": "왈츠-위드-바시르",
+     "name": "왈츠 위드 바시르",
+     "answers": 1
+    },
+    {
+     "slug": "인사이드-잡",
+     "name": "인사이드 잡",
+     "answers": 1
+    },
+    {
+     "slug": "인체-경이로운-설계",
+     "name": "인체: 경이로운 설계",
+     "answers": 1
+    },
+    {
+     "slug": "칼-세이건",
+     "name": "칼 세이건",
+     "answers": 1
+    },
+    {
+     "slug": "플래닛-어스",
+     "name": "플래닛 어스",
+     "answers": 1
+    },
+    {
+     "slug": "휴먼",
+     "name": "휴먼",
+     "answers": 1
+    },
+    {
+     "slug": "all-that-breathes-2022",
+     "name": "All That Breathes (2022)",
+     "answers": 1
+    },
+    {
+     "slug": "bbc",
+     "name": "BBC",
+     "answers": 1
+    },
+    {
+     "slug": "cosmos-a-spacetime-odyssey-2",
+     "name": "Cosmos: A Spacetime Odyssey",
+     "answers": 3
+    },
+    {
+     "slug": "facebook-2",
+     "name": "Facebook",
+     "answers": 1
+    },
+    {
+     "slug": "icarus-2",
+     "name": "Icarus",
+     "answers": 1
+    },
+    {
+     "slug": "neil-degrasse-tyson-2",
+     "name": "Neil deGrasse Tyson",
+     "answers": 1
+    },
+    {
+     "slug": "our-planet-2",
+     "name": "Our Planet",
+     "answers": 1
+    },
+    {
+     "slug": "samsara-2",
+     "name": "Samsara",
+     "answers": 1
+    },
+    {
+     "slug": "the-century-of-the-self-2",
+     "name": "The Century of the Self",
+     "answers": 1
+    },
+    {
+     "slug": "the-corporation-2",
+     "name": "The Corporation",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "european-art-films-acclaimed-ko",
+   "category": "content-film-european",
+   "categoryName": "유럽 영화",
+   "text": "가장 호평받는 유럽 예술영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "8과-1-2",
+     "name": "8과 1/2",
+     "answers": 2
+    },
+    {
+     "slug": "거울-1975",
+     "name": "거울 (1975)",
+     "answers": 1
+    },
+    {
+     "slug": "게임의-규칙",
+     "name": "게임의 규칙",
+     "answers": 2
+    },
+    {
+     "slug": "아무르",
+     "name": "아무르",
+     "answers": 1
+    },
+    {
+     "slug": "자전거-도둑",
+     "name": "자전거 도둑",
+     "answers": 1
+    },
+    {
+     "slug": "잔느-딜망",
+     "name": "잔느 딜망",
+     "answers": 3
+    },
+    {
+     "slug": "페르소나",
+     "name": "페르소나",
+     "answers": 2
+    },
+    {
+     "slug": "화양연화",
+     "name": "화양연화",
+     "answers": 1
+    },
+    {
+     "slug": "andrei-rublev-2",
+     "name": "Andrei Rublev",
+     "answers": 1
+    },
+    {
+     "slug": "andrei-tarkovsky",
+     "name": "Andrei Tarkovsky",
+     "answers": 1
+    },
+    {
+     "slug": "portrait-of-a-lady-on-fire-2",
+     "name": "Portrait of a Lady on Fire",
+     "answers": 2
+    },
+    {
+     "slug": "the-400-blows-2",
+     "name": "The 400 Blows",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "films-newcomers-cinema-ko",
+   "category": "content-film",
+   "categoryName": "영화 및 시네마",
+   "text": "영화 입문자에게 추천할 영화는?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "12인의-성난-사람들",
+     "name": "12인의 성난 사람들",
+     "answers": 1
+    },
+    {
+     "slug": "괴물",
+     "name": "괴물",
+     "answers": 1
+    },
+    {
+     "slug": "기생충",
+     "name": "기생충",
+     "answers": 3
+    },
+    {
+     "slug": "나이브스-아웃",
+     "name": "나이브스 아웃",
+     "answers": 2
+    },
+    {
+     "slug": "다크-나이트",
+     "name": "다크 나이트",
+     "answers": 1
+    },
+    {
+     "slug": "대부",
+     "name": "대부",
+     "answers": 2
+    },
+    {
+     "slug": "리틀-미스-선샤인",
+     "name": "리틀 미스 선샤인",
+     "answers": 1
+    },
+    {
+     "slug": "미야자키-하야오",
+     "name": "미야자키 하야오",
+     "answers": 1
+    },
+    {
+     "slug": "백-투-더-퓨처",
+     "name": "백 투 더 퓨처",
+     "answers": 2
+    },
+    {
+     "slug": "비포-선라이즈",
+     "name": "비포 선라이즈",
+     "answers": 1
+    },
+    {
+     "slug": "살인의-추억",
+     "name": "살인의 추억",
+     "answers": 1
+    },
+    {
+     "slug": "세븐",
+     "name": "세븐",
+     "answers": 1
+    },
+    {
+     "slug": "센과-치히로의-행방불명",
+     "name": "센과 치히로의 행방불명",
+     "answers": 1
+    },
+    {
+     "slug": "쇼생크-탈출",
+     "name": "쇼생크 탈출",
+     "answers": 3
+    },
+    {
+     "slug": "시민-케인",
+     "name": "시민 케인",
+     "answers": 2
+    },
+    {
+     "slug": "아르헨토",
+     "name": "아르헨토",
+     "answers": 1
+    },
+    {
+     "slug": "어바웃-타임",
+     "name": "어바웃 타임",
+     "answers": 1
+    },
+    {
+     "slug": "올드보이",
+     "name": "올드보이",
+     "answers": 1
+    },
+    {
+     "slug": "인터스텔라",
+     "name": "인터스텔라",
+     "answers": 1
+    },
+    {
+     "slug": "인턴",
+     "name": "인턴",
+     "answers": 1
+    },
+    {
+     "slug": "짐-캐리",
+     "name": "짐 캐리",
+     "answers": 1
+    },
+    {
+     "slug": "크리스토퍼-놀란",
+     "name": "크리스토퍼 놀란",
+     "answers": 1
+    },
+    {
+     "slug": "트루먼-쇼",
+     "name": "트루먼 쇼",
+     "answers": 1
+    },
+    {
+     "slug": "포레스트-검프",
+     "name": "포레스트 검프",
+     "answers": 2
+    },
+    {
+     "slug": "해리-포터와-마법사의-돌",
+     "name": "해리 포터와 마법사의 돌",
+     "answers": 1
+    },
+    {
+     "slug": "andrei-tarkovsky",
+     "name": "Andrei Tarkovsky",
+     "answers": 1
+    },
+    {
+     "slug": "eternal-sunshine-of-the-spotless-mind-2",
+     "name": "Eternal Sunshine of the Spotless Mind",
+     "answers": 2
+    },
+    {
+     "slug": "inception-2",
+     "name": "Inception",
+     "answers": 3
+    },
+    {
+     "slug": "la-la-land",
+     "name": "La La Land",
+     "answers": 2
+    },
+    {
+     "slug": "the-matrix",
+     "name": "The Matrix",
+     "answers": 2
+    },
+    {
+     "slug": "the-wizard-of-oz",
+     "name": "The Wizard of Oz",
+     "answers": 1
+    }
+   ]
+  },
+  {
+   "slug": "japanese-directors-made-acclaimed-films-ko",
+   "category": "content-film-japanese",
+   "categoryName": "일본 영화",
+   "text": "가장 호평받는 작품을 만든 일본 영화감독은?",
+   "week": "2026-09-27",
+   "answers": 3,
+   "names": [
+    {
+     "slug": "7인의-사무라이",
+     "name": "7인의 사무라이",
+     "answers": 1
+    },
+    {
+     "slug": "거미집의-성",
+     "name": "거미집의 성",
+     "answers": 1
+    },
+    {
+     "slug": "고레에다-히로카즈",
+     "name": "고레에다 히로카즈",
+     "answers": 1
+    },
+    {
+     "slug": "동경-이야기",
+     "name": "동경 이야기",
+     "answers": 1
+    },
+    {
+     "slug": "라쇼몽",
+     "name": "라쇼몽",
+     "answers": 1
+    },
+    {
+     "slug": "미야자키-하야오",
+     "name": "미야자키 하야오",
+     "answers": 2
+    },
+    {
+     "slug": "미조구치-겐지-kenji-mizoguchi",
+     "name": "미조구치 겐지 (Kenji Mizoguchi)",
+     "answers": 2
+    },
+    {
+     "slug": "살다",
+     "name": "살다",
+     "answers": 1
+    },
+    {
+     "slug": "아키라-구로사와-akira-kurosawa",
+     "name": "아키라 구로사와 (Akira Kurosawa)",
+     "answers": 3
+    },
+    {
+     "slug": "오즈-야스지로",
+     "name": "오즈 야스지로",
+     "answers": 3
+    },
+    {
+     "slug": "하마구치-류스케",
+     "name": "하마구치 류스케",
+     "answers": 1
+    },
+    {
+     "slug": "황야의-7인",
+     "name": "황야의 7인",
+     "answers": 1
+    },
+    {
+     "slug": "star-wars-2",
+     "name": "Star Wars",
+     "answers": 1
+    }
+   ]
+  }
+ ]
+}
