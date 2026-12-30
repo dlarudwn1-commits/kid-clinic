@@ -14,4 +14,8 @@ jobs:
       - env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-        run: node scripts/probe.mjs
+        run: rm -rf data/genrank && node scripts/probe.mjs --again
+      - uses: actions/upload-artifact@v4
+        with:
+          name: films
+          path: data/genrank/
