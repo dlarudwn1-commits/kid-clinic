@@ -1,17 +1,17 @@
 import { createClient } from '../src/genrank.mjs';
 const get = createClient(process.env.GENRANK_API_KEY);
+const { regions } = await get('/regions');
 const { categories } = await get('/categories');
 const flat = []; const walk = (c) => { flat.push(c); (c.children ?? []).forEach(walk); }; categories.forEach(walk);
-const want = flat.filter((c) => /식물|정원 및 원예|꽃집/.test(c.name ?? c.name_ko ?? ''));
-console.log('CAT', want.map((c) => `${c.key}=${c.name ?? c.name_ko}`).join(' '));
-for (const c of want.slice(0, 3)) {
-  const r = await get(`/categories/${c.key}/questions`).catch((e) => (console.log('ERR', c.key, e.message), null));
-  const qs = r?.questions ?? []; console.log('QS', c.key, qs.length, qs.map((q) => q.text ?? q.question?.text).join(' / '));
-  for (const q of qs.slice(0, 16)) {
-    const a = await get(`/questions/${q.slug ?? q.question?.slug}/results`).catch((e) => (console.log('ERR', e.message), null)); if (!a) continue;
-    const n = new Map(); const k = { 빛: 0, 방향: 0, 룩스: 0, 독성: 0, 물주기: 0 };
-    const ok = a.responses.filter((x) => x.status === 'ok');
-    for (const x of ok) { const t = x.response_text ?? ''; if (/햇빛|빛|광|그늘/.test(t)) k.빛 += 1; if (/남향|동향|서향|북향/.test(t)) k.방향 += 1; if (/룩스|lux/i.test(t)) k.룩스 += 1; if (/독성|고양이|반려/.test(t)) k.독성 += 1; if (/물을|물주기|물 주기/.test(t)) k.물주기 += 1; for (const e of x.entities ?? []) n.set(e.name, (n.get(e.name) ?? 0) + 1); }
-    console.log('Q', a.question.text, '|', ok.length, JSON.stringify(k), '|', [...n].sort((x, y) => y[1] - x[1]).slice(0, 22).map(([m, v]) => `${m}:${v}`).join(', '));
+const want = flat.filter((c) => /한식당|중식당|일식당|양식당|카페 및 베이커리|일반의약품|한국 영화$|할리우드/.test(c.name ?? c.name_ko ?? ''));
+for (const c of want) {
+  const rs = regions.filter((x) => x.leaves.some((l) => l.key === c.key && l.published));
+  console.log('CAT', c.key, c.name ?? c.name_ko, '지역', rs.length, rs.map((r) => r.name_ko).join(' '));
+  const slugs = rs.length ? rs.slice(0, 40).filter((_, i) => i % 13 === 0).map((r) => `${c.key}--${r.slug}`) : ((await get(`/categories/${c.key}/questions`)).questions ?? []).slice(0, 12).map((q) => q.slug ?? q.question?.slug);
+  for (const s of slugs) {
+    const a = await get(`/questions/${s}/results`).catch((e) => (console.log('ERR', e.message), null)); if (!a) continue;
+    const ok = a.responses.filter((x) => x.status === 'ok'); const n = new Map(); let old = 0; let year = 0; let same = 0; let min = 0;
+    for (const x of ok) { const t = x.response_text ?? ''; if (/노포|오래된|전통 있는|년 전통|년째/.test(t)) old += 1; if (/(19|20)\d\d년(부터|에 (문|개업|시작|창업))/.test(t)) year += 1; if (/아세트아미노펜|이부프로펜/.test(t)) same += 1; if (/\d+\s*분|러닝타임/.test(t)) min += 1; for (const e of x.entities ?? []) n.set(e.name, (n.get(e.name) ?? 0) + 1); }
+    console.log('Q', a.question.text, '|', ok.length, `노포${old} 연도${year} 성분${same} 분${min}`, '|', [...n].sort((x, y) => y[1] - x[1]).slice(0, 16).map(([m, v]) => `${m}:${v}`).join(', '));
   }
 }
