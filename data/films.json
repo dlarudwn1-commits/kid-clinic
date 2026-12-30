@@ -5,8 +5,24 @@
  "asked": 1065,
  "films": [
   {
+   "slug": "10-things-i-hate-about-you",
+   "slugs": [
+    "10-things-i-hate-about-you"
+   ],
+   "title": "내가 널 사랑할 수 없는 10가지 이유",
+   "year": 1999,
+   "min": 97,
+   "countries": [
+    "미국"
+   ],
+   "wiki": "https://ko.wikipedia.org/wiki/%EB%82%B4%EA%B0%80_%EB%84%90_%EC%82%AC%EB%9E%91%ED%95%A0_%EC%88%98_%EC%97%86%EB%8A%94_10%EA%B0%80%EC%A7%80_%EC%9D%B4%EC%9C%A0",
+   "qid": "Q169082"
+  },
+  {
    "slug": "10일-안에-남자-친구에게-차이는-법",
-   "name": "10일 안에 남자 친구에게 차이는 법",
+   "slugs": [
+    "10일-안에-남자-친구에게-차이는-법"
+   ],
    "title": "10일 안에 남자 친구에게 차이는 법",
    "year": 2003,
    "min": 111,
@@ -20,7 +36,9 @@
   },
   {
    "slug": "12인의-성난-사람들",
-   "name": "12인의 성난 사람들",
+   "slugs": [
+    "12인의-성난-사람들"
+   ],
    "title": "12인의 성난 사람들",
    "year": 1957,
    "min": 95,
@@ -33,7 +51,9 @@
   },
   {
    "slug": "13th-2",
-   "name": "13th",
+   "slugs": [
+    "13th-2"
+   ],
    "title": "미국 수정헌법 제13조",
    "year": 2016,
    "min": 100,
@@ -45,7 +65,9 @@
   },
   {
    "slug": "1987",
-   "name": "1987",
+   "slugs": [
+    "1987"
+   ],
    "title": "1987",
    "year": 2017,
    "min": 129,
@@ -57,7 +79,9 @@
   },
   {
    "slug": "2001-스페이스-오디세이-2",
-   "name": "2001: 스페이스 오디세이",
+   "slugs": [
+    "2001-스페이스-오디세이-2"
+   ],
    "title": "2001: 스페이스 오디세이",
    "year": 1968,
    "min": 143,
@@ -71,7 +95,9 @@
   },
   {
    "slug": "2040",
-   "name": "2040",
+   "slugs": [
+    "2040"
+   ],
    "title": "2040",
    "year": 2019,
    "min": 92,
@@ -82,7 +108,9 @@
   },
   {
    "slug": "20세기-소녀",
-   "name": "20세기 소녀",
+   "slugs": [
+    "20세기-소녀"
+   ],
    "title": "20세기 소녀",
    "year": 2022,
    "min": 119,
@@ -95,7 +123,9 @@
   },
   {
    "slug": "28-years-later-the-bone-temple-2",
-   "name": "28 Years Later: The Bone Temple",
+   "slugs": [
+    "28-years-later-the-bone-temple-2"
+   ],
    "title": "28년 후: 뼈의 사원",
    "year": 2026,
    "min": 109,
@@ -109,7 +139,9 @@
   },
   {
    "slug": "3-idiots-2",
-   "name": "3 Idiots",
+   "slugs": [
+    "3-idiots-2"
+   ],
    "title": "세 얼간이",
    "year": 2009,
    "min": 164,
@@ -121,7 +153,9 @@
   },
   {
    "slug": "45-years",
-   "name": "45 Years",
+   "slugs": [
+    "45-years"
+   ],
    "title": "45년 후",
    "year": 2015,
    "min": 93,
@@ -133,7 +167,9 @@
   },
   {
    "slug": "4월-이야기",
-   "name": "4월 이야기",
+   "slugs": [
+    "4월-이야기"
+   ],
    "title": "4월 이야기",
    "year": 1998,
    "min": 67,
@@ -145,7 +181,9 @@
   },
   {
    "slug": "500일의-썸머",
-   "name": "500일의 썸머",
+   "slugs": [
+    "500일의-썸머"
+   ],
    "title": "500일의 썸머",
    "year": 2009,
    "min": 95,
@@ -157,7 +195,9 @@
   },
   {
    "slug": "7번방의-선물",
-   "name": "7번방의 선물",
+   "slugs": [
+    "7번방의-선물"
+   ],
    "title": "7번방의 선물",
    "year": 2013,
    "min": 127,
@@ -170,7 +210,9 @@
   },
   {
    "slug": "7인의-사무라이",
-   "name": "7인의 사무라이",
+   "slugs": [
+    "7인의-사무라이"
+   ],
    "title": "7인의 사무라이",
    "year": 1954,
    "min": 207,
@@ -183,7 +225,9 @@
   },
   {
    "slug": "8과-1-2",
-   "name": "8과 1/2",
+   "slugs": [
+    "8과-1-2"
+   ],
    "title": "8과 1/2",
    "year": 1963,
    "min": 138,
@@ -196,7 +240,9 @@
   },
   {
    "slug": "8년을-뛰어넘은-신부",
-   "name": "8년을 뛰어넘은 신부",
+   "slugs": [
+    "8년을-뛰어넘은-신부"
+   ],
    "title": "8년을 뛰어넘은 신부",
    "year": 2017,
    "min": 119,
@@ -208,7 +254,9 @@
   },
   {
    "slug": "8월의-크리스마스",
-   "name": "8월의 크리스마스",
+   "slugs": [
+    "8월의-크리스마스"
+   ],
    "title": "8월의 크리스마스",
    "year": 1998,
    "min": 97,
@@ -220,21 +268,10 @@
    "qid": "Q494789"
   },
   {
-   "slug": "a-bittersweet-life-2005-film",
-   "name": "달콤한 인생 (영화)",
-   "title": "달콤한 인생",
-   "year": 1960,
-   "min": 174,
-   "countries": [
-    "프랑스",
-    "이탈리아"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%8B%AC%EC%BD%A4%ED%95%9C_%EC%9D%B8%EC%83%9D_(1960%EB%85%84_%EC%98%81%ED%99%94)",
-   "qid": "Q18407"
-  },
-  {
    "slug": "a-girl-walks-home-alone-at-night-2",
-   "name": "A Girl Walks Home Alone at Night",
+   "slugs": [
+    "a-girl-walks-home-alone-at-night-2"
+   ],
    "title": "밤을 걷는 뱀파이어 소녀",
    "year": 2014,
    "min": 101,
@@ -247,7 +284,9 @@
   },
   {
    "slug": "a-i",
-   "name": "A.I.",
+   "slugs": [
+    "a-i"
+   ],
    "title": "A.I.",
    "year": 2001,
    "min": 145,
@@ -260,7 +299,9 @@
   },
   {
    "slug": "a-silent-voice-2",
-   "name": "A Silent Voice",
+   "slugs": [
+    "a-silent-voice-2"
+   ],
    "title": "목소리의 형태",
    "year": 2016,
    "min": 129,
@@ -273,7 +314,9 @@
   },
   {
    "slug": "abcd-2",
-   "name": "ABCD 2",
+   "slugs": [
+    "abcd-2"
+   ],
    "title": "ABCD 2",
    "year": 2015,
    "min": 154,
@@ -284,8 +327,10 @@
   },
   {
    "slug": "aftersun-2",
-   "name": "Aftersun",
-   "title": "에프터선",
+   "slugs": [
+    "aftersun-2"
+   ],
+   "title": "애프터썬",
    "year": 2022,
    "min": 101,
    "countries": [
@@ -297,7 +342,9 @@
   },
   {
    "slug": "all-that-breathes-2022",
-   "name": "All That Breathes (2022)",
+   "slugs": [
+    "all-that-breathes-2022"
+   ],
    "title": "All That Breathes",
    "year": 2022,
    "min": 97,
@@ -307,17 +354,10 @@
    "qid": "Q111662938"
   },
   {
-   "slug": "american-doctor",
-   "name": "American Doctor",
-   "title": "American Doctor",
-   "year": null,
-   "min": 92,
-   "countries": [],
-   "qid": "Q137379510"
-  },
-  {
    "slug": "an-inconvenient-truth-documentary-film",
-   "name": "불편한 진실",
+   "slugs": [
+    "an-inconvenient-truth-documentary-film"
+   ],
    "title": "불편한 진실",
    "year": 2006,
    "min": 100,
@@ -329,11 +369,12 @@
   },
   {
    "slug": "anatomie-d-une-chute",
-   "name": "Anatomie d'une chute",
+   "slugs": [
+    "anatomie-d-une-chute"
+   ],
    "title": "추락의 해부",
    "year": 2023,
    "min": 156,
-   "cuts": true,
    "countries": [
     "프랑스"
    ],
@@ -342,7 +383,9 @@
   },
   {
    "slug": "andrei-rublev-2",
-   "name": "Andrei Rublev",
+   "slugs": [
+    "andrei-rublev-2"
+   ],
    "title": "안드레이 루블료프",
    "year": 1966,
    "min": 185,
@@ -354,7 +397,9 @@
   },
   {
    "slug": "arrival-2016-film",
-   "name": "컨택트 (영화)",
+   "slugs": [
+    "arrival-2016-film"
+   ],
    "title": "컨택트",
    "year": 2016,
    "min": 116,
@@ -367,7 +412,9 @@
   },
   {
    "slug": "audition-1999-film",
-   "name": "오디션",
+   "slugs": [
+    "audition-1999-film"
+   ],
    "title": "오디션",
    "year": 1999,
    "min": 115,
@@ -379,7 +426,9 @@
   },
   {
    "slug": "avengers-endgame",
-   "name": "Avengers: Endgame",
+   "slugs": [
+    "avengers-endgame"
+   ],
    "title": "어벤져스: 엔드게임",
    "year": 2019,
    "min": 181,
@@ -391,7 +440,9 @@
   },
   {
    "slug": "awaara-2",
-   "name": "Awaara",
+   "slugs": [
+    "awaara-2"
+   ],
    "title": "방랑자",
    "year": 1951,
    "min": 193,
@@ -403,7 +454,9 @@
   },
   {
    "slug": "baahubali-2",
-   "name": "Baahubali 2",
+   "slugs": [
+    "baahubali-2"
+   ],
    "title": "바후발리 2: 더 컨클루전",
    "year": 2017,
    "min": 167,
@@ -415,7 +468,9 @@
   },
   {
    "slug": "bajirao-mastani",
-   "name": "Bajirao Mastani",
+   "slugs": [
+    "bajirao-mastani"
+   ],
    "title": "바지라오 마스타니",
    "year": 2015,
    "min": 158,
@@ -427,8 +482,10 @@
   },
   {
    "slug": "begin-again",
-   "name": "Begin Again",
-   "title": "캔 어 송 세이브 유어 라이프?",
+   "slugs": [
+    "begin-again"
+   ],
+   "title": "비긴 어게인",
    "year": 2013,
    "min": 104,
    "countries": [
@@ -439,7 +496,9 @@
   },
   {
    "slug": "blood-simple",
-   "name": "Blood Simple",
+   "slugs": [
+    "blood-simple"
+   ],
    "title": "블러드 심플",
    "year": 1984,
    "min": 98,
@@ -451,7 +510,9 @@
   },
   {
    "slug": "captain-fantastic-2",
-   "name": "Captain Fantastic",
+   "slugs": [
+    "captain-fantastic-2"
+   ],
    "title": "캡틴 판타스틱",
    "year": 2016,
    "min": 118,
@@ -463,7 +524,9 @@
   },
   {
    "slug": "chasing-ice-2",
-   "name": "Chasing Ice",
+   "slugs": [
+    "chasing-ice-2"
+   ],
    "title": "Chasing Ice",
    "year": 2012,
    "min": 74,
@@ -474,7 +537,9 @@
   },
   {
    "slug": "city-on-fire-2",
-   "name": "City on Fire",
+   "slugs": [
+    "city-on-fire-2"
+   ],
    "title": "용호풍운",
    "year": 1987,
    "min": 101,
@@ -487,7 +552,9 @@
   },
   {
    "slug": "cléo-from-5-to-7-2",
-   "name": "Cléo from 5 to 7",
+   "slugs": [
+    "cléo-from-5-to-7-2"
+   ],
    "title": "5시부터 7시까지의 클레오",
    "year": 1962,
    "min": 90,
@@ -500,7 +567,9 @@
   },
   {
    "slug": "dangal-2",
-   "name": "Dangal",
+   "slugs": [
+    "dangal-2"
+   ],
    "title": "당갈",
    "year": 2016,
    "min": 161,
@@ -512,7 +581,9 @@
   },
   {
    "slug": "dhoom-2-2",
-   "name": "Dhoom 2",
+   "slugs": [
+    "dhoom-2-2"
+   ],
    "title": "둠 2",
    "year": 2006,
    "min": 152,
@@ -524,7 +595,9 @@
   },
   {
    "slug": "dilwale-dulhania-le-jayenge-2",
-   "name": "Dilwale Dulhania Le Jayenge",
+   "slugs": [
+    "dilwale-dulhania-le-jayenge-2"
+   ],
    "title": "용감한 자가 신부를 데려가리",
    "year": 1995,
    "min": 245,
@@ -536,7 +609,9 @@
   },
   {
    "slug": "e-t",
-   "name": "E.T.",
+   "slugs": [
+    "e-t"
+   ],
    "title": "E.T.",
    "year": 1982,
    "min": 115,
@@ -548,20 +623,10 @@
    "qid": "Q11621"
   },
   {
-   "slug": "el-angel-exterminador",
-   "name": "El angel exterminador",
-   "title": "학살의 천사",
-   "year": 1962,
-   "min": 95,
-   "countries": [
-    "멕시코"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%ED%95%99%EC%82%B4%EC%9D%98_%EC%B2%9C%EC%82%AC",
-   "qid": "Q332427"
-  },
-  {
    "slug": "eternal-sunshine-of-the-spotless-mind-2",
-   "name": "Eternal Sunshine of the Spotless Mind",
+   "slugs": [
+    "eternal-sunshine-of-the-spotless-mind-2"
+   ],
    "title": "이터널 선샤인",
    "year": 2004,
    "min": 104,
@@ -573,8 +638,10 @@
   },
   {
    "slug": "everything-everywhere-all-at-once-2",
-   "name": "Everything Everywhere All at Once",
-   "title": "에브리씽 에브리웨어 올 앤 원스",
+   "slugs": [
+    "everything-everywhere-all-at-once-2"
+   ],
+   "title": "에브리씽 에브리웨어 올 앳 원스",
    "year": 2022,
    "min": 140,
    "countries": [
@@ -584,21 +651,10 @@
    "qid": "Q83808444"
   },
   {
-   "slug": "facebook-2",
-   "name": "Facebook",
-   "title": "소셜 네트워크",
-   "year": 2010,
-   "min": 121,
-   "countries": [
-    "미국"
-   ],
-   "rating": "15",
-   "wiki": "https://ko.wikipedia.org/wiki/%EC%86%8C%EC%85%9C_%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC_(%EC%98%81%ED%99%94)",
-   "qid": "Q185888"
-  },
-  {
    "slug": "flow-2024-animated-film",
-   "name": "플로우 (애니메이션)",
+   "slugs": [
+    "flow-2024-animated-film"
+   ],
    "title": "플로우",
    "year": 2024,
    "min": 80,
@@ -613,7 +669,9 @@
   },
   {
    "slug": "food-inc-2",
-   "name": "Food, Inc.",
+   "slugs": [
+    "food-inc-2"
+   ],
    "title": "푸드 주식회사",
    "year": 2008,
    "min": 93,
@@ -625,7 +683,9 @@
   },
   {
    "slug": "frances-ha-2",
-   "name": "Frances Ha",
+   "slugs": [
+    "frances-ha-2"
+   ],
    "title": "프란시스 하",
    "year": 2012,
    "min": 86,
@@ -637,11 +697,13 @@
   },
   {
    "slug": "fyre-the-greatest-party-that-never-happened",
-   "name": "FYRE: The Greatest Party That Never Happened",
+   "slugs": [
+    "fyre-the-greatest-party-that-never-happened"
+   ],
    "title": "FYRE: 꿈의 축제에서 악몽의 사기극으로",
    "year": 2019,
-   "min": 108,
-   "cuts": true,
+   "min": 97,
+   "long": 108,
    "countries": [
     "미국"
    ],
@@ -650,8 +712,10 @@
   },
   {
    "slug": "gangubai-kathiawadi",
-   "name": "Gangubai Kathiawadi",
-   "title": "강구바이 가티아와디",
+   "slugs": [
+    "gangubai-kathiawadi"
+   ],
+   "title": "강구바이 카티아와디",
    "year": 2022,
    "min": 154,
    "countries": [
@@ -662,7 +726,9 @@
   },
   {
    "slug": "gone-girl-2014-film",
-   "name": "나를 찾아줘 (영화)",
+   "slugs": [
+    "gone-girl-2014-film"
+   ],
    "title": "나를 찾아줘",
    "year": 2014,
    "min": 149,
@@ -674,7 +740,9 @@
   },
   {
    "slug": "good-bye-lenin",
-   "name": "Good Bye, Lenin!",
+   "slugs": [
+    "good-bye-lenin"
+   ],
    "title": "굿바이 레닌",
    "year": 2003,
    "min": 125,
@@ -686,7 +754,9 @@
   },
   {
    "slug": "hausu-1977-film",
-   "name": "하우스 (영화)",
+   "slugs": [
+    "hausu-1977-film"
+   ],
    "title": "하우스",
    "year": 1977,
    "min": 88,
@@ -698,8 +768,10 @@
   },
   {
    "slug": "her-2",
-   "name": "Her",
-   "title": "허",
+   "slugs": [
+    "her-2"
+   ],
+   "title": "그녀",
    "year": 2013,
    "min": 126,
    "countries": [
@@ -710,7 +782,9 @@
   },
   {
    "slug": "hereditary-2018-film",
-   "name": "유전",
+   "slugs": [
+    "hereditary-2018-film"
+   ],
    "title": "유전",
    "year": 2018,
    "min": 127,
@@ -722,7 +796,9 @@
   },
   {
    "slug": "hoppers",
-   "name": "Hoppers",
+   "slugs": [
+    "hoppers"
+   ],
    "title": "호퍼스",
    "year": 2026,
    "min": 105,
@@ -735,7 +811,9 @@
   },
   {
    "slug": "hunt-for-the-wilderpeople-2",
-   "name": "Hunt for the Wilderpeople",
+   "slugs": [
+    "hunt-for-the-wilderpeople-2"
+   ],
    "title": "내 인생 특별한 숲속 여행",
    "year": 2016,
    "min": 101,
@@ -747,20 +825,24 @@
   },
   {
    "slug": "inception-2",
-   "name": "Inception",
+   "slugs": [
+    "inception-2"
+   ],
    "title": "인셉션",
    "year": 2010,
    "min": 148,
    "countries": [
-    "미국",
-    "영국"
+    "영국",
+    "미국"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EC%9D%B8%EC%85%89%EC%85%98",
    "qid": "Q25188"
   },
   {
    "slug": "jab-we-met-2",
-   "name": "Jab We Met",
+   "slugs": [
+    "jab-we-met-2"
+   ],
    "title": "잡 위 멧",
    "year": 2007,
    "min": 142,
@@ -772,7 +854,9 @@
   },
   {
    "slug": "kabhi-khushi-kabhie-gham-2",
-   "name": "Kabhi Khushi Kabhie Gham",
+   "slugs": [
+    "kabhi-khushi-kabhie-gham-2"
+   ],
    "title": "까삐꾸씨 까삐깜",
    "year": 2001,
    "min": 210,
@@ -784,7 +868,9 @@
   },
   {
    "slug": "kal-ho-naa-ho-2",
-   "name": "Kal Ho Naa Ho",
+   "slugs": [
+    "kal-ho-naa-ho-2"
+   ],
    "title": "내일은 오지 않을지도 몰라",
    "year": 2003,
    "min": 187,
@@ -796,7 +882,9 @@
   },
   {
    "slug": "killer-of-sheep-2",
-   "name": "Killer of Sheep",
+   "slugs": [
+    "killer-of-sheep-2"
+   ],
    "title": "양 도살자",
    "year": 1977,
    "min": 83,
@@ -808,7 +896,9 @@
   },
   {
    "slug": "kuch-kuch-hota-hai-2",
-   "name": "Kuch Kuch Hota Hai",
+   "slugs": [
+    "kuch-kuch-hota-hai-2"
+   ],
    "title": "무슨 일인가 일어나고 있어",
    "year": 1998,
    "min": 178,
@@ -820,7 +910,9 @@
   },
   {
    "slug": "la-ciénaga-2",
-   "name": "La ciénaga",
+   "slugs": [
+    "la-ciénaga-2"
+   ],
    "title": "늪",
    "year": 2001,
    "min": 102,
@@ -834,7 +926,10 @@
   },
   {
    "slug": "la-dolce-vita-2",
-   "name": "La Dolce Vita",
+   "slugs": [
+    "la-dolce-vita-2",
+    "a-bittersweet-life-2005-film"
+   ],
    "title": "달콤한 인생",
    "year": 1960,
    "min": 174,
@@ -846,21 +941,10 @@
    "qid": "Q18407"
   },
   {
-   "slug": "la-la-land",
-   "name": "La La Land",
-   "title": "라라랜드",
-   "year": 2016,
-   "min": 128,
-   "countries": [
-    "미국"
-   ],
-   "rating": "12",
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%9D%BC%EB%9D%BC%EB%9E%9C%EB%93%9C",
-   "qid": "Q20856802"
-  },
-  {
    "slug": "lady-bird-2",
-   "name": "Lady Bird",
+   "slugs": [
+    "lady-bird-2"
+   ],
    "title": "레이디 버드",
    "year": 2017,
    "min": 93,
@@ -872,7 +956,9 @@
   },
   {
    "slug": "m-2",
-   "name": "M",
+   "slugs": [
+    "m-2"
+   ],
    "title": "M",
    "year": 1931,
    "min": 117,
@@ -885,7 +971,9 @@
   },
   {
    "slug": "man-with-a-movie-camera-2",
-   "name": "Man with a Movie Camera",
+   "slugs": [
+    "man-with-a-movie-camera-2"
+   ],
    "title": "카메라를 든 사나이",
    "year": 1929,
    "min": 68,
@@ -897,7 +985,9 @@
   },
   {
    "slug": "memorias-del-subdesarrollo",
-   "name": "Memorias del subdesarrollo",
+   "slugs": [
+    "memorias-del-subdesarrollo"
+   ],
    "title": "저개발의 기억",
    "year": 1968,
    "min": 97,
@@ -909,20 +999,24 @@
   },
   {
    "slug": "minotaur-2026년-영화",
-   "name": "Minotaur (2026년 영화)",
+   "slugs": [
+    "minotaur-2026년-영화"
+   ],
    "title": "Minotaur",
    "year": 2026,
    "min": 135,
    "countries": [
+    "라트비아",
     "독일",
-    "프랑스",
-    "라트비아"
+    "프랑스"
    ],
    "qid": "Q137612975"
   },
   {
    "slug": "miss-representation",
-   "name": "Miss Representation",
+   "slugs": [
+    "miss-representation"
+   ],
    "title": "Miss Representation",
    "year": 2011,
    "min": 85,
@@ -933,7 +1027,9 @@
   },
   {
    "slug": "mission-blue",
-   "name": "Mission Blue",
+   "slugs": [
+    "mission-blue"
+   ],
    "title": "미션 블루",
    "year": 2014,
    "min": 95,
@@ -943,19 +1039,10 @@
    "qid": "Q50414478"
   },
   {
-   "slug": "moonlight-2",
-   "name": "Moonlight",
-   "title": "문라이트 마일",
-   "year": 2002,
-   "min": 90,
-   "countries": [
-    "네덜란드"
-   ],
-   "qid": "Q12126258"
-  },
-  {
    "slug": "no-other-land-2",
-   "name": "No Other Land",
+   "slugs": [
+    "no-other-land-2"
+   ],
    "title": "노 어더 랜드",
    "year": 2024,
    "min": 95,
@@ -966,20 +1053,10 @@
    "qid": "Q124440294"
   },
   {
-   "slug": "nuisance-bear",
-   "name": "Nuisance Bear",
-   "title": "Nuisance Bear",
-   "year": null,
-   "min": 90,
-   "countries": [
-    "미국",
-    "캐나다"
-   ],
-   "qid": "Q137384588"
-  },
-  {
    "slug": "once-upon-a-time-in-mexico",
-   "name": "Once Upon a Time in Mexico",
+   "slugs": [
+    "once-upon-a-time-in-mexico"
+   ],
    "title": "원스 어폰 어 타임 인 멕시코",
    "year": 2003,
    "min": 102,
@@ -991,7 +1068,9 @@
   },
   {
    "slug": "one-battle-after-another",
-   "name": "One Battle After Another",
+   "slugs": [
+    "one-battle-after-another"
+   ],
    "title": "원 배틀 애프터 어나더",
    "year": 2025,
    "min": 162,
@@ -1004,7 +1083,9 @@
   },
   {
    "slug": "only-lovers-left-alive",
-   "name": "Only Lovers Left Alive",
+   "slugs": [
+    "only-lovers-left-alive"
+   ],
    "title": "오직 사랑하는 이들만이 살아남는다",
    "year": 2013,
    "min": 123,
@@ -1019,8 +1100,10 @@
   },
   {
    "slug": "past-lives-2",
-   "name": "Past Lives",
-   "title": "전생",
+   "slugs": [
+    "past-lives-2"
+   ],
+   "title": "패스트 라이브즈",
    "year": 2023,
    "min": 106,
    "countries": [
@@ -1031,7 +1114,9 @@
   },
   {
    "slug": "pathaan",
-   "name": "Pathaan",
+   "slugs": [
+    "pathaan"
+   ],
    "title": "Pathaan",
    "year": 2023,
    "min": 146,
@@ -1042,7 +1127,9 @@
   },
   {
    "slug": "pather-panchali-2",
-   "name": "Pather Panchali",
+   "slugs": [
+    "pather-panchali-2"
+   ],
    "title": "아푸 제1부 - 길의 노래",
    "year": 1955,
    "min": 120,
@@ -1054,7 +1141,9 @@
   },
   {
    "slug": "persepolis-2007-animated-film",
-   "name": "페르세폴리스 (애니메이션)",
+   "slugs": [
+    "persepolis-2007-animated-film"
+   ],
    "title": "페르세폴리스",
    "year": 2007,
    "min": 95,
@@ -1067,7 +1156,9 @@
   },
   {
    "slug": "portrait-of-a-lady-on-fire-2",
-   "name": "Portrait of a Lady on Fire",
+   "slugs": [
+    "portrait-of-a-lady-on-fire-2"
+   ],
    "title": "타오르는 여인의 초상",
    "year": 2019,
    "min": 121,
@@ -1079,7 +1170,9 @@
   },
   {
    "slug": "project-hail-mary-film",
-   "name": "프로젝트 헤일메리 (영화)",
+   "slugs": [
+    "project-hail-mary-film"
+   ],
    "title": "프로젝트 헤일메리",
    "year": 2026,
    "min": 156,
@@ -1092,7 +1185,9 @@
   },
   {
    "slug": "pyaasa-2",
-   "name": "Pyaasa",
+   "slugs": [
+    "pyaasa-2"
+   ],
    "title": "갈증",
    "year": 1957,
    "min": 153,
@@ -1104,7 +1199,9 @@
   },
   {
    "slug": "rang-de-basanti-2",
-   "name": "Rang De Basanti",
+   "slugs": [
+    "rang-de-basanti-2"
+   ],
    "title": "랑 데 바산티",
    "year": 2006,
    "min": 157,
@@ -1116,7 +1213,9 @@
   },
   {
    "slug": "redes",
-   "name": "Redes",
+   "slugs": [
+    "redes"
+   ],
    "title": "어망",
    "year": 1936,
    "min": 65,
@@ -1129,11 +1228,12 @@
   },
   {
    "slug": "rrr-라이즈-로어-리볼트-rrr",
-   "name": "RRR: 라이즈 로어 리볼트 (RRR)",
+   "slugs": [
+    "rrr-라이즈-로어-리볼트-rrr"
+   ],
    "title": "RRR: 라이즈 로어 리볼트",
    "year": 2022,
    "min": 187,
-   "cuts": true,
    "countries": [
     "인도"
    ],
@@ -1142,7 +1242,9 @@
   },
   {
    "slug": "salaam-bombay",
-   "name": "Salaam Bombay!",
+   "slugs": [
+    "salaam-bombay"
+   ],
    "title": "살람 봄베이",
    "year": 1988,
    "min": 113,
@@ -1156,7 +1258,9 @@
   },
   {
    "slug": "sans-soleil-2",
-   "name": "Sans soleil",
+   "slugs": [
+    "sans-soleil-2"
+   ],
    "title": "태양 없이",
    "year": 1983,
    "min": 103,
@@ -1168,7 +1272,9 @@
   },
   {
    "slug": "seaspiracy-2",
-   "name": "Seaspiracy",
+   "slugs": [
+    "seaspiracy-2"
+   ],
    "title": "Seaspiracy",
    "year": 2021,
    "min": 89,
@@ -1179,7 +1285,9 @@
   },
   {
    "slug": "short-term-12-2",
-   "name": "Short Term 12",
+   "slugs": [
+    "short-term-12-2"
+   ],
    "title": "숏텀 12",
    "year": 2013,
    "min": 96,
@@ -1191,7 +1299,9 @@
   },
   {
    "slug": "shutter-island-2010-film",
-   "name": "셔터 아일랜드 (영화)",
+   "slugs": [
+    "shutter-island-2010-film"
+   ],
    "title": "셔터 아일랜드",
    "year": 2010,
    "min": 138,
@@ -1204,7 +1314,9 @@
   },
   {
    "slug": "sinners",
-   "name": "Sinners",
+   "slugs": [
+    "sinners"
+   ],
    "title": "씨너스: 죄인들",
    "year": 2025,
    "min": 137,
@@ -1217,7 +1329,9 @@
   },
   {
    "slug": "sirāt",
-   "name": "Sirāt",
+   "slugs": [
+    "sirāt"
+   ],
    "title": "시라트",
    "year": 2025,
    "min": 115,
@@ -1230,7 +1344,9 @@
   },
   {
    "slug": "spider-man-brand-new-day-2",
-   "name": "Spider-Man: Brand New Day",
+   "slugs": [
+    "spider-man-brand-new-day-2"
+   ],
    "title": "스파이더맨: 브랜드 뉴 데이",
    "year": 2026,
    "min": 145,
@@ -1246,7 +1362,9 @@
   },
   {
    "slug": "the-400-blows-2",
-   "name": "The 400 Blows",
+   "slugs": [
+    "the-400-blows-2"
+   ],
    "title": "400번의 구타",
    "year": 1959,
    "min": 99,
@@ -1259,7 +1377,9 @@
   },
   {
    "slug": "the-assassin-2",
-   "name": "The Assassin",
+   "slugs": [
+    "the-assassin-2"
+   ],
    "title": "자객 섭은낭",
    "year": 2015,
    "min": 105,
@@ -1273,7 +1393,9 @@
   },
   {
    "slug": "the-corporation-2",
-   "name": "The Corporation",
+   "slugs": [
+    "the-corporation-2"
+   ],
    "title": "기업",
    "year": 2003,
    "min": 144,
@@ -1285,7 +1407,10 @@
   },
   {
    "slug": "the-exterminating-angel-2",
-   "name": "The Exterminating Angel",
+   "slugs": [
+    "the-exterminating-angel-2",
+    "el-angel-exterminador"
+   ],
    "title": "학살의 천사",
    "year": 1962,
    "min": 95,
@@ -1296,21 +1421,11 @@
    "qid": "Q332427"
   },
   {
-   "slug": "the-first-slam-dunk",
-   "name": "The First Slam Dunk",
-   "title": "더 퍼스트 슬램덩크",
-   "year": 2022,
-   "min": 124,
-   "countries": [
-    "일본"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%8D%94_%ED%8D%BC%EC%8A%A4%ED%8A%B8_%EC%8A%AC%EB%9E%A8%EB%8D%A9%ED%81%AC",
-   "qid": "Q112897629"
-  },
-  {
    "slug": "the-further-mis-adventures-of-cliff-booth",
-   "name": "The Further Mis-Adventures of Cliff Booth",
-   "title": "클리프 부스의 모험",
+   "slugs": [
+    "the-further-mis-adventures-of-cliff-booth"
+   ],
+   "title": "클리프 부스의 더 뻔뻔한 모험",
    "year": 2026,
    "min": 140,
    "countries": [
@@ -1322,7 +1437,9 @@
   },
   {
    "slug": "the-hour-of-the-furnaces-la-hora-de-los-hornos",
-   "name": "불타는 시간의 연대기",
+   "slugs": [
+    "the-hour-of-the-furnaces-la-hora-de-los-hornos"
+   ],
    "title": "불타는 시간의 연대기",
    "year": 1968,
    "min": 264,
@@ -1334,7 +1451,9 @@
   },
   {
    "slug": "the-maltese-falcon-1941-film",
-   "name": "말타의 매 (영화)",
+   "slugs": [
+    "the-maltese-falcon-1941-film"
+   ],
    "title": "말타의 매",
    "year": 1941,
    "min": 101,
@@ -1346,7 +1465,9 @@
   },
   {
    "slug": "the-martian-2015-film",
-   "name": "마션 (영화)",
+   "slugs": [
+    "the-martian-2015-film"
+   ],
    "title": "마션",
    "year": 2015,
    "min": 141,
@@ -1359,7 +1480,9 @@
   },
   {
    "slug": "the-matrix",
-   "name": "The Matrix",
+   "slugs": [
+    "the-matrix"
+   ],
    "title": "매트릭스",
    "year": 1999,
    "min": 136,
@@ -1372,7 +1495,9 @@
   },
   {
    "slug": "the-odyssey-2026년-영화",
-   "name": "The Odyssey (2026년 영화)",
+   "slugs": [
+    "the-odyssey-2026년-영화"
+   ],
    "title": "The Odyssey",
    "year": 2026,
    "min": 86,
@@ -1383,7 +1508,9 @@
   },
   {
    "slug": "the-passion-of-joan-of-arc-2",
-   "name": "The Passion of Joan of Arc",
+   "slugs": [
+    "the-passion-of-joan-of-arc-2"
+   ],
    "title": "잔 다르크의 수난",
    "year": 1928,
    "min": 82,
@@ -1395,7 +1522,9 @@
   },
   {
    "slug": "the-prestige-2006-film",
-   "name": "프레스티지 (영화)",
+   "slugs": [
+    "the-prestige-2006-film"
+   ],
    "title": "프레스티지",
    "year": 2006,
    "min": 125,
@@ -1408,7 +1537,9 @@
   },
   {
    "slug": "the-road-home-1999-chinese-film",
-   "name": "The Road Home (영화)",
+   "slugs": [
+    "the-road-home-1999-chinese-film"
+   ],
    "title": "집으로 가는 길",
    "year": 1999,
    "min": 86,
@@ -1420,7 +1551,9 @@
   },
   {
    "slug": "the-seventh-seal-2",
-   "name": "The Seventh Seal",
+   "slugs": [
+    "the-seventh-seal-2"
+   ],
    "title": "제7의 봉인",
    "year": 1957,
    "min": 96,
@@ -1432,7 +1565,9 @@
   },
   {
    "slug": "the-super-mario-bros-movie",
-   "name": "The Super Mario Bros. Movie",
+   "slugs": [
+    "the-super-mario-bros-movie"
+   ],
    "title": "슈퍼 마리오 브라더스",
    "year": 2023,
    "min": 92,
@@ -1444,7 +1579,9 @@
   },
   {
    "slug": "the-super-mario-galaxy-movie",
-   "name": "The Super Mario Galaxy Movie",
+   "slugs": [
+    "the-super-mario-galaxy-movie"
+   ],
    "title": "슈퍼 마리오 갤럭시",
    "year": 2026,
    "min": 98,
@@ -1457,7 +1594,9 @@
   },
   {
    "slug": "the-thin-blue-line-2",
-   "name": "The Thin Blue Line",
+   "slugs": [
+    "the-thin-blue-line-2"
+   ],
    "title": "가늘고 푸른 선",
    "year": 1988,
    "min": 103,
@@ -1469,11 +1608,13 @@
   },
   {
    "slug": "the-third-man-2",
-   "name": "The Third Man",
+   "slugs": [
+    "the-third-man-2"
+   ],
    "title": "제3의 사나이",
    "year": 1949,
-   "min": 104,
-   "cuts": true,
+   "min": 93,
+   "long": 104,
    "countries": [
     "영국"
    ],
@@ -1482,19 +1623,10 @@
    "qid": "Q271830"
   },
   {
-   "slug": "the-wizard-of-oz",
-   "name": "The Wizard of Oz",
-   "title": "The Wizard of Oz",
-   "year": 1982,
-   "min": 78,
-   "countries": [
-    "일본"
-   ],
-   "qid": "Q3224176"
-  },
-  {
    "slug": "to-all-the-boys-i-ve-loved-before-2018-film",
-   "name": "내가 사랑했던 모든 남자들에게 (영화)",
+   "slugs": [
+    "to-all-the-boys-i-ve-loved-before-2018-film"
+   ],
    "title": "내가 사랑했던 모든 남자들에게",
    "year": 2018,
    "min": 99,
@@ -1506,7 +1638,9 @@
   },
   {
    "slug": "to-hold-a-mountain",
-   "name": "To Hold a Mountain",
+   "slugs": [
+    "to-hold-a-mountain"
+   ],
    "title": "To Hold a Mountain",
    "year": null,
    "min": 103,
@@ -1521,7 +1655,9 @@
   },
   {
    "slug": "top-gun-maverick-2",
-   "name": "Top Gun: Maverick",
+   "slugs": [
+    "top-gun-maverick-2"
+   ],
    "title": "탑건: 매버릭",
    "year": 2022,
    "min": 131,
@@ -1534,7 +1670,9 @@
   },
   {
    "slug": "toy-story-5-2",
-   "name": "Toy Story 5",
+   "slugs": [
+    "toy-story-5-2"
+   ],
    "title": "토이 스토리 5",
    "year": 2026,
    "min": 102,
@@ -1547,7 +1685,9 @@
   },
   {
    "slug": "veer-zaara-2",
-   "name": "Veer-Zaara",
+   "slugs": [
+    "veer-zaara-2"
+   ],
    "title": "비르와 자라",
    "year": 2004,
    "min": 190,
@@ -1559,7 +1699,9 @@
   },
   {
    "slug": "wildwood",
-   "name": "Wildwood",
+   "slugs": [
+    "wildwood"
+   ],
    "title": "와일드우드",
    "year": 2026,
    "min": 132,
@@ -1572,7 +1714,9 @@
   },
   {
    "slug": "woman-unknown",
-   "name": "Woman Unknown",
+   "slugs": [
+    "woman-unknown"
+   ],
    "title": "마리가 뭐 어때서",
    "year": 2026,
    "min": 124,
@@ -1586,7 +1730,9 @@
   },
   {
    "slug": "yeh-jawaani-hai-deewani-2",
-   "name": "Yeh Jawaani Hai Deewani",
+   "slugs": [
+    "yeh-jawaani-hai-deewani-2"
+   ],
    "title": "디스 유스 이즈 크레이지",
    "year": 2013,
    "min": 159,
@@ -1598,7 +1744,9 @@
   },
   {
    "slug": "yi-yi-2",
-   "name": "Yi Yi",
+   "slugs": [
+    "yi-yi-2"
+   ],
    "title": "하나 그리고 둘",
    "year": 2000,
    "min": 173,
@@ -1611,20 +1759,10 @@
    "qid": "Q704513"
   },
   {
-   "slug": "you-can-see-everything-film",
-   "name": "You Can See Everything",
-   "title": "유 캔 씨 에브리씽",
-   "year": 2026,
-   "min": 174,
-   "countries": [
-    "미국"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EC%9C%A0_%EC%BA%94_%EC%94%A8_%EC%97%90%EB%B8%8C%EB%A6%AC%EC%94%BD",
-   "qid": "Q141336617"
-  },
-  {
    "slug": "zindagi-na-milegi-dobara-2",
-   "name": "Zindagi Na Milegi Dobara",
+   "slugs": [
+    "zindagi-na-milegi-dobara-2"
+   ],
    "title": "한번 뿐인 내 인생",
    "year": 2011,
    "min": 154,
@@ -1636,7 +1774,9 @@
   },
   {
    "slug": "가구야-공주-이야기",
-   "name": "가구야 공주 이야기",
+   "slugs": [
+    "가구야-공주-이야기"
+   ],
    "title": "가구야 공주 이야기",
    "year": 2013,
    "min": 137,
@@ -1647,34 +1787,12 @@
    "qid": "Q888136"
   },
   {
-   "slug": "가능한-사랑",
-   "name": "가능한 사랑",
-   "title": "가능한 사랑",
-   "year": 2026,
-   "min": 165,
-   "countries": [
-    "대한민국"
-   ],
-   "rating": "Restricted",
-   "wiki": "https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8A%A5%ED%95%9C_%EC%82%AC%EB%9E%91",
-   "qid": "Q137843740"
-  },
-  {
-   "slug": "가능한-사랑-content",
-   "name": "가능한 사랑 (콘텐츠)",
-   "title": "가능한 사랑",
-   "year": 2026,
-   "min": 165,
-   "countries": [
-    "대한민국"
-   ],
-   "rating": "Restricted",
-   "wiki": "https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8A%A5%ED%95%9C_%EC%82%AC%EB%9E%91",
-   "qid": "Q137843740"
-  },
-  {
    "slug": "가능한-사랑-이창동-신작-영화",
-   "name": "가능한 사랑 (이창동 신작 영화)",
+   "slugs": [
+    "가능한-사랑-이창동-신작-영화",
+    "가능한-사랑",
+    "가능한-사랑-content"
+   ],
    "title": "가능한 사랑",
    "year": 2026,
    "min": 165,
@@ -1687,7 +1805,9 @@
   },
   {
    "slug": "가장-따뜻한-색-블루",
-   "name": "가장 따뜻한 색, 블루",
+   "slugs": [
+    "가장-따뜻한-색-블루"
+   ],
    "title": "가장 따뜻한 색, 블루",
    "year": 2013,
    "min": 179,
@@ -1701,7 +1821,9 @@
   },
   {
    "slug": "가타카",
-   "name": "가타카",
+   "slugs": [
+    "가타카"
+   ],
    "title": "가타카",
    "year": 1997,
    "min": 101,
@@ -1713,7 +1835,9 @@
   },
   {
    "slug": "감시자들",
-   "name": "감시자들",
+   "slugs": [
+    "감시자들"
+   ],
    "title": "감시자들",
    "year": 2013,
    "min": 118,
@@ -1725,11 +1849,12 @@
   },
   {
    "slug": "거미-여인의-키스",
-   "name": "거미 여인의 키스",
+   "slugs": [
+    "거미-여인의-키스"
+   ],
    "title": "거미 여인의 키스",
    "year": 1985,
    "min": 124,
-   "cuts": true,
    "countries": [
     "미국",
     "브라질"
@@ -1739,7 +1864,9 @@
   },
   {
    "slug": "거미집의-성",
-   "name": "거미집의 성",
+   "slugs": [
+    "거미집의-성"
+   ],
    "title": "거미집의 성",
    "year": 1957,
    "min": 105,
@@ -1751,7 +1878,9 @@
   },
   {
    "slug": "거울-1975",
-   "name": "거울 (1975)",
+   "slugs": [
+    "거울-1975"
+   ],
    "title": "거울",
    "year": 1975,
    "min": 108,
@@ -1763,7 +1892,9 @@
   },
   {
    "slug": "건축학개론",
-   "name": "건축학개론",
+   "slugs": [
+    "건축학개론"
+   ],
    "title": "건축학개론",
    "year": 2012,
    "min": 118,
@@ -1775,7 +1906,9 @@
   },
   {
    "slug": "걸어도-걸어도",
-   "name": "걸어도 걸어도",
+   "slugs": [
+    "걸어도-걸어도"
+   ],
    "title": "걸어도 걸어도",
    "year": 2008,
    "min": 114,
@@ -1787,7 +1920,9 @@
   },
   {
    "slug": "검은-물-밑에서",
-   "name": "검은 물 밑에서",
+   "slugs": [
+    "검은-물-밑에서"
+   ],
    "title": "검은 물 밑에서",
    "year": 2002,
    "min": 101,
@@ -1799,7 +1934,9 @@
   },
   {
    "slug": "검은-사제들",
-   "name": "검은 사제들",
+   "slugs": [
+    "검은-사제들"
+   ],
    "title": "검은 사제들",
    "year": 2015,
    "min": 108,
@@ -1811,7 +1948,9 @@
   },
   {
    "slug": "게임의-규칙",
-   "name": "게임의 규칙",
+   "slugs": [
+    "게임의-규칙"
+   ],
    "title": "게임의 규칙",
    "year": 1939,
    "min": 110,
@@ -1823,7 +1962,9 @@
   },
   {
    "slug": "겟-아웃",
-   "name": "겟 아웃",
+   "slugs": [
+    "겟-아웃"
+   ],
    "title": "겟 아웃",
    "year": 2017,
    "min": 104,
@@ -1837,7 +1978,9 @@
   },
   {
    "slug": "겨울왕국",
-   "name": "겨울왕국",
+   "slugs": [
+    "겨울왕국"
+   ],
    "title": "겨울왕국",
    "year": 2013,
    "min": 101,
@@ -1849,7 +1992,9 @@
   },
   {
    "slug": "겨울왕국-2",
-   "name": "겨울왕국 2",
+   "slugs": [
+    "겨울왕국-2"
+   ],
    "title": "겨울왕국 2",
    "year": 2019,
    "min": 103,
@@ -1861,7 +2006,9 @@
   },
   {
    "slug": "경계선",
-   "name": "경계선",
+   "slugs": [
+    "경계선"
+   ],
    "title": "경계선",
    "year": 2018,
    "min": 101,
@@ -1874,7 +2021,9 @@
   },
   {
    "slug": "고양이의-보은",
-   "name": "고양이의 보은",
+   "slugs": [
+    "고양이의-보은"
+   ],
    "title": "고양이의 보은",
    "year": 2002,
    "min": 75,
@@ -1886,7 +2035,9 @@
   },
   {
    "slug": "고질라-마이너스-제로-2026년-영화",
-   "name": "고질라 마이너스 제로 (2026년 영화)",
+   "slugs": [
+    "고질라-마이너스-제로-2026년-영화"
+   ],
    "title": "고지라-0.0",
    "year": 2026,
    "min": 135,
@@ -1898,7 +2049,9 @@
   },
   {
    "slug": "곡성",
-   "name": "곡성",
+   "slugs": [
+    "곡성"
+   ],
    "title": "곡성",
    "year": 2016,
    "min": 156,
@@ -1911,7 +2064,9 @@
   },
   {
    "slug": "곤지암-2018년-영화",
-   "name": "곤지암 (2018년 영화)",
+   "slugs": [
+    "곤지암-2018년-영화"
+   ],
    "title": "곤지암",
    "year": 2018,
    "min": 94,
@@ -1924,7 +2079,9 @@
   },
   {
    "slug": "공각기동대-1995년-애니메이션-영화",
-   "name": "공각기동대 (1995년 애니메이션 영화)",
+   "slugs": [
+    "공각기동대-1995년-애니메이션-영화"
+   ],
    "title": "공각기동대",
    "year": 1995,
    "min": 79,
@@ -1937,7 +2094,9 @@
   },
   {
    "slug": "공동경비구역-jsa",
-   "name": "공동경비구역 JSA",
+   "slugs": [
+    "공동경비구역-jsa"
+   ],
    "title": "공동경비구역 JSA",
    "year": 2000,
    "min": 110,
@@ -1949,7 +2108,9 @@
   },
   {
    "slug": "과속스캔들",
-   "name": "과속스캔들",
+   "slugs": [
+    "과속스캔들"
+   ],
    "title": "과속스캔들",
    "year": 2008,
    "min": 108,
@@ -1962,7 +2123,9 @@
   },
   {
    "slug": "광해-왕이-된-남자",
-   "name": "광해, 왕이 된 남자",
+   "slugs": [
+    "광해-왕이-된-남자"
+   ],
    "title": "광해, 왕이 된 남자",
    "year": 2012,
    "min": 131,
@@ -1974,7 +2137,9 @@
   },
   {
    "slug": "괴물",
-   "name": "괴물",
+   "slugs": [
+    "괴물"
+   ],
    "title": "괴물",
    "year": 2006,
    "min": 119,
@@ -1986,7 +2151,9 @@
   },
   {
    "slug": "괴물-2023년-일본-영화",
-   "name": "괴물 (2023년 일본 영화)",
+   "slugs": [
+    "괴물-2023년-일본-영화"
+   ],
    "title": "괴물",
    "year": 2023,
    "min": 127,
@@ -1998,7 +2165,9 @@
   },
   {
    "slug": "국보-2025년-일본-영화",
-   "name": "국보 (2025년 일본 영화)",
+   "slugs": [
+    "국보-2025년-일본-영화"
+   ],
    "title": "국보",
    "year": 2025,
    "min": 175,
@@ -2010,7 +2179,9 @@
   },
   {
    "slug": "국제시장",
-   "name": "국제시장",
+   "slugs": [
+    "국제시장"
+   ],
    "title": "국제시장",
    "year": 2014,
    "min": 126,
@@ -2023,7 +2194,9 @@
   },
   {
    "slug": "군체-2026년-한국-영화",
-   "name": "군체 (2026년 한국 영화)",
+   "slugs": [
+    "군체-2026년-한국-영화"
+   ],
    "title": "군체",
    "year": 2026,
    "min": 123,
@@ -2035,7 +2208,9 @@
   },
   {
    "slug": "귀를-기울이면",
-   "name": "귀를 기울이면",
+   "slugs": [
+    "귀를-기울이면"
+   ],
    "title": "귀를 기울이면",
    "year": 1995,
    "min": 111,
@@ -2047,7 +2222,9 @@
   },
   {
    "slug": "귀신이-온다-devils-on-the-doorstep-2000",
-   "name": "귀신이 온다 (Devils on the Doorstep, 2000)",
+   "slugs": [
+    "귀신이-온다-devils-on-the-doorstep-2000"
+   ],
    "title": "귀신이 온다",
    "year": 2000,
    "min": 139,
@@ -2059,7 +2236,9 @@
   },
   {
    "slug": "귀여운-여인",
-   "name": "귀여운 여인",
+   "slugs": [
+    "귀여운-여인"
+   ],
    "title": "귀여운 여인",
    "year": 1990,
    "min": 119,
@@ -2071,7 +2250,9 @@
   },
   {
    "slug": "귀주-이야기",
-   "name": "귀주 이야기",
+   "slugs": [
+    "귀주-이야기"
+   ],
    "title": "귀주 이야기",
    "year": 1992,
    "min": 116,
@@ -2083,7 +2264,9 @@
   },
   {
    "slug": "그-시절-우리가-좋아했던-소녀",
-   "name": "그 시절 우리가 좋아했던 소녀",
+   "slugs": [
+    "그-시절-우리가-좋아했던-소녀"
+   ],
    "title": "그 시절, 우리가 좋아했던 소녀",
    "year": 2011,
    "min": 109,
@@ -2095,7 +2278,9 @@
   },
   {
    "slug": "그녀가-죽었다",
-   "name": "그녀가 죽었다",
+   "slugs": [
+    "그녀가-죽었다"
+   ],
    "title": "그녀가 죽었다",
    "year": 2024,
    "min": 102,
@@ -2107,7 +2292,9 @@
   },
   {
    "slug": "그녀에게",
-   "name": "그녀에게",
+   "slugs": [
+    "그녀에게"
+   ],
    "title": "그녀에게",
    "year": 2002,
    "min": 112,
@@ -2120,7 +2307,9 @@
   },
   {
    "slug": "그대들은-어떻게-살-것인가",
-   "name": "그대들은 어떻게 살 것인가",
+   "slugs": [
+    "그대들은-어떻게-살-것인가"
+   ],
    "title": "그대들은 어떻게 살 것인가",
    "year": 2023,
    "min": 124,
@@ -2133,20 +2322,24 @@
   },
   {
    "slug": "그래비티",
-   "name": "그래비티",
+   "slugs": [
+    "그래비티"
+   ],
    "title": "그래비티",
    "year": 2013,
    "min": 91,
    "countries": [
-    "미국",
-    "영국"
+    "영국",
+    "미국"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EA%B7%B8%EB%9E%98%EB%B9%84%ED%8B%B0_(%EC%98%81%ED%99%94)",
    "qid": "Q2579784"
   },
   {
    "slug": "그랜드-부다페스트-호텔",
-   "name": "그랜드 부다페스트 호텔",
+   "slugs": [
+    "그랜드-부다페스트-호텔"
+   ],
    "title": "그랜드 부다페스트 호텔",
    "year": 2014,
    "min": 99,
@@ -2159,7 +2352,9 @@
   },
   {
    "slug": "그렇게-아버지가-된다",
-   "name": "그렇게 아버지가 된다",
+   "slugs": [
+    "그렇게-아버지가-된다"
+   ],
    "title": "그렇게 아버지가 된다",
    "year": 2013,
    "min": 120,
@@ -2171,7 +2366,9 @@
   },
   {
    "slug": "그리즐리-맨",
-   "name": "그리즐리 맨",
+   "slugs": [
+    "그리즐리-맨"
+   ],
    "title": "그리즐리 맨",
    "year": 2005,
    "min": 103,
@@ -2183,7 +2380,9 @@
   },
   {
    "slug": "극장판-귀멸의-칼날-무한성편",
-   "name": "극장판 귀멸의 칼날: 무한성편",
+   "slugs": [
+    "극장판-귀멸의-칼날-무한성편"
+   ],
    "title": "극장판 귀멸의 칼날: 무한성편",
    "year": 2025,
    "min": 155,
@@ -2196,8 +2395,10 @@
   },
   {
    "slug": "극장판-귀멸의-칼날-무한열차편",
-   "name": "극장판 귀멸의 칼날: 무한열차편",
-   "title": "극장판 귀멸의 칼날 무한열차 편",
+   "slugs": [
+    "극장판-귀멸의-칼날-무한열차편"
+   ],
+   "title": "극장판 귀멸의 칼날: 무한열차편",
    "year": 2020,
    "min": 117,
    "countries": [
@@ -2208,7 +2409,9 @@
   },
   {
    "slug": "극장판-주술회전-0",
-   "name": "극장판 주술회전 0",
+   "slugs": [
+    "극장판-주술회전-0"
+   ],
    "title": "극장판 주술회전 0",
    "year": 2021,
    "min": 105,
@@ -2220,7 +2423,9 @@
   },
   {
    "slug": "극장판-체인소-맨-레제편",
-   "name": "극장판 체인소 맨: 레제편",
+   "slugs": [
+    "극장판-체인소-맨-레제편"
+   ],
    "title": "극장판 체인소 맨: 레제편",
    "year": 2025,
    "min": 100,
@@ -2233,7 +2438,9 @@
   },
   {
    "slug": "극한직업",
-   "name": "극한직업",
+   "slugs": [
+    "극한직업"
+   ],
    "title": "극한직업",
    "year": 2019,
    "min": 111,
@@ -2246,7 +2453,9 @@
   },
   {
    "slug": "글래디에이터",
-   "name": "글래디에이터",
+   "slugs": [
+    "글래디에이터"
+   ],
    "title": "글래디에이터",
    "year": 2000,
    "min": 155,
@@ -2259,7 +2468,9 @@
   },
   {
    "slug": "기기괴괴-성형수",
-   "name": "기기괴괴 성형수",
+   "slugs": [
+    "기기괴괴-성형수"
+   ],
    "title": "기기괴괴 성형수",
    "year": 2020,
    "min": 85,
@@ -2272,7 +2483,9 @@
   },
   {
    "slug": "기담",
-   "name": "기담",
+   "slugs": [
+    "기담"
+   ],
    "title": "기담",
    "year": 2007,
    "min": 98,
@@ -2284,7 +2497,9 @@
   },
   {
    "slug": "기생충",
-   "name": "기생충",
+   "slugs": [
+    "기생충"
+   ],
    "title": "기생충",
    "year": 2019,
    "min": 132,
@@ -2297,7 +2512,9 @@
   },
   {
    "slug": "기억의-밤",
-   "name": "기억의 밤",
+   "slugs": [
+    "기억의-밤"
+   ],
    "title": "기억의 밤",
    "year": 2017,
    "min": 109,
@@ -2309,7 +2526,9 @@
   },
   {
    "slug": "기적",
-   "name": "기적",
+   "slugs": [
+    "기적"
+   ],
    "title": "기적",
    "year": 2021,
    "min": 117,
@@ -2321,7 +2540,9 @@
   },
   {
    "slug": "길복순",
-   "name": "길복순",
+   "slugs": [
+    "길복순"
+   ],
    "title": "길복순",
    "year": 2023,
    "min": 137,
@@ -2333,7 +2554,9 @@
   },
   {
    "slug": "끝까지-간다-2014년-영화",
-   "name": "끝까지 간다 (2014년 영화)",
+   "slugs": [
+    "끝까지-간다-2014년-영화"
+   ],
    "title": "끝까지 간다",
    "year": 2014,
    "min": 111,
@@ -2345,7 +2568,9 @@
   },
   {
    "slug": "나의-문어-선생님",
-   "name": "나의 문어 선생님",
+   "slugs": [
+    "나의-문어-선생님"
+   ],
    "title": "나의 문어 선생님",
    "year": 2020,
    "min": 85,
@@ -2357,7 +2582,9 @@
   },
   {
    "slug": "나의-소녀시대",
-   "name": "나의 소녀시대",
+   "slugs": [
+    "나의-소녀시대"
+   ],
    "title": "나의 소녀시대",
    "year": 2015,
    "min": 134,
@@ -2369,7 +2596,9 @@
   },
   {
    "slug": "나이브스-아웃",
-   "name": "나이브스 아웃",
+   "slugs": [
+    "나이브스-아웃"
+   ],
    "title": "나이브스 아웃",
    "year": 2019,
    "min": 130,
@@ -2381,20 +2610,11 @@
   },
   {
    "slug": "나타지마동요해",
-   "name": "나타지마동요해",
-   "title": "나타지마동요해",
-   "year": 2025,
-   "min": 144,
-   "countries": [
-    "중화인민공화국"
+   "slugs": [
+    "나타지마동요해",
+    "나타지마동요해-content",
+    "네자-2"
    ],
-   "rating": "12",
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%82%98%ED%83%80%EC%A7%80%EB%A7%88%EB%8F%99%EC%9A%94%ED%95%B4",
-   "qid": "Q131937861"
-  },
-  {
-   "slug": "나타지마동요해-content",
-   "name": "나타지마동요해 (콘텐츠)",
    "title": "나타지마동요해",
    "year": 2025,
    "min": 144,
@@ -2407,7 +2627,9 @@
   },
   {
    "slug": "낙원의-밤",
-   "name": "낙원의 밤",
+   "slugs": [
+    "낙원의-밤"
+   ],
    "title": "낙원의 밤",
    "year": 2020,
    "min": 131,
@@ -2419,7 +2641,9 @@
   },
   {
    "slug": "날씨의-아이",
-   "name": "날씨의 아이",
+   "slugs": [
+    "날씨의-아이"
+   ],
    "title": "날씨의 아이",
    "year": 2019,
    "min": 112,
@@ -2432,7 +2656,9 @@
   },
   {
    "slug": "남매의-여름밤",
-   "name": "남매의 여름밤",
+   "slugs": [
+    "남매의-여름밤"
+   ],
    "title": "남매의 여름밤",
    "year": 2019,
    "min": 104,
@@ -2445,7 +2671,9 @@
   },
   {
    "slug": "남산의-부장들",
-   "name": "남산의 부장들",
+   "slugs": [
+    "남산의-부장들"
+   ],
    "title": "남산의 부장들",
    "year": 2020,
    "min": 114,
@@ -2458,7 +2686,9 @@
   },
   {
    "slug": "남은-인생-10년",
-   "name": "남은 인생 10년",
+   "slugs": [
+    "남은-인생-10년"
+   ],
    "title": "남은 인생 10년",
    "year": 2022,
    "min": 124,
@@ -2470,7 +2700,9 @@
   },
   {
    "slug": "내-머리-속의-지우개",
-   "name": "내 머리 속의 지우개",
+   "slugs": [
+    "내-머리-속의-지우개"
+   ],
    "title": "내 머리 속의 지우개",
    "year": 2004,
    "min": 144,
@@ -2482,7 +2714,9 @@
   },
   {
    "slug": "내-이름은-칸",
-   "name": "내 이름은 칸",
+   "slugs": [
+    "내-이름은-칸"
+   ],
    "title": "내 이름은 칸",
    "year": 2010,
    "min": 155,
@@ -2496,7 +2730,9 @@
   },
   {
    "slug": "내부자들",
-   "name": "내부자들",
+   "slugs": [
+    "내부자들"
+   ],
    "title": "내부자들",
    "year": 2015,
    "min": 130,
@@ -2508,7 +2744,9 @@
   },
   {
    "slug": "냉정과-열정-사이-2001년-영화",
-   "name": "냉정과 열정 사이 (2001년 영화)",
+   "slugs": [
+    "냉정과-열정-사이-2001년-영화"
+   ],
    "title": "냉정과 열정 사이",
    "year": 2001,
    "min": 125,
@@ -2520,7 +2758,9 @@
   },
   {
    "slug": "너는-내-운명",
-   "name": "너는 내 운명",
+   "slugs": [
+    "너는-내-운명"
+   ],
    "title": "너는 내 운명",
    "year": 2005,
    "min": 121,
@@ -2532,7 +2772,9 @@
   },
   {
    "slug": "너에게-닿기를",
-   "name": "너에게 닿기를",
+   "slugs": [
+    "너에게-닿기를"
+   ],
    "title": "너에게 닿기를",
    "year": 2010,
    "min": 128,
@@ -2542,20 +2784,10 @@
    "qid": "Q8982692"
   },
   {
-   "slug": "너와-나",
-   "name": "너와 나",
-   "title": "너와 나",
-   "year": 2023,
-   "min": 118,
-   "countries": [
-    "대한민국"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%84%88%EC%99%80_%EB%82%98_(2023%EB%85%84_%EC%98%81%ED%99%94)",
-   "qid": "Q130598169"
-  },
-  {
    "slug": "너의-결혼식-2018년-한국-영화",
-   "name": "너의 결혼식 (2018년 한국 영화)",
+   "slugs": [
+    "너의-결혼식-2018년-한국-영화"
+   ],
    "title": "너의 결혼식",
    "year": 2018,
    "min": 110,
@@ -2567,7 +2799,9 @@
   },
   {
    "slug": "너의-이름은-2016년-애니메이션-영화",
-   "name": "너의 이름은. (2016년 애니메이션 영화)",
+   "slugs": [
+    "너의-이름은-2016년-애니메이션-영화"
+   ],
    "title": "너의 이름은.",
    "year": 2016,
    "min": 107,
@@ -2579,7 +2813,9 @@
   },
   {
    "slug": "네-마음에-새겨진-이름",
-   "name": "네 마음에 새겨진 이름",
+   "slugs": [
+    "네-마음에-새겨진-이름"
+   ],
    "title": "네 마음에 새겨진 이름",
    "year": 2020,
    "min": 114,
@@ -2591,7 +2827,9 @@
   },
   {
    "slug": "네-멋대로-해라",
-   "name": "네 멋대로 해라",
+   "slugs": [
+    "네-멋대로-해라"
+   ],
    "title": "네 멋대로 해라",
    "year": 1960,
    "min": 87,
@@ -2602,21 +2840,10 @@
    "qid": "Q86427"
   },
   {
-   "slug": "네자-2",
-   "name": "네자 2",
-   "title": "나타지마동요해",
-   "year": 2025,
-   "min": 144,
-   "countries": [
-    "중화인민공화국"
-   ],
-   "rating": "12",
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%82%98%ED%83%80%EC%A7%80%EB%A7%88%EB%8F%99%EC%9A%94%ED%95%B4",
-   "qid": "Q131937861"
-  },
-  {
    "slug": "노로이",
-   "name": "노로이",
+   "slugs": [
+    "노로이"
+   ],
    "title": "노로이",
    "year": 2005,
    "min": 115,
@@ -2627,8 +2854,10 @@
   },
   {
    "slug": "노매드랜드",
-   "name": "노매드랜드",
-   "title": "노마드랜드",
+   "slugs": [
+    "노매드랜드"
+   ],
+   "title": "노매드랜드",
    "year": 2020,
    "min": 107,
    "countries": [
@@ -2639,7 +2868,9 @@
   },
   {
    "slug": "노바디",
-   "name": "노바디",
+   "slugs": [
+    "노바디"
+   ],
    "title": "노바디",
    "year": 2021,
    "min": 92,
@@ -2651,7 +2882,9 @@
   },
   {
    "slug": "노인을-위한-나라는-없다",
-   "name": "노인을 위한 나라는 없다",
+   "slugs": [
+    "노인을-위한-나라는-없다"
+   ],
    "title": "노인을 위한 나라는 없다",
    "year": 2007,
    "min": 122,
@@ -2663,7 +2896,9 @@
   },
   {
    "slug": "노팅힐",
-   "name": "노팅힐",
+   "slugs": [
+    "노팅힐"
+   ],
    "title": "노팅힐",
    "year": 1999,
    "min": 119,
@@ -2676,7 +2911,9 @@
   },
   {
    "slug": "늑대아이",
-   "name": "늑대아이",
+   "slugs": [
+    "늑대아이"
+   ],
    "title": "늑대아이",
    "year": 2012,
    "min": 117,
@@ -2688,11 +2925,13 @@
   },
   {
    "slug": "늑대와-춤을",
-   "name": "늑대와 춤을",
+   "slugs": [
+    "늑대와-춤을"
+   ],
    "title": "늑대와 춤을",
    "year": 1990,
-   "min": 236,
-   "cuts": true,
+   "min": 181,
+   "long": 236,
    "countries": [
     "미국"
    ],
@@ -2701,7 +2940,9 @@
   },
   {
    "slug": "니모를-찾아서",
-   "name": "니모를 찾아서",
+   "slugs": [
+    "니모를-찾아서"
+   ],
    "title": "니모를 찾아서",
    "year": 2003,
    "min": 100,
@@ -2713,7 +2954,9 @@
   },
   {
    "slug": "님아-그-강을-건너지-마오",
-   "name": "님아, 그 강을 건너지 마오",
+   "slugs": [
+    "님아-그-강을-건너지-마오"
+   ],
    "title": "님아, 그 강을 건너지 마오",
    "year": 2013,
    "min": 86,
@@ -2725,7 +2968,9 @@
   },
   {
    "slug": "다만-널-사랑하고-있어",
-   "name": "다만 널 사랑하고 있어",
+   "slugs": [
+    "다만-널-사랑하고-있어"
+   ],
    "title": "다만, 널 사랑하고 있어",
    "year": 2006,
    "min": 116,
@@ -2737,7 +2982,9 @@
   },
   {
    "slug": "다음-소희",
-   "name": "다음 소희",
+   "slugs": [
+    "다음-소희"
+   ],
    "title": "다음 소희",
    "year": 2023,
    "min": 138,
@@ -2750,7 +2997,9 @@
   },
   {
    "slug": "다이-하드",
-   "name": "다이 하드",
+   "slugs": [
+    "다이-하드"
+   ],
    "title": "다이하드",
    "year": 1988,
    "min": 131,
@@ -2762,7 +3011,9 @@
   },
   {
    "slug": "다이빙벨-the-diving-bell",
-   "name": "다이빙벨 (The Diving Bell)",
+   "slugs": [
+    "다이빙벨-the-diving-bell"
+   ],
    "title": "다이빙벨",
    "year": 2014,
    "min": 77,
@@ -2774,7 +3025,9 @@
   },
   {
    "slug": "다크-나이트",
-   "name": "다크 나이트",
+   "slugs": [
+    "다크-나이트"
+   ],
    "title": "다크 나이트",
    "year": 2008,
    "min": 155,
@@ -2788,7 +3041,9 @@
   },
   {
    "slug": "담보",
-   "name": "담보",
+   "slugs": [
+    "담보"
+   ],
    "title": "담보",
    "year": 2020,
    "min": 113,
@@ -2800,7 +3055,9 @@
   },
   {
    "slug": "당산대형",
-   "name": "당산대형",
+   "slugs": [
+    "당산대형"
+   ],
    "title": "당산대형",
    "year": 1971,
    "min": 110,
@@ -2813,7 +3070,9 @@
   },
   {
    "slug": "당신이-잠든-사이에",
-   "name": "당신이 잠든 사이에",
+   "slugs": [
+    "당신이-잠든-사이에"
+   ],
    "title": "당신이 잠든 사이에",
    "year": 1995,
    "min": 103,
@@ -2825,7 +3084,9 @@
   },
   {
    "slug": "대부",
-   "name": "대부",
+   "slugs": [
+    "대부"
+   ],
    "title": "대부",
    "year": 1972,
    "min": 175,
@@ -2839,11 +3100,13 @@
   },
   {
    "slug": "대부-2",
-   "name": "대부 2",
+   "slugs": [
+    "대부-2"
+   ],
    "title": "대부 2",
    "year": 1974,
-   "min": 202,
-   "cuts": true,
+   "min": 165,
+   "long": 202,
    "countries": [
     "미국"
    ],
@@ -2853,7 +3116,9 @@
   },
   {
    "slug": "더-게임-체인저스-the-game-changers",
-   "name": "더 게임 체인저스 (The Game Changers)",
+   "slugs": [
+    "더-게임-체인저스-the-game-changers"
+   ],
    "title": "더 게임 체인저스",
    "year": 2018,
    "min": 85,
@@ -2864,8 +3129,10 @@
   },
   {
    "slug": "더-브레드위너",
-   "name": "더 브레드위너",
-   "title": "더 브레드위너",
+   "slugs": [
+    "더-브레드위너"
+   ],
+   "title": "파르바나 - 아프가니스탄의 눈물",
    "year": 2017,
    "min": 94,
    "countries": [
@@ -2878,7 +3145,9 @@
   },
   {
    "slug": "더-씽",
-   "name": "더 씽",
+   "slugs": [
+    "더-씽"
+   ],
    "title": "더 씽",
    "year": 2011,
    "min": 99,
@@ -2891,7 +3160,10 @@
   },
   {
    "slug": "더-퍼스트-슬램덩크-애니메이션-영화",
-   "name": "더 퍼스트 슬램덩크 (애니메이션 영화)",
+   "slugs": [
+    "the-first-slam-dunk",
+    "더-퍼스트-슬램덩크-애니메이션-영화"
+   ],
    "title": "더 퍼스트 슬램덩크",
    "year": 2022,
    "min": 124,
@@ -2903,7 +3175,9 @@
   },
   {
    "slug": "더-플로리다-프로젝트",
-   "name": "더 플로리다 프로젝트",
+   "slugs": [
+    "더-플로리다-프로젝트"
+   ],
    "title": "플로리다 프로젝트",
    "year": 2017,
    "min": 115,
@@ -2915,7 +3189,9 @@
   },
   {
    "slug": "데어-윌-비-블러드",
-   "name": "데어 윌 비 블러드",
+   "slugs": [
+    "데어-윌-비-블러드"
+   ],
    "title": "데어 윌 비 블러드",
    "year": 2007,
    "min": 158,
@@ -2927,8 +3203,10 @@
   },
   {
    "slug": "도그-스타-마지막-희망-리들리-스콧-영화",
-   "name": "도그 스타: 마지막 희망 (리들리 스콧 영화)",
-   "title": "도그 스타",
+   "slugs": [
+    "도그-스타-마지막-희망-리들리-스콧-영화"
+   ],
+   "title": "도그 스타: 마지막 희망",
    "year": 2026,
    "min": 119,
    "countries": [
@@ -2941,7 +3219,9 @@
   },
   {
    "slug": "도둑들",
-   "name": "도둑들",
+   "slugs": [
+    "도둑들"
+   ],
    "title": "도둑들",
    "year": 2012,
    "min": 136,
@@ -2953,11 +3233,13 @@
   },
   {
    "slug": "도쿄-갓파더즈",
-   "name": "도쿄 갓파더즈",
+   "slugs": [
+    "도쿄-갓파더즈",
+    "크리스마스에-기적을-만날-확률"
+   ],
    "title": "크리스마스에 기적을 만날 확률",
    "year": 2003,
    "min": 93,
-   "cuts": true,
    "countries": [
     "일본"
    ],
@@ -2966,7 +3248,9 @@
   },
   {
    "slug": "독전",
-   "name": "독전",
+   "slugs": [
+    "독전"
+   ],
    "title": "독전",
    "year": 2018,
    "min": 123,
@@ -2978,7 +3262,9 @@
   },
   {
    "slug": "돈-룩-업-영화",
-   "name": "돈 룩 업 (영화)",
+   "slugs": [
+    "돈-룩-업-영화"
+   ],
    "title": "돈 룩 업",
    "year": 2021,
    "min": 138,
@@ -2990,7 +3276,9 @@
   },
   {
    "slug": "동경-이야기",
-   "name": "동경 이야기",
+   "slugs": [
+    "동경-이야기"
+   ],
    "title": "동경 이야기",
    "year": 1953,
    "min": 136,
@@ -3002,7 +3290,9 @@
   },
   {
    "slug": "동방불패",
-   "name": "동방불패",
+   "slugs": [
+    "동방불패"
+   ],
    "title": "동방불패",
    "year": 1992,
    "min": 112,
@@ -3014,7 +3304,9 @@
   },
   {
    "slug": "동사서독",
-   "name": "동사서독",
+   "slugs": [
+    "동사서독"
+   ],
    "title": "동사서독",
    "year": 1994,
    "min": 94,
@@ -3026,7 +3318,9 @@
   },
   {
    "slug": "돼지의-왕",
-   "name": "돼지의 왕",
+   "slugs": [
+    "돼지의-왕"
+   ],
    "title": "돼지의 왕",
    "year": 2011,
    "min": 97,
@@ -3038,7 +3332,9 @@
   },
   {
    "slug": "듄-파트-3",
-   "name": "듄: 파트 3",
+   "slugs": [
+    "듄-파트-3"
+   ],
    "title": "듄: 파트 3",
    "year": 2026,
    "min": 150,
@@ -3053,8 +3349,10 @@
   },
   {
    "slug": "드라이브-마이-카",
-   "name": "드라이브 마이 카",
-   "title": "내 차를 운전",
+   "slugs": [
+    "드라이브-마이-카"
+   ],
+   "title": "드라이브 마이 카",
    "year": 2021,
    "min": 179,
    "countries": [
@@ -3065,7 +3363,9 @@
   },
   {
    "slug": "드리쉬얌-drishyam-2015",
-   "name": "드리쉬얌 (Drishyam, 2015)",
+   "slugs": [
+    "드리쉬얌-drishyam-2015"
+   ],
    "title": "드리쉬얌",
    "year": 2015,
    "min": 163,
@@ -3076,7 +3376,9 @@
   },
   {
    "slug": "디스트릭트-9",
-   "name": "디스트릭트 9",
+   "slugs": [
+    "디스트릭트-9"
+   ],
    "title": "디스트릭트 9",
    "year": 2009,
    "min": 112,
@@ -3091,7 +3393,9 @@
   },
   {
    "slug": "디파티드",
-   "name": "디파티드",
+   "slugs": [
+    "디파티드"
+   ],
    "title": "디파티드",
    "year": 2006,
    "min": 151,
@@ -3105,7 +3409,9 @@
   },
   {
    "slug": "딜-차타-하이-dil-chahta-hai-2001",
-   "name": "딜 차타 하이 (Dil Chahta Hai, 2001)",
+   "slugs": [
+    "딜-차타-하이-dil-chahta-hai-2001"
+   ],
    "title": "딜 차타 해",
    "year": 2001,
    "min": 185,
@@ -3117,7 +3423,9 @@
   },
   {
    "slug": "딸에-대하여-영화",
-   "name": "딸에 대하여 (영화)",
+   "slugs": [
+    "딸에-대하여-영화"
+   ],
    "title": "딸에 대하여",
    "year": 2023,
    "min": 106,
@@ -3129,7 +3437,9 @@
   },
   {
    "slug": "똥파리",
-   "name": "똥파리",
+   "slugs": [
+    "똥파리"
+   ],
    "title": "똥파리",
    "year": 2009,
    "min": 130,
@@ -3140,21 +3450,10 @@
    "qid": "Q486355"
   },
   {
-   "slug": "라-볼라-네그라",
-   "name": "라 볼라 네그라",
-   "title": "블랙 볼",
-   "year": 2026,
-   "min": 159,
-   "countries": [
-    "스페인",
-    "프랑스"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%9D%BC_%EB%B3%BC%EB%9D%BC_%EB%84%A4%EA%B7%B8%EB%9D%BC",
-   "qid": "Q134548431"
-  },
-  {
    "slug": "라따뚜이",
-   "name": "라따뚜이",
+   "slugs": [
+    "라따뚜이"
+   ],
    "title": "라따뚜이",
    "year": 2007,
    "min": 110,
@@ -3168,7 +3467,9 @@
   },
   {
    "slug": "라쇼몽",
-   "name": "라쇼몽",
+   "slugs": [
+    "라쇼몽"
+   ],
    "title": "라쇼몽",
    "year": 1950,
    "min": 88,
@@ -3180,7 +3481,9 @@
   },
   {
    "slug": "라스트-왈츠",
-   "name": "라스트 왈츠",
+   "slugs": [
+    "라스트-왈츠"
+   ],
    "title": "라스트 왈츠",
    "year": 1978,
    "min": 117,
@@ -3192,7 +3495,9 @@
   },
   {
    "slug": "러브-미-이프-유-데어",
-   "name": "러브 미 이프 유 데어",
+   "slugs": [
+    "러브-미-이프-유-데어"
+   ],
    "title": "러브 미 이프 유 데어",
    "year": 2003,
    "min": 93,
@@ -3205,7 +3510,9 @@
   },
   {
    "slug": "러브-액츄얼리",
-   "name": "러브 액츄얼리",
+   "slugs": [
+    "러브-액츄얼리"
+   ],
    "title": "러브 액츄얼리",
    "year": 2003,
    "min": 135,
@@ -3219,7 +3526,9 @@
   },
   {
    "slug": "러브레터-1995년-영화",
-   "name": "러브레터 (1995년 영화)",
+   "slugs": [
+    "러브레터-1995년-영화"
+   ],
    "title": "러브 레터",
    "year": 1995,
    "min": 116,
@@ -3230,21 +3539,10 @@
    "qid": "Q958125"
   },
   {
-   "slug": "런",
-   "name": "런",
-   "title": "런",
-   "year": 2014,
-   "min": 100,
-   "countries": [
-    "코트디부아르",
-    "프랑스"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%9F%B0_(2014%EB%85%84_%EC%98%81%ED%99%94)",
-   "qid": "Q16736289"
-  },
-  {
    "slug": "런치박스-the-lunchbox",
-   "name": "런치박스 (The Lunchbox)",
+   "slugs": [
+    "런치박스-the-lunchbox"
+   ],
    "title": "런치박스",
    "year": 2013,
    "min": 105,
@@ -3259,7 +3557,9 @@
   },
   {
    "slug": "레옹",
-   "name": "레옹",
+   "slugs": [
+    "레옹"
+   ],
    "title": "레옹",
    "year": 1994,
    "min": 110,
@@ -3272,23 +3572,10 @@
   },
   {
    "slug": "레이-건",
-   "name": "레이 건",
-   "title": "레이 건",
-   "year": 2026,
-   "min": 120,
-   "countries": [
-    "영국",
-    "미국",
-    "스페인",
-    "캐나다"
+   "slugs": [
+    "레이-건",
+    "레이-군-ray-gunn"
    ],
-   "rating": "12",
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%A0%88%EC%9D%B4_%EA%B1%B4",
-   "qid": "Q126722991"
-  },
-  {
-   "slug": "레이-군-ray-gunn",
-   "name": "레이 군 (Ray Gunn)",
    "title": "레이 건",
    "year": 2026,
    "min": 120,
@@ -3304,7 +3591,9 @@
   },
   {
    "slug": "레이더스",
-   "name": "레이더스",
+   "slugs": [
+    "레이더스"
+   ],
    "title": "레이더스",
    "year": 1981,
    "min": 115,
@@ -3316,7 +3605,9 @@
   },
   {
    "slug": "로마-roma-2018",
-   "name": "로마 (Roma, 2018)",
+   "slugs": [
+    "로마-roma-2018"
+   ],
    "title": "로마",
    "year": 2018,
    "min": 135,
@@ -3329,7 +3620,9 @@
   },
   {
    "slug": "로마의-휴일",
-   "name": "로마의 휴일",
+   "slugs": [
+    "로마의-휴일"
+   ],
    "title": "로마의 휴일",
    "year": 1953,
    "min": 118,
@@ -3341,7 +3634,9 @@
   },
   {
    "slug": "로맨틱-홀리데이",
-   "name": "로맨틱 홀리데이",
+   "slugs": [
+    "로맨틱-홀리데이"
+   ],
    "title": "로맨틱 홀리데이",
    "year": 2006,
    "min": 135,
@@ -3354,7 +3649,9 @@
   },
   {
    "slug": "로보트-태권브이",
-   "name": "로보트 태권브이",
+   "slugs": [
+    "로보트-태권브이"
+   ],
    "title": "로보트 태권브이",
    "year": 1976,
    "min": 85,
@@ -3366,22 +3663,26 @@
   },
   {
    "slug": "룸",
-   "name": "룸",
+   "slugs": [
+    "룸"
+   ],
    "title": "룸",
    "year": 2015,
    "min": 118,
    "countries": [
+    "캐나다",
     "영국",
     "미국",
-    "아일랜드",
-    "캐나다"
+    "아일랜드"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EB%A3%B8_(2015%EB%85%84_%EC%98%81%ED%99%94)",
    "qid": "Q18703032"
   },
   {
    "slug": "룸-넥스트-도어",
-   "name": "룸 넥스트 도어",
+   "slugs": [
+    "룸-넥스트-도어"
+   ],
    "title": "룸 넥스트 도어",
    "year": 2024,
    "min": 107,
@@ -3393,7 +3694,9 @@
   },
   {
    "slug": "리틀-미스-선샤인",
-   "name": "리틀 미스 선샤인",
+   "slugs": [
+    "리틀-미스-선샤인"
+   ],
    "title": "미스 리틀 선샤인",
    "year": 2006,
    "min": 98,
@@ -3405,7 +3708,9 @@
   },
   {
    "slug": "리틀-포레스트",
-   "name": "리틀 포레스트",
+   "slugs": [
+    "리틀-포레스트"
+   ],
    "title": "리틀 포레스트",
    "year": 2018,
    "min": 103,
@@ -3418,7 +3723,9 @@
   },
   {
    "slug": "링",
-   "name": "링",
+   "slugs": [
+    "링"
+   ],
    "title": "링",
    "year": 1998,
    "min": 95,
@@ -3431,7 +3738,9 @@
   },
   {
    "slug": "마녀-배달부-키키",
-   "name": "마녀 배달부 키키",
+   "slugs": [
+    "마녀-배달부-키키"
+   ],
    "title": "마녀 배달부 키키",
    "year": 1989,
    "min": 103,
@@ -3443,7 +3752,9 @@
   },
   {
    "slug": "마담-프루스트의-비밀정원",
-   "name": "마담 프루스트의 비밀정원",
+   "slugs": [
+    "마담-프루스트의-비밀정원"
+   ],
    "title": "마담 프루스트의 비밀정원",
    "year": 2013,
    "min": 106,
@@ -3455,7 +3766,9 @@
   },
   {
    "slug": "마당을-나온-암탉",
-   "name": "마당을 나온 암탉",
+   "slugs": [
+    "마당을-나온-암탉"
+   ],
    "title": "마당을 나온 암탉",
    "year": 2011,
    "min": 93,
@@ -3467,7 +3780,9 @@
   },
   {
    "slug": "마더-2009",
-   "name": "마더 (2009)",
+   "slugs": [
+    "마더-2009"
+   ],
    "title": "마더",
    "year": 2009,
    "min": 128,
@@ -3479,7 +3794,9 @@
   },
   {
    "slug": "마더-인디아",
-   "name": "마더 인디아",
+   "slugs": [
+    "마더-인디아"
+   ],
    "title": "마더 인디아",
    "year": 1957,
    "min": 172,
@@ -3491,7 +3808,9 @@
   },
   {
    "slug": "마루-밑-아리에티",
-   "name": "마루 밑 아리에티",
+   "slugs": [
+    "마루-밑-아리에티"
+   ],
    "title": "마루 밑 아리에티",
    "year": 2010,
    "min": 94,
@@ -3503,7 +3822,9 @@
   },
   {
    "slug": "마리우폴에서의-20일-20-days-in-mariupol",
-   "name": "마리우폴에서의 20일 (20 Days in Mariupol)",
+   "slugs": [
+    "마리우폴에서의-20일-20-days-in-mariupol"
+   ],
    "title": "마리우폴에서의 20일",
    "year": 2023,
    "min": 97,
@@ -3516,7 +3837,9 @@
   },
   {
    "slug": "마부",
-   "name": "마부",
+   "slugs": [
+    "마부"
+   ],
    "title": "마부",
    "year": 1961,
    "min": 120,
@@ -3528,7 +3851,9 @@
   },
   {
    "slug": "마이너리티-리포트",
-   "name": "마이너리티 리포트",
+   "slugs": [
+    "마이너리티-리포트"
+   ],
    "title": "마이너리티 리포트",
    "year": 2002,
    "min": 145,
@@ -3540,7 +3865,9 @@
   },
   {
    "slug": "마카리오",
-   "name": "마카리오",
+   "slugs": [
+    "마카리오"
+   ],
    "title": "마카리오",
    "year": 1960,
    "min": 91,
@@ -3552,7 +3879,9 @@
   },
   {
    "slug": "만약에-우리",
-   "name": "만약에 우리",
+   "slugs": [
+    "만약에-우리"
+   ],
    "title": "만약에 우리",
    "year": 2025,
    "min": 115,
@@ -3564,7 +3893,9 @@
   },
   {
    "slug": "말모이",
-   "name": "말모이",
+   "slugs": [
+    "말모이"
+   ],
    "title": "말모이",
    "year": 2019,
    "min": 135,
@@ -3577,7 +3908,9 @@
   },
   {
    "slug": "말없는-소녀",
-   "name": "말없는 소녀",
+   "slugs": [
+    "말없는-소녀"
+   ],
    "title": "말없는 소녀",
    "year": 2022,
    "min": 95,
@@ -3589,7 +3922,9 @@
   },
   {
    "slug": "말할-수-없는-비밀",
-   "name": "말할 수 없는 비밀",
+   "slugs": [
+    "말할-수-없는-비밀"
+   ],
    "title": "말할 수 없는 비밀",
    "year": 2007,
    "min": 90,
@@ -3601,7 +3936,9 @@
   },
   {
    "slug": "매드맥스-분노의-도로",
-   "name": "매드맥스: 분노의 도로",
+   "slugs": [
+    "매드맥스-분노의-도로"
+   ],
    "title": "매드 맥스: 분노의 도로",
    "year": 2015,
    "min": 120,
@@ -3614,7 +3951,9 @@
   },
   {
    "slug": "먼-훗날-우리",
-   "name": "먼 훗날 우리",
+   "slugs": [
+    "먼-훗날-우리"
+   ],
    "title": "먼 훗날 우리",
    "year": 2018,
    "min": 120,
@@ -3626,7 +3965,9 @@
   },
   {
    "slug": "멀홀랜드-드라이브",
-   "name": "멀홀랜드 드라이브",
+   "slugs": [
+    "멀홀랜드-드라이브"
+   ],
    "title": "멀홀랜드 드라이브",
    "year": 2001,
    "min": 147,
@@ -3638,7 +3979,9 @@
   },
   {
    "slug": "메기",
-   "name": "메기",
+   "slugs": [
+    "메기"
+   ],
    "title": "메기",
    "year": 2019,
    "min": 89,
@@ -3651,7 +3994,9 @@
   },
   {
    "slug": "메멘토",
-   "name": "메멘토",
+   "slugs": [
+    "메멘토"
+   ],
    "title": "메멘토",
    "year": 2000,
    "min": 113,
@@ -3663,7 +4008,9 @@
   },
   {
    "slug": "명량",
-   "name": "명량",
+   "slugs": [
+    "명량"
+   ],
    "title": "명량",
    "year": 2014,
    "min": 128,
@@ -3676,7 +4023,9 @@
   },
   {
    "slug": "모노노케-히메",
-   "name": "모노노케 히메",
+   "slugs": [
+    "모노노케-히메"
+   ],
    "title": "모노노케 히메",
    "year": 1997,
    "min": 128,
@@ -3689,7 +4038,9 @@
   },
   {
    "slug": "모두의-행복을-위해",
-   "name": "모두의 행복을 위해",
+   "slugs": [
+    "모두의-행복을-위해"
+   ],
    "title": "모두의 행복을 위해",
    "year": 2024,
    "min": 89,
@@ -3700,7 +4051,9 @@
   },
   {
    "slug": "모래의-여자-영화",
-   "name": "모래의 여자 (영화)",
+   "slugs": [
+    "모래의-여자-영화"
+   ],
    "title": "모래의 여자",
    "year": 1964,
    "min": 123,
@@ -3711,21 +4064,10 @@
    "qid": "Q1207936"
   },
   {
-   "slug": "목격자",
-   "name": "목격자",
-   "title": "목격자",
-   "year": 2002,
-   "min": 95,
-   "countries": [
-    "독일",
-    "미국"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%AA%A9%EA%B2%A9%EC%9E%90_(2002%EB%85%84_%EC%98%81%ED%99%94)",
-   "qid": "Q701706"
-  },
-  {
    "slug": "무간도",
-   "name": "무간도",
+   "slugs": [
+    "무간도"
+   ],
    "title": "무간도",
    "year": 2002,
    "min": 97,
@@ -3737,7 +4079,9 @@
   },
   {
    "slug": "무갈에-아잠-mughal-e-azam-1960",
-   "name": "무갈에 아잠 (Mughal-e-Azam, 1960)",
+   "slugs": [
+    "무갈에-아잠-mughal-e-azam-1960"
+   ],
    "title": "디 엠페러 오브 더 무굴",
    "year": 1960,
    "min": 173,
@@ -3749,7 +4093,9 @@
   },
   {
    "slug": "문스트럭-영화",
-   "name": "문스트럭 (영화)",
+   "slugs": [
+    "문스트럭-영화"
+   ],
    "title": "문스트럭",
    "year": 1987,
    "min": 102,
@@ -3762,7 +4108,9 @@
   },
   {
    "slug": "미나리",
-   "name": "미나리",
+   "slugs": [
+    "미나리"
+   ],
    "title": "미나리",
    "year": 2020,
    "min": 115,
@@ -3774,7 +4122,9 @@
   },
   {
    "slug": "미녀와-야수-la-belle-et-la-bête-1946-film",
-   "name": "미녀와 야수 (1946)",
+   "slugs": [
+    "미녀와-야수-la-belle-et-la-bête-1946-film"
+   ],
    "title": "미녀와 야수",
    "year": 1946,
    "min": 90,
@@ -3786,7 +4136,9 @@
   },
   {
    "slug": "미니언즈-2015년-영화",
-   "name": "미니언즈 (2015년 영화)",
+   "slugs": [
+    "미니언즈-2015년-영화"
+   ],
    "title": "미니언즈",
    "year": 2015,
    "min": 91,
@@ -3798,7 +4150,9 @@
   },
   {
    "slug": "미드소마",
-   "name": "미드소마",
+   "slugs": [
+    "미드소마"
+   ],
    "title": "미드소마",
    "year": 2019,
    "min": 147,
@@ -3811,7 +4165,9 @@
   },
   {
    "slug": "미망교실",
-   "name": "미망교실",
+   "slugs": [
+    "미망교실"
+   ],
    "title": "미망교실",
    "year": 2025,
    "min": 102,
@@ -3822,7 +4178,9 @@
   },
   {
    "slug": "미션-임파서블-파이널-레코닝",
-   "name": "미션 임파서블: 파이널 레코닝",
+   "slugs": [
+    "미션-임파서블-파이널-레코닝"
+   ],
    "title": "미션 임파서블: 파이널 레코닝",
    "year": 2025,
    "min": 169,
@@ -3836,7 +4194,9 @@
   },
   {
    "slug": "미술관-옆-동물원",
-   "name": "미술관 옆 동물원",
+   "slugs": [
+    "미술관-옆-동물원"
+   ],
    "title": "미술관 옆 동물원",
    "year": 1998,
    "min": 108,
@@ -3848,7 +4208,9 @@
   },
   {
    "slug": "미지와의-조우",
-   "name": "미지와의 조우",
+   "slugs": [
+    "미지와의-조우"
+   ],
    "title": "미지와의 조우",
    "year": 1977,
    "min": 134,
@@ -3860,7 +4222,9 @@
   },
   {
    "slug": "밀리언-달러-베이비-영화",
-   "name": "밀리언 달러 베이비 (영화)",
+   "slugs": [
+    "밀리언-달러-베이비-영화"
+   ],
    "title": "밀리언 달러 베이비",
    "year": 2004,
    "min": 132,
@@ -3873,7 +4237,9 @@
   },
   {
    "slug": "밀양",
-   "name": "밀양",
+   "slugs": [
+    "밀양"
+   ],
    "title": "밀양",
    "year": 2007,
    "min": 142,
@@ -3885,7 +4251,9 @@
   },
   {
    "slug": "밀정",
-   "name": "밀정",
+   "slugs": [
+    "밀정"
+   ],
    "title": "밀정",
    "year": 2016,
    "min": 140,
@@ -3899,7 +4267,9 @@
   },
   {
    "slug": "바닷마을-다이어리",
-   "name": "바닷마을 다이어리",
+   "slugs": [
+    "바닷마을-다이어리"
+   ],
    "title": "바닷마을 다이어리",
    "year": 2015,
    "min": 127,
@@ -3911,7 +4281,9 @@
   },
   {
    "slug": "바라카",
-   "name": "바라카",
+   "slugs": [
+    "바라카"
+   ],
    "title": "바라카",
    "year": 1992,
    "min": 96,
@@ -3923,7 +4295,9 @@
   },
   {
    "slug": "바람과-함께-사라지다-1939년-영화",
-   "name": "바람과 함께 사라지다 (1939년 영화)",
+   "slugs": [
+    "바람과-함께-사라지다-1939년-영화"
+   ],
    "title": "바람과 함께 사라지다",
    "year": 1939,
    "min": 238,
@@ -3935,7 +4309,9 @@
   },
   {
    "slug": "바람을-길들인-풍차소년",
-   "name": "바람을 길들인 풍차소년",
+   "slugs": [
+    "바람을-길들인-풍차소년"
+   ],
    "title": "바람을 길들인 풍차소년",
    "year": 2019,
    "min": 113,
@@ -3947,7 +4323,9 @@
   },
   {
    "slug": "바람이-분다",
-   "name": "바람이 분다",
+   "slugs": [
+    "바람이-분다"
+   ],
    "title": "바람이 분다",
    "year": 2013,
    "min": 126,
@@ -3959,8 +4337,10 @@
   },
   {
    "slug": "바보들의-행진",
-   "name": "바보들의 행진",
-   "title": "바보들의 행진 (영화)",
+   "slugs": [
+    "바보들의-행진"
+   ],
+   "title": "바보들의 행진",
    "year": 1975,
    "min": 102,
    "countries": [
@@ -3971,7 +4351,9 @@
   },
   {
    "slug": "박쥐",
-   "name": "박쥐",
+   "slugs": [
+    "박쥐"
+   ],
    "title": "박쥐",
    "year": 2009,
    "min": 133,
@@ -3984,7 +4366,9 @@
   },
   {
    "slug": "반딧불의-묘",
-   "name": "반딧불의 묘",
+   "slugs": [
+    "반딧불의-묘"
+   ],
    "title": "반딧불이의 묘",
    "year": 1988,
    "min": 93,
@@ -3996,11 +4380,13 @@
   },
   {
    "slug": "반지의-제왕-왕의-귀환",
-   "name": "반지의 제왕: 왕의 귀환",
+   "slugs": [
+    "반지의-제왕-왕의-귀환"
+   ],
    "title": "반지의 제왕: 왕의 귀환",
    "year": 2003,
-   "min": 263,
-   "cuts": true,
+   "min": 201,
+   "long": 263,
    "countries": [
     "뉴질랜드",
     "미국"
@@ -4010,20 +4396,10 @@
    "qid": "Q131074"
   },
   {
-   "slug": "밤과-안개",
-   "name": "밤과 안개",
-   "title": "밤과 안개",
-   "year": 2009,
-   "min": 122,
-   "countries": [
-    "홍콩"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EB%B0%A4%EA%B3%BC_%EC%95%88%EA%B0%9C_(2009%EB%85%84_%EC%98%81%ED%99%94)",
-   "qid": "Q1054369"
-  },
-  {
    "slug": "백-투-더-퓨처",
-   "name": "백 투 더 퓨처",
+   "slugs": [
+    "백-투-더-퓨처"
+   ],
    "title": "백 투 더 퓨처",
    "year": 1985,
    "min": 115,
@@ -4035,7 +4411,9 @@
   },
   {
    "slug": "백일염화-black-coal-thin-ice",
-   "name": "〈백일염화(Black Coal, Thin Ice)〉",
+   "slugs": [
+    "백일염화-black-coal-thin-ice"
+   ],
    "title": "백일염화",
    "year": 2014,
    "min": 106,
@@ -4048,7 +4426,9 @@
   },
   {
    "slug": "버닝",
-   "name": "버닝",
+   "slugs": [
+    "버닝"
+   ],
    "title": "버닝",
    "year": 2018,
    "min": 148,
@@ -4062,7 +4442,9 @@
   },
   {
    "slug": "번지점프를-하다",
-   "name": "번지점프를 하다",
+   "slugs": [
+    "번지점프를-하다"
+   ],
    "title": "번지 점프를 하다",
    "year": 2001,
    "min": 107,
@@ -4074,7 +4456,9 @@
   },
   {
    "slug": "벌새",
-   "name": "벌새",
+   "slugs": [
+    "벌새"
+   ],
    "title": "벌새",
    "year": 2018,
    "min": 139,
@@ -4087,7 +4471,9 @@
   },
   {
    "slug": "범죄도시2",
-   "name": "범죄도시2",
+   "slugs": [
+    "범죄도시2"
+   ],
    "title": "범죄도시2",
    "year": 2022,
    "min": 106,
@@ -4099,7 +4485,9 @@
   },
   {
    "slug": "범죄도시3",
-   "name": "범죄도시3",
+   "slugs": [
+    "범죄도시3"
+   ],
    "title": "범죄도시3",
    "year": 2023,
    "min": 105,
@@ -4111,7 +4499,9 @@
   },
   {
    "slug": "범죄도시4",
-   "name": "범죄도시4",
+   "slugs": [
+    "범죄도시4"
+   ],
    "title": "범죄도시4",
    "year": 2024,
    "min": 109,
@@ -4123,7 +4513,9 @@
   },
   {
    "slug": "범죄의-재구성-2004년-영화",
-   "name": "범죄의 재구성 (2004년 영화)",
+   "slugs": [
+    "범죄의-재구성-2004년-영화"
+   ],
    "title": "범죄의 재구성",
    "year": 2004,
    "min": 116,
@@ -4135,7 +4527,9 @@
   },
   {
    "slug": "베를린-천사의-시",
-   "name": "베를린 천사의 시",
+   "slugs": [
+    "베를린-천사의-시"
+   ],
    "title": "베를린 천사의 시",
    "year": 1987,
    "min": 128,
@@ -4149,8 +4543,10 @@
   },
   {
    "slug": "베스트-오브-베스트",
-   "name": "베스트 오브 베스트",
-   "title": "베스트 오브 베스트 (영화)",
+   "slugs": [
+    "베스트-오브-베스트"
+   ],
+   "title": "베스트 오브 베스트",
    "year": 2026,
    "min": 112,
    "countries": [
@@ -4161,7 +4557,9 @@
   },
   {
    "slug": "베테랑",
-   "name": "베테랑",
+   "slugs": [
+    "베테랑"
+   ],
    "title": "베테랑",
    "year": 2015,
    "min": 124,
@@ -4174,7 +4572,9 @@
   },
   {
    "slug": "변호인",
-   "name": "변호인",
+   "slugs": [
+    "변호인"
+   ],
    "title": "변호인",
    "year": 2013,
    "min": 127,
@@ -4186,7 +4586,9 @@
   },
   {
    "slug": "보리밭을-흔드는-바람",
-   "name": "보리밭을 흔드는 바람",
+   "slugs": [
+    "보리밭을-흔드는-바람"
+   ],
    "title": "보리밭을 흔드는 바람",
    "year": 2006,
    "min": 127,
@@ -4197,15 +4599,17 @@
     "스위스",
     "이탈리아",
     "벨기에",
-    "아일랜드",
-    "스페인"
+    "스페인",
+    "아일랜드"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EB%B3%B4%EB%A6%AC%EB%B0%AD%EC%9D%84_%ED%9D%94%EB%93%9C%EB%8A%94_%EB%B0%94%EB%9E%8C",
    "qid": "Q827106"
   },
   {
    "slug": "보이후드",
-   "name": "보이후드",
+   "slugs": [
+    "보이후드"
+   ],
    "title": "보이후드",
    "year": 2014,
    "min": 165,
@@ -4217,7 +4621,9 @@
   },
   {
    "slug": "봄날은-간다",
-   "name": "봄날은 간다",
+   "slugs": [
+    "봄날은-간다"
+   ],
    "title": "봄날은 간다",
    "year": 2001,
    "min": 106,
@@ -4229,7 +4635,9 @@
   },
   {
    "slug": "부산행",
-   "name": "부산행",
+   "slugs": [
+    "부산행"
+   ],
    "title": "부산행",
    "year": 2016,
    "min": 118,
@@ -4242,7 +4650,9 @@
   },
   {
    "slug": "불신지옥",
-   "name": "불신지옥",
+   "slugs": [
+    "불신지옥"
+   ],
    "title": "불신지옥",
    "year": 2009,
    "min": 106,
@@ -4254,7 +4664,9 @@
   },
   {
    "slug": "붉은-수수밭-red-sorghum-1987",
-   "name": "붉은 수수밭 (Red Sorghum, 1987)",
+   "slugs": [
+    "붉은-수수밭-red-sorghum-1987"
+   ],
    "title": "붉은 수수밭",
    "year": 1988,
    "min": 92,
@@ -4266,7 +4678,9 @@
   },
   {
    "slug": "뷰티-인사이드",
-   "name": "뷰티 인사이드",
+   "slugs": [
+    "뷰티-인사이드"
+   ],
    "title": "뷰티 인사이드",
    "year": 2015,
    "min": 126,
@@ -4278,7 +4692,9 @@
   },
   {
    "slug": "브로커",
-   "name": "브로커",
+   "slugs": [
+    "브로커"
+   ],
    "title": "브로커",
    "year": 2022,
    "min": 129,
@@ -4290,7 +4706,9 @@
   },
   {
    "slug": "브리짓-존스의-일기-영화",
-   "name": "브리짓 존스의 일기 (영화)",
+   "slugs": [
+    "브리짓-존스의-일기-영화"
+   ],
    "title": "브리짓 존스의 일기",
    "year": 2001,
    "min": 97,
@@ -4304,7 +4722,9 @@
   },
   {
    "slug": "블랙-black-2005",
-   "name": "블랙 (Black, 2005)",
+   "slugs": [
+    "블랙-black-2005"
+   ],
    "title": "블랙",
    "year": 2005,
    "min": 122,
@@ -4316,7 +4736,9 @@
   },
   {
    "slug": "블랙-갓-화이트-데블-black-god-white-devil",
-   "name": "블랙 갓, 화이트 데블 (Black God, White Devil)",
+   "slugs": [
+    "블랙-갓-화이트-데블-black-god-white-devil"
+   ],
    "title": "검은 신, 하얀 악마",
    "year": 1964,
    "min": 125,
@@ -4328,20 +4750,25 @@
   },
   {
    "slug": "블랙-볼-스페인-영화",
-   "name": "블랙 볼 (스페인 영화)",
-   "title": "블랙 볼",
+   "slugs": [
+    "블랙-볼-스페인-영화",
+    "라-볼라-네그라"
+   ],
+   "title": "라 볼라 네그라",
    "year": 2026,
    "min": 159,
    "countries": [
-    "스페인",
-    "프랑스"
+    "프랑스",
+    "스페인"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EB%9D%BC_%EB%B3%BC%EB%9D%BC_%EB%84%A4%EA%B7%B8%EB%9D%BC",
    "qid": "Q134548431"
   },
   {
    "slug": "블랙피쉬",
-   "name": "블랙피쉬",
+   "slugs": [
+    "블랙피쉬"
+   ],
    "title": "블랙피쉬",
    "year": 2013,
    "min": 83,
@@ -4353,11 +4780,12 @@
   },
   {
    "slug": "블레이드-러너",
-   "name": "블레이드 러너",
+   "slugs": [
+    "블레이드-러너"
+   ],
    "title": "블레이드 러너",
    "year": 1982,
    "min": 116,
-   "cuts": true,
    "countries": [
     "홍콩",
     "미국"
@@ -4367,7 +4795,9 @@
   },
   {
    "slug": "블레이드-러너-2049",
-   "name": "블레이드 러너 2049",
+   "slugs": [
+    "블레이드-러너-2049"
+   ],
    "title": "블레이드 러너 2049",
    "year": 2017,
    "min": 164,
@@ -4382,7 +4812,9 @@
   },
   {
    "slug": "블루-벨벳",
-   "name": "블루 벨벳",
+   "slugs": [
+    "블루-벨벳"
+   ],
    "title": "블루 벨벳",
    "year": 1986,
    "min": 121,
@@ -4395,7 +4827,9 @@
   },
   {
    "slug": "비리디아나",
-   "name": "비리디아나",
+   "slugs": [
+    "비리디아나"
+   ],
    "title": "비리디아나",
    "year": 1961,
    "min": 90,
@@ -4408,7 +4842,9 @@
   },
   {
    "slug": "비밀의-화원-애니메이션-영화",
-   "name": "비밀의 화원 (애니메이션 영화)",
+   "slugs": [
+    "비밀의-화원-애니메이션-영화"
+   ],
    "title": "비밀의 화원",
    "year": 1993,
    "min": 98,
@@ -4422,7 +4858,9 @@
   },
   {
    "slug": "비욘드-러브-뮤지컬-로맨스-영화",
-   "name": "비욘드 러브 (뮤지컬 로맨스 영화)",
+   "slugs": [
+    "비욘드-러브-뮤지컬-로맨스-영화"
+   ],
    "title": "비욘드 러브",
    "year": 2005,
    "min": 163,
@@ -4434,7 +4872,9 @@
   },
   {
    "slug": "비포-더-플러드",
-   "name": "비포 더 플러드",
+   "slugs": [
+    "비포-더-플러드"
+   ],
    "title": "비포 더 플러드",
    "year": 2016,
    "min": 96,
@@ -4446,7 +4886,9 @@
   },
   {
    "slug": "비포-선라이즈",
-   "name": "비포 선라이즈",
+   "slugs": [
+    "비포-선라이즈"
+   ],
    "title": "비포 선라이즈",
    "year": 1995,
    "min": 97,
@@ -4460,7 +4902,9 @@
   },
   {
    "slug": "빈집",
-   "name": "빈집",
+   "slugs": [
+    "빈집"
+   ],
    "title": "빈 집",
    "year": 2004,
    "min": 90,
@@ -4473,7 +4917,9 @@
   },
   {
    "slug": "빌리-엘리어트",
-   "name": "빌리 엘리어트",
+   "slugs": [
+    "빌리-엘리어트"
+   ],
    "title": "빌리 엘리어트",
    "year": 2000,
    "min": 111,
@@ -4485,7 +4931,9 @@
   },
   {
    "slug": "사랑은-낙엽을-타고",
-   "name": "사랑은 낙엽을 타고",
+   "slugs": [
+    "사랑은-낙엽을-타고"
+   ],
    "title": "사랑은 낙엽을 타고",
    "year": 2023,
    "min": 81,
@@ -4497,7 +4945,9 @@
   },
   {
    "slug": "사랑의-하츄핑",
-   "name": "사랑의 하츄핑",
+   "slugs": [
+    "사랑의-하츄핑"
+   ],
    "title": "사랑의 하츄핑",
    "year": 2024,
    "min": 86,
@@ -4509,7 +4959,9 @@
   },
   {
    "slug": "사랑할-때-버려야-할-아까운-것들",
-   "name": "사랑할 때 버려야 할 아까운 것들",
+   "slugs": [
+    "사랑할-때-버려야-할-아까운-것들"
+   ],
    "title": "사랑할 때 버려야 할 아까운 것들",
    "year": 2003,
    "min": 128,
@@ -4521,7 +4973,9 @@
   },
   {
    "slug": "사랑할-땐-누구나-최악이-된다",
-   "name": "사랑할 땐 누구나 최악이 된다",
+   "slugs": [
+    "사랑할-땐-누구나-최악이-된다"
+   ],
    "title": "사랑할 땐 누구나 최악이 된다",
    "year": 2021,
    "min": 121,
@@ -4536,7 +4990,9 @@
   },
   {
    "slug": "사마에게",
-   "name": "사마에게",
+   "slugs": [
+    "사마에게"
+   ],
    "title": "사마에게",
    "year": 2019,
    "min": 100,
@@ -4549,7 +5005,9 @@
   },
   {
    "slug": "사무라이-영화",
-   "name": "사무라이 (영화)",
+   "slugs": [
+    "사무라이-영화"
+   ],
    "title": "사무라이",
    "year": 1965,
    "min": 122,
@@ -4561,7 +5019,9 @@
   },
   {
    "slug": "사바하",
-   "name": "사바하",
+   "slugs": [
+    "사바하"
+   ],
    "title": "사바하",
    "year": 2019,
    "min": 122,
@@ -4573,8 +5033,10 @@
   },
   {
    "slug": "사이버-지옥-n번방을-무너뜨려라",
-   "name": "사이버 지옥: n번방을 무너뜨려라",
-   "title": "사이버 지옥: n번방을 무너뜨려라",
+   "slugs": [
+    "사이버-지옥-n번방을-무너뜨려라"
+   ],
+   "title": "사이버 지옥: N번방을 무너뜨려라",
    "year": 2022,
    "min": 104,
    "countries": [
@@ -4586,7 +5048,9 @@
   },
   {
    "slug": "산쇼다유",
-   "name": "산쇼다유",
+   "slugs": [
+    "산쇼다유"
+   ],
    "title": "산쇼다유",
    "year": 1954,
    "min": 120,
@@ -4598,7 +5062,9 @@
   },
   {
    "slug": "산타-상그레",
-   "name": "산타 상그레",
+   "slugs": [
+    "산타-상그레"
+   ],
    "title": "성스러운 피",
    "year": 1989,
    "min": 119,
@@ -4610,7 +5076,9 @@
   },
   {
    "slug": "살다",
-   "name": "살다",
+   "slugs": [
+    "살다"
+   ],
    "title": "이키루",
    "year": 1952,
    "min": 143,
@@ -4622,7 +5090,9 @@
   },
   {
    "slug": "살목지",
-   "name": "살목지",
+   "slugs": [
+    "살목지"
+   ],
    "title": "살목지",
    "year": 2026,
    "min": 95,
@@ -4634,7 +5104,9 @@
   },
   {
    "slug": "살인에-관한-짧은-필름",
-   "name": "살인에 관한 짧은 필름",
+   "slugs": [
+    "살인에-관한-짧은-필름"
+   ],
    "title": "살인에 관한 짧은 필름",
    "year": 1988,
    "min": 84,
@@ -4646,7 +5118,9 @@
   },
   {
    "slug": "살인의-추억",
-   "name": "살인의 추억",
+   "slugs": [
+    "살인의-추억"
+   ],
    "title": "살인의 추억",
    "year": 2003,
    "min": 132,
@@ -4658,7 +5132,9 @@
   },
   {
    "slug": "살인자의-기억법-2017년-영화",
-   "name": "살인자의 기억법 (2017년 영화)",
+   "slugs": [
+    "살인자의-기억법-2017년-영화"
+   ],
    "title": "살인자의 기억법",
    "year": 2017,
    "min": 118,
@@ -4671,7 +5147,9 @@
   },
   {
    "slug": "상사에-대처하는-로맨틱한-자세",
-   "name": "상사에 대처하는 로맨틱한 자세",
+   "slugs": [
+    "상사에-대처하는-로맨틱한-자세"
+   ],
    "title": "상사에 대처하는 로맨틱한 자세",
    "year": 2018,
    "min": 105,
@@ -4683,7 +5161,9 @@
   },
   {
    "slug": "색-계",
-   "name": "색, 계",
+   "slugs": [
+    "색-계"
+   ],
    "title": "색, 계",
    "year": 2007,
    "min": 157,
@@ -4697,7 +5177,9 @@
   },
   {
    "slug": "서브마린",
-   "name": "서브마린",
+   "slugs": [
+    "서브마린"
+   ],
    "title": "서브마린",
    "year": 2010,
    "min": 97,
@@ -4710,7 +5192,9 @@
   },
   {
    "slug": "서브스턴스-영화",
-   "name": "서브스턴스 (영화)",
+   "slugs": [
+    "서브스턴스-영화"
+   ],
    "title": "서브스턴스",
    "year": 2024,
    "min": 141,
@@ -4724,7 +5208,9 @@
   },
   {
    "slug": "서울역-2016년-애니메이션-영화",
-   "name": "서울역 (2016년 애니메이션 영화)",
+   "slugs": [
+    "서울역-2016년-애니메이션-영화"
+   ],
    "title": "서울역",
    "year": 2016,
    "min": 93,
@@ -4736,7 +5222,9 @@
   },
   {
    "slug": "서울의-봄",
-   "name": "서울의 봄",
+   "slugs": [
+    "서울의-봄"
+   ],
    "title": "서울의 봄",
    "year": 2023,
    "min": 141,
@@ -4748,7 +5236,9 @@
   },
   {
    "slug": "서칭-포-슈가맨",
-   "name": "서칭 포 슈가맨",
+   "slugs": [
+    "서칭-포-슈가맨"
+   ],
    "title": "서칭 포 슈가맨",
    "year": 2012,
    "min": 86,
@@ -4762,7 +5252,9 @@
   },
   {
    "slug": "서편제",
-   "name": "서편제",
+   "slugs": [
+    "서편제"
+   ],
    "title": "서편제",
    "year": 1993,
    "min": 112,
@@ -4774,7 +5266,9 @@
   },
   {
    "slug": "설국열차",
-   "name": "설국열차",
+   "slugs": [
+    "설국열차"
+   ],
    "title": "설국열차",
    "year": 2013,
    "min": 126,
@@ -4789,7 +5283,9 @@
   },
   {
    "slug": "세-자매",
-   "name": "세 자매",
+   "slugs": [
+    "세-자매"
+   ],
    "title": "세자매",
    "year": 2021,
    "min": 115,
@@ -4802,7 +5298,9 @@
   },
   {
    "slug": "세계의-주인",
-   "name": "세계의 주인",
+   "slugs": [
+    "세계의-주인"
+   ],
    "title": "세계의 주인",
    "year": 2025,
    "min": 119,
@@ -4814,7 +5312,9 @@
   },
   {
    "slug": "세븐",
-   "name": "세븐",
+   "slugs": [
+    "세븐"
+   ],
    "title": "세븐",
    "year": 1995,
    "min": 127,
@@ -4826,7 +5326,9 @@
   },
   {
    "slug": "세상의-모든-아침-1991",
-   "name": "세상의 모든 아침 (1991)",
+   "slugs": [
+    "세상의-모든-아침-1991"
+   ],
    "title": "세상의 모든 아침",
    "year": 1991,
    "min": 115,
@@ -4838,7 +5340,9 @@
   },
   {
    "slug": "세상의-중심에서-사랑을-외치다",
-   "name": "세상의 중심에서 사랑을 외치다",
+   "slugs": [
+    "세상의-중심에서-사랑을-외치다"
+   ],
    "title": "세상의 중심에서 사랑을 외치다",
    "year": 2004,
    "min": 138,
@@ -4850,7 +5354,9 @@
   },
   {
    "slug": "섹스-거짓말-그리고-비디오테이프",
-   "name": "섹스, 거짓말, 그리고 비디오테이프",
+   "slugs": [
+    "섹스-거짓말-그리고-비디오테이프"
+   ],
    "title": "섹스 거짓말 그리고 비디오테이프",
    "year": 1989,
    "min": 101,
@@ -4863,7 +5369,9 @@
   },
   {
    "slug": "센과-치히로의-행방불명",
-   "name": "센과 치히로의 행방불명",
+   "slugs": [
+    "센과-치히로의-행방불명"
+   ],
    "title": "센과 치히로의 행방불명",
    "year": 2001,
    "min": 125,
@@ -4875,7 +5383,9 @@
   },
   {
    "slug": "셰르부르의-우산",
-   "name": "셰르부르의 우산",
+   "slugs": [
+    "셰르부르의-우산"
+   ],
    "title": "쉘부르의 우산",
    "year": 1964,
    "min": 91,
@@ -4888,7 +5398,9 @@
   },
   {
    "slug": "소년시절의-너-better-days-2019",
-   "name": "소년시절의 너 (Better Days, 2019)",
+   "slugs": [
+    "소년시절의-너-better-days-2019"
+   ],
    "title": "소년시절의 너",
    "year": 2019,
    "min": 135,
@@ -4901,7 +5413,9 @@
   },
   {
    "slug": "소리도-없이",
-   "name": "소리도 없이",
+   "slugs": [
+    "소리도-없이"
+   ],
    "title": "소리도 없이",
    "year": 2020,
    "min": 99,
@@ -4914,7 +5428,9 @@
   },
   {
    "slug": "소림축구",
-   "name": "소림축구",
+   "slugs": [
+    "소림축구"
+   ],
    "title": "소림축구",
    "year": 2001,
    "min": 112,
@@ -4926,7 +5442,10 @@
   },
   {
    "slug": "소셜-네트워크",
-   "name": "소셜 네트워크",
+   "slugs": [
+    "소셜-네트워크",
+    "facebook-2"
+   ],
    "title": "소셜 네트워크",
    "year": 2010,
    "min": 121,
@@ -4939,7 +5458,9 @@
   },
   {
    "slug": "소셜-딜레마",
-   "name": "소셜 딜레마",
+   "slugs": [
+    "소셜-딜레마"
+   ],
    "title": "소셜 딜레마",
    "year": 2020,
    "min": 94,
@@ -4951,7 +5472,9 @@
   },
   {
    "slug": "소울",
-   "name": "소울",
+   "slugs": [
+    "소울"
+   ],
    "title": "소울",
    "year": 2020,
    "min": 101,
@@ -4963,7 +5486,9 @@
   },
   {
    "slug": "소중한-날의-꿈",
-   "name": "소중한 날의 꿈",
+   "slugs": [
+    "소중한-날의-꿈"
+   ],
    "title": "소중한 날의 꿈",
    "year": 2011,
    "min": 98,
@@ -4975,7 +5500,9 @@
   },
   {
    "slug": "송환",
-   "name": "송환",
+   "slugs": [
+    "송환"
+   ],
    "title": "송환",
    "year": 2004,
    "min": 149,
@@ -4987,7 +5514,9 @@
   },
   {
    "slug": "쇼생크-탈출",
-   "name": "쇼생크 탈출",
+   "slugs": [
+    "쇼생크-탈출"
+   ],
    "title": "쇼생크 탈출",
    "year": 1994,
    "min": 142,
@@ -5000,7 +5529,9 @@
   },
   {
    "slug": "수상한-그녀",
-   "name": "수상한 그녀",
+   "slugs": [
+    "수상한-그녀"
+   ],
    "title": "수상한 그녀",
    "year": 2014,
    "min": 124,
@@ -5012,7 +5543,9 @@
   },
   {
    "slug": "쉘-위-댄스",
-   "name": "쉘 위 댄스",
+   "slugs": [
+    "쉘-위-댄스"
+   ],
    "title": "쉘 위 댄스",
    "year": 1996,
    "min": 118,
@@ -5024,7 +5557,9 @@
   },
   {
    "slug": "쉰들러-리스트",
-   "name": "쉰들러 리스트",
+   "slugs": [
+    "쉰들러-리스트"
+   ],
    "title": "쉰들러 리스트",
    "year": 1993,
    "min": 195,
@@ -5037,7 +5572,9 @@
   },
   {
    "slug": "스윙걸즈",
-   "name": "스윙걸즈",
+   "slugs": [
+    "스윙걸즈"
+   ],
    "title": "스윙걸즈",
    "year": 2004,
    "min": 105,
@@ -5049,7 +5586,9 @@
   },
   {
    "slug": "스즈메의-문단속",
-   "name": "스즈메의 문단속",
+   "slugs": [
+    "스즈메의-문단속"
+   ],
    "title": "스즈메의 문단속",
    "year": 2022,
    "min": 122,
@@ -5061,7 +5600,9 @@
   },
   {
    "slug": "스타쉽-트루퍼스",
-   "name": "스타쉽 트루퍼스",
+   "slugs": [
+    "스타쉽-트루퍼스"
+   ],
    "title": "스타십 트루퍼스",
    "year": 1997,
    "min": 129,
@@ -5074,7 +5615,9 @@
   },
   {
    "slug": "스타워즈-깨어난-포스",
-   "name": "스타워즈: 깨어난 포스",
+   "slugs": [
+    "스타워즈-깨어난-포스"
+   ],
    "title": "스타워즈: 깨어난 포스",
    "year": 2015,
    "min": 138,
@@ -5087,7 +5630,9 @@
   },
   {
    "slug": "스틸-라이프-still-life-2006",
-   "name": "스틸 라이프 (Still Life, 2006)",
+   "slugs": [
+    "스틸-라이프-still-life-2006"
+   ],
    "title": "스틸 라이프",
    "year": 2006,
    "min": 111,
@@ -5100,7 +5645,9 @@
   },
   {
    "slug": "스파이더맨-뉴-유니버스",
-   "name": "스파이더맨: 뉴 유니버스",
+   "slugs": [
+    "스파이더맨-뉴-유니버스"
+   ],
    "title": "스파이더맨: 뉴 유니버스",
    "year": 2018,
    "min": 117,
@@ -5113,8 +5660,10 @@
   },
   {
    "slug": "스파이더맨-어크로스-더-유니버스",
-   "name": "스파이더맨: 어크로스 더 유니버스",
-   "title": "스파이더맨: 어크로스 더 스파이더버스 (파트 원)",
+   "slugs": [
+    "스파이더맨-어크로스-더-유니버스"
+   ],
+   "title": "스파이더맨: 어크로스 더 유니버스",
    "year": 2023,
    "min": 140,
    "countries": [
@@ -5126,7 +5675,9 @@
   },
   {
    "slug": "슬럼독-밀리어네어",
-   "name": "슬럼독 밀리어네어",
+   "slugs": [
+    "슬럼독-밀리어네어"
+   ],
    "title": "슬럼독 밀리어네어",
    "year": 2008,
    "min": 120,
@@ -5137,20 +5688,10 @@
    "qid": "Q125076"
   },
   {
-   "slug": "슬픈-열대-박해수-주연-영화",
-   "name": "슬픈 열대 (박해수 주연 영화)",
-   "title": "귀공자",
-   "year": 2023,
-   "min": 118,
-   "countries": [
-    "대한민국"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EA%B7%80%EA%B3%B5%EC%9E%90",
-   "qid": "Q111940050"
-  },
-  {
    "slug": "시",
-   "name": "시",
+   "slugs": [
+    "시"
+   ],
    "title": "시",
    "year": 2010,
    "min": 139,
@@ -5162,7 +5703,9 @@
   },
   {
    "slug": "시간을-달리는-소녀",
-   "name": "시간을 달리는 소녀",
+   "slugs": [
+    "시간을-달리는-소녀"
+   ],
    "title": "시간을 달리는 소녀",
    "year": 2006,
    "min": 100,
@@ -5174,7 +5717,9 @@
   },
   {
    "slug": "시네마-천국",
-   "name": "시네마 천국",
+   "slugs": [
+    "시네마-천국"
+   ],
    "title": "시네마 천국",
    "year": 1988,
    "min": 155,
@@ -5188,7 +5733,9 @@
   },
   {
    "slug": "시민-케인",
-   "name": "시민 케인",
+   "slugs": [
+    "시민-케인"
+   ],
    "title": "시민 케인",
    "year": 1941,
    "min": 119,
@@ -5200,7 +5747,9 @@
   },
   {
    "slug": "시애틀의-잠-못-이루는-밤",
-   "name": "시애틀의 잠 못 이루는 밤",
+   "slugs": [
+    "시애틀의-잠-못-이루는-밤"
+   ],
    "title": "시애틀의 잠 못 이루는 밤",
    "year": 1993,
    "min": 105,
@@ -5213,7 +5762,9 @@
   },
   {
    "slug": "시월애",
-   "name": "시월애",
+   "slugs": [
+    "시월애"
+   ],
    "title": "시월애",
    "year": 2000,
    "min": 96,
@@ -5225,7 +5776,9 @@
   },
   {
    "slug": "시티-오브-갓",
-   "name": "시티 오브 갓",
+   "slugs": [
+    "시티-오브-갓"
+   ],
    "title": "시티 오브 갓",
    "year": 2002,
    "min": 128,
@@ -5239,7 +5792,9 @@
   },
   {
    "slug": "식스-센스",
-   "name": "식스 센스",
+   "slugs": [
+    "식스-센스"
+   ],
    "title": "식스 센스",
    "year": 1999,
    "min": 107,
@@ -5251,8 +5806,10 @@
   },
   {
    "slug": "신과함께-죄와-벌",
-   "name": "신과함께: 죄와 벌",
-   "title": "신과함께: 죄와 벌",
+   "slugs": [
+    "신과함께-죄와-벌"
+   ],
+   "title": "신과함께-죄와 벌",
    "year": 2017,
    "min": 140,
    "countries": [
@@ -5264,7 +5821,9 @@
   },
   {
    "slug": "신세계-2013년-영화",
-   "name": "신세계 (2013년 영화)",
+   "slugs": [
+    "신세계-2013년-영화"
+   ],
    "title": "신세계",
    "year": 2013,
    "min": 134,
@@ -5276,7 +5835,9 @@
   },
   {
    "slug": "실미도-영화",
-   "name": "실미도 (영화)",
+   "slugs": [
+    "실미도-영화"
+   ],
    "title": "실미도",
    "year": 2003,
    "min": 135,
@@ -5288,8 +5849,10 @@
   },
   {
    "slug": "실버-라이닝-플레이북",
-   "name": "실버 라이닝 플레이북",
-   "title": "실버 라이닝스 플레이북",
+   "slugs": [
+    "실버-라이닝-플레이북"
+   ],
+   "title": "실버라이닝 플레이북",
    "year": 2012,
    "min": 122,
    "countries": [
@@ -5301,7 +5864,9 @@
   },
   {
    "slug": "심야식당-영화",
-   "name": "심야식당 (영화)",
+   "slugs": [
+    "심야식당-영화"
+   ],
    "title": "심야식당",
    "year": 2015,
    "min": 119,
@@ -5313,7 +5878,9 @@
   },
   {
    "slug": "썸머워즈",
-   "name": "썸머워즈",
+   "slugs": [
+    "썸머워즈"
+   ],
    "title": "썸머 워즈",
    "year": 2009,
    "min": 114,
@@ -5325,11 +5892,13 @@
   },
   {
    "slug": "아가씨",
-   "name": "아가씨",
+   "slugs": [
+    "아가씨"
+   ],
    "title": "아가씨",
    "year": 2016,
-   "min": 168,
-   "cuts": true,
+   "min": 145,
+   "long": 168,
    "countries": [
     "대한민국"
    ],
@@ -5339,7 +5908,9 @@
   },
   {
    "slug": "아노라",
-   "name": "아노라",
+   "slugs": [
+    "아노라"
+   ],
    "title": "아노라",
    "year": 2024,
    "min": 139,
@@ -5351,7 +5922,9 @@
   },
   {
    "slug": "아더-크리스마스",
-   "name": "아더 크리스마스",
+   "slugs": [
+    "아더-크리스마스"
+   ],
    "title": "아더 크리스마스",
    "year": 2011,
    "min": 97,
@@ -5365,7 +5938,9 @@
   },
   {
    "slug": "아멜리에",
-   "name": "아멜리에",
+   "slugs": [
+    "아멜리에"
+   ],
    "title": "아멜리에",
    "year": 2001,
    "min": 122,
@@ -5377,7 +5952,9 @@
   },
   {
    "slug": "아무도-모른다",
-   "name": "아무도 모른다",
+   "slugs": [
+    "아무도-모른다"
+   ],
    "title": "아무도 모른다",
    "year": 2004,
    "min": 141,
@@ -5389,7 +5966,9 @@
   },
   {
    "slug": "아무르",
-   "name": "아무르",
+   "slugs": [
+    "아무르"
+   ],
    "title": "아무르",
    "year": 2012,
    "min": 127,
@@ -5403,7 +5982,9 @@
   },
   {
    "slug": "아바타",
-   "name": "아바타",
+   "slugs": [
+    "아바타"
+   ],
    "title": "아바타",
    "year": 2009,
    "min": 162,
@@ -5415,7 +5996,9 @@
   },
   {
    "slug": "아비정전",
-   "name": "아비정전",
+   "slugs": [
+    "아비정전"
+   ],
    "title": "아비정전",
    "year": 1990,
    "min": 100,
@@ -5428,7 +6011,9 @@
   },
   {
    "slug": "아이-씨-유",
-   "name": "아이 씨 유",
+   "slugs": [
+    "아이-씨-유"
+   ],
    "title": "아이 씨 유",
    "year": 2019,
    "min": 98,
@@ -5442,7 +6027,9 @@
   },
   {
    "slug": "아이-캔-스피크-2017년-영화",
-   "name": "아이 캔 스피크 (2017년 영화)",
+   "slugs": [
+    "아이-캔-스피크-2017년-영화"
+   ],
    "title": "아이 캔 스피크",
    "year": 2017,
    "min": 119,
@@ -5454,7 +6041,9 @@
   },
   {
    "slug": "아저씨-2010년-영화",
-   "name": "아저씨 (2010년 영화)",
+   "slugs": [
+    "아저씨-2010년-영화"
+   ],
    "title": "아저씨",
    "year": 2010,
    "min": 119,
@@ -5466,7 +6055,9 @@
   },
   {
    "slug": "아치와-씨팍",
-   "name": "아치와 씨팍",
+   "slugs": [
+    "아치와-씨팍"
+   ],
    "title": "아치와 씨팍",
    "year": 2006,
    "min": 90,
@@ -5479,7 +6070,9 @@
   },
   {
    "slug": "아키라",
-   "name": "아키라",
+   "slugs": [
+    "아키라"
+   ],
    "title": "아키라",
    "year": 1988,
    "min": 124,
@@ -5491,7 +6084,9 @@
   },
   {
    "slug": "아파트-열쇠를-빌려드립니다",
-   "name": "아파트 열쇠를 빌려드립니다",
+   "slugs": [
+    "아파트-열쇠를-빌려드립니다"
+   ],
    "title": "아파트 열쇠를 빌려드립니다",
    "year": 1960,
    "min": 125,
@@ -5504,7 +6099,9 @@
   },
   {
    "slug": "악마를-보았다",
-   "name": "악마를 보았다",
+   "slugs": [
+    "악마를-보았다"
+   ],
    "title": "악마를 보았다",
    "year": 2010,
    "min": 141,
@@ -5516,7 +6113,9 @@
   },
   {
    "slug": "안녕-나의-소울메이트",
-   "name": "안녕, 나의 소울메이트",
+   "slugs": [
+    "안녕-나의-소울메이트"
+   ],
    "title": "안녕, 나의 소울메이트",
    "year": 2016,
    "min": 110,
@@ -5528,7 +6127,9 @@
   },
   {
    "slug": "안녕하세요-1959년-영화",
-   "name": "안녕하세요 (1959년 영화)",
+   "slugs": [
+    "안녕하세요-1959년-영화"
+   ],
    "title": "안녕하세요",
    "year": 1959,
    "min": 94,
@@ -5540,7 +6141,9 @@
   },
   {
    "slug": "안다둔-andhadhun-2018",
-   "name": "안다둔 (Andhadhun, 2018)",
+   "slugs": [
+    "안다둔-andhadhun-2018"
+   ],
    "title": "블라인드 멜로디",
    "year": 2018,
    "min": 139,
@@ -5552,7 +6155,9 @@
   },
   {
    "slug": "알포인트",
-   "name": "알포인트",
+   "slugs": [
+    "알포인트"
+   ],
    "title": "알포인트",
    "year": 2004,
    "min": 106,
@@ -5564,7 +6169,9 @@
   },
   {
    "slug": "암살",
-   "name": "암살",
+   "slugs": [
+    "암살"
+   ],
    "title": "암살",
    "year": 2015,
    "min": 140,
@@ -5576,7 +6183,9 @@
   },
   {
    "slug": "암살자들-허진호-감독-영화",
-   "name": "암살자들 (허진호 감독 영화)",
+   "slugs": [
+    "암살자들-허진호-감독-영화"
+   ],
    "title": "암살자들",
    "year": 2020,
    "min": 104,
@@ -5588,7 +6197,9 @@
   },
   {
    "slug": "앙-an-2015년-일본-영화",
-   "name": "앙 (An, 2015년 일본 영화)",
+   "slugs": [
+    "앙-an-2015년-일본-영화"
+   ],
    "title": "앙: 단팥 인생 이야기",
    "year": 2015,
    "min": 113,
@@ -5602,7 +6213,9 @@
   },
   {
    "slug": "애니-홀",
-   "name": "애니 홀",
+   "slugs": [
+    "애니-홀"
+   ],
    "title": "애니 홀",
    "year": 1977,
    "min": 93,
@@ -5614,13 +6227,15 @@
   },
   {
    "slug": "액트-오브-킬링",
-   "name": "액트 오브 킬링",
+   "slugs": [
+    "액트-오브-킬링"
+   ],
    "title": "액트 오브 킬링",
    "year": 2012,
    "min": 159,
    "countries": [
-    "영국",
     "덴마크",
+    "영국",
     "노르웨이"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EC%95%A1%ED%8A%B8_%EC%98%A4%EB%B8%8C_%ED%82%AC%EB%A7%81",
@@ -5628,7 +6243,9 @@
   },
   {
    "slug": "앵무새-죽이기-1962년-영화",
-   "name": "앵무새 죽이기 (1962년 영화)",
+   "slugs": [
+    "앵무새-죽이기-1962년-영화"
+   ],
    "title": "알라바마 이야기",
    "year": 1962,
    "min": 129,
@@ -5641,7 +6258,9 @@
   },
   {
    "slug": "어나더-라운드",
-   "name": "어나더 라운드",
+   "slugs": [
+    "어나더-라운드"
+   ],
    "title": "어나더 라운드",
    "year": 2020,
    "min": 117,
@@ -5655,7 +6274,9 @@
   },
   {
    "slug": "어네스트와-셀레스틴",
-   "name": "어네스트와 셀레스틴",
+   "slugs": [
+    "어네스트와-셀레스틴"
+   ],
    "title": "어네스트와 셀레스틴",
    "year": 2012,
    "min": 77,
@@ -5669,7 +6290,9 @@
   },
   {
    "slug": "어느-가족",
-   "name": "어느 가족",
+   "slugs": [
+    "어느-가족"
+   ],
    "title": "어느 가족",
    "year": 2018,
    "min": 121,
@@ -5681,7 +6304,9 @@
   },
   {
    "slug": "어바웃-어-보이",
-   "name": "어바웃 어 보이",
+   "slugs": [
+    "어바웃-어-보이"
+   ],
    "title": "어바웃 어 보이",
    "year": 2002,
    "min": 101,
@@ -5696,7 +6321,9 @@
   },
   {
    "slug": "어바웃-타임",
-   "name": "어바웃 타임",
+   "slugs": [
+    "어바웃-타임"
+   ],
    "title": "어바웃 타임",
    "year": 2013,
    "min": 123,
@@ -5708,7 +6335,9 @@
   },
   {
    "slug": "어벤져스-둠스데이",
-   "name": "어벤져스: 둠스데이",
+   "slugs": [
+    "어벤져스-둠스데이"
+   ],
    "title": "어벤져스: 둠스데이",
    "year": 2026,
    "min": 150,
@@ -5721,7 +6350,9 @@
   },
   {
    "slug": "어쩔-수가-없다-박찬욱-감독의-베니스-경쟁작",
-   "name": "어쩔 수가 없다 (박찬욱 감독의 베니스 경쟁작)",
+   "slugs": [
+    "어쩔-수가-없다-박찬욱-감독의-베니스-경쟁작"
+   ],
    "title": "어쩔수가없다",
    "year": 2025,
    "min": 139,
@@ -5734,13 +6365,15 @@
   },
   {
    "slug": "언더그라운드",
-   "name": "언더그라운드",
+   "slugs": [
+    "언더그라운드"
+   ],
    "title": "언더그라운드",
    "year": 1995,
    "min": 163,
    "countries": [
-    "유고슬라비아",
     "유고슬라비아 연방 공화국",
+    "유고슬라비아",
     "불가리아",
     "체코",
     "독일",
@@ -5752,7 +6385,9 @@
   },
   {
    "slug": "언더독",
-   "name": "언더독",
+   "slugs": [
+    "언더독"
+   ],
    "title": "언더독",
    "year": 2007,
    "min": 84,
@@ -5764,7 +6399,9 @@
   },
   {
    "slug": "업-up-2009",
-   "name": "업 (Up, 2009)",
+   "slugs": [
+    "업-up-2009"
+   ],
    "title": "업",
    "year": 2009,
    "min": 96,
@@ -5776,7 +6413,9 @@
   },
   {
    "slug": "에이리언",
-   "name": "에이리언",
+   "slugs": [
+    "에이리언"
+   ],
    "title": "에이리언",
    "year": 1979,
    "min": 117,
@@ -5790,7 +6429,9 @@
   },
   {
    "slug": "에이미",
-   "name": "에이미",
+   "slugs": [
+    "에이미"
+   ],
    "title": "에이미",
    "year": 2015,
    "min": 128,
@@ -5802,7 +6443,9 @@
   },
   {
    "slug": "에이전트-a-k-a",
-   "name": "에이전트 A.K.A.",
+   "slugs": [
+    "에이전트-a-k-a"
+   ],
    "title": "에이전트 A.K.A.",
    "year": 2023,
    "min": 122,
@@ -5813,7 +6456,9 @@
   },
   {
    "slug": "엑소시스트",
-   "name": "엑소시스트",
+   "slugs": [
+    "엑소시스트"
+   ],
    "title": "엑소시스트",
    "year": 1973,
    "min": 122,
@@ -5826,7 +6471,9 @@
   },
   {
    "slug": "엑시트",
-   "name": "엑시트",
+   "slugs": [
+    "엑시트"
+   ],
    "title": "엑시트",
    "year": 2019,
    "min": 103,
@@ -5839,11 +6486,12 @@
   },
   {
    "slug": "엘리멘탈",
-   "name": "엘리멘탈",
+   "slugs": [
+    "엘리멘탈"
+   ],
    "title": "엘리멘탈",
    "year": 2023,
    "min": 109,
-   "cuts": true,
    "countries": [
     "미국"
    ],
@@ -5852,7 +6500,9 @@
   },
   {
    "slug": "엣지-오브-투모로우",
-   "name": "엣지 오브 투모로우",
+   "slugs": [
+    "엣지-오브-투모로우"
+   ],
    "title": "엣지 오브 투모로우",
    "year": 2014,
    "min": 113,
@@ -5864,7 +6514,9 @@
   },
   {
    "slug": "여고괴담",
-   "name": "여고괴담",
+   "slugs": [
+    "여고괴담"
+   ],
    "title": "여고괴담",
    "year": 1998,
    "min": 105,
@@ -5877,7 +6529,9 @@
   },
   {
    "slug": "여름날-우리",
-   "name": "여름날 우리",
+   "slugs": [
+    "여름날-우리"
+   ],
    "title": "여름날 우리",
    "year": 2021,
    "min": 115,
@@ -5889,7 +6543,9 @@
   },
   {
    "slug": "연애의-온도",
-   "name": "연애의 온도",
+   "slugs": [
+    "연애의-온도"
+   ],
    "title": "연애의 온도",
    "year": 2013,
    "min": 112,
@@ -5901,7 +6557,9 @@
   },
   {
    "slug": "엽기적인-그녀",
-   "name": "엽기적인 그녀",
+   "slugs": [
+    "엽기적인-그녀"
+   ],
    "title": "엽기적인 그녀",
    "year": 2001,
    "min": 123,
@@ -5913,7 +6571,9 @@
   },
   {
    "slug": "엽문",
-   "name": "엽문",
+   "slugs": [
+    "엽문"
+   ],
    "title": "엽문",
    "year": 2008,
    "min": 106,
@@ -5925,7 +6585,9 @@
   },
   {
    "slug": "영웅-hero-2002",
-   "name": "영웅 (Hero, 2002)",
+   "slugs": [
+    "영웅-hero-2002"
+   ],
    "title": "영웅",
    "year": 2002,
    "min": 99,
@@ -5937,7 +6599,9 @@
   },
   {
    "slug": "영웅본색",
-   "name": "영웅본색",
+   "slugs": [
+    "영웅본색"
+   ],
    "title": "영웅본색",
    "year": 1986,
    "min": 95,
@@ -5949,7 +6613,9 @@
   },
   {
    "slug": "영향-아래-있는-여자-a-woman-under-the-influence",
-   "name": "영향 아래 있는 여자 (A Woman Under the Influence)",
+   "slugs": [
+    "영향-아래-있는-여자-a-woman-under-the-influence"
+   ],
    "title": "영향 아래 있는 여자",
    "year": 1974,
    "min": 155,
@@ -5961,7 +6627,9 @@
   },
   {
    "slug": "오니바바",
-   "name": "오니바바",
+   "slugs": [
+    "오니바바"
+   ],
    "title": "오니바바",
    "year": 1964,
    "min": 103,
@@ -5973,7 +6641,9 @@
   },
   {
    "slug": "오만과-편견-2005년-영화",
-   "name": "오만과 편견 (2005년 영화)",
+   "slugs": [
+    "오만과-편견-2005년-영화"
+   ],
    "title": "오만과 편견",
    "year": 2005,
    "min": 127,
@@ -5986,20 +6656,10 @@
    "qid": "Q270385"
   },
   {
-   "slug": "오세암",
-   "name": "오세암",
-   "title": "오세암",
-   "year": 1990,
-   "min": 115,
-   "countries": [
-    "대한민국"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%EC%98%A4%EC%84%B8%EC%95%94_(1990%EB%85%84_%EC%98%81%ED%99%94)",
-   "qid": "Q7106453"
-  },
-  {
    "slug": "오아시스-2002년-영화",
-   "name": "오아시스 (2002년 영화)",
+   "slugs": [
+    "오아시스-2002년-영화"
+   ],
    "title": "오아시스",
    "year": 2002,
    "min": 132,
@@ -6011,7 +6671,9 @@
   },
   {
    "slug": "올드보이",
-   "name": "올드보이",
+   "slugs": [
+    "올드보이"
+   ],
    "title": "올드보이",
    "year": 2003,
    "min": 116,
@@ -6024,7 +6686,9 @@
   },
   {
    "slug": "옴-샨티-옴",
-   "name": "옴 샨티 옴",
+   "slugs": [
+    "옴-샨티-옴"
+   ],
    "title": "옴 샨티 옴",
    "year": 2007,
    "min": 169,
@@ -6036,7 +6700,9 @@
   },
   {
    "slug": "와일드-씽-코미디-영화",
-   "name": "와일드 씽 (코미디 영화)",
+   "slugs": [
+    "와일드-씽-코미디-영화"
+   ],
    "title": "와일드 씽",
    "year": 1998,
    "min": 108,
@@ -6049,7 +6715,9 @@
   },
   {
    "slug": "와일드-호스-나인-할리우드-영화",
-   "name": "와일드 호스 나인 (할리우드 영화)",
+   "slugs": [
+    "와일드-호스-나인-할리우드-영화"
+   ],
    "title": "와일드 호스 나인",
    "year": 2026,
    "min": 117,
@@ -6064,7 +6732,9 @@
   },
   {
    "slug": "와호장룡-crouching-tiger-hidden-dragon-2000",
-   "name": "와호장룡 (Crouching Tiger, Hidden Dragon, 2000)",
+   "slugs": [
+    "와호장룡-crouching-tiger-hidden-dragon-2000"
+   ],
    "title": "와호장룡",
    "year": 2000,
    "min": 115,
@@ -6080,7 +6750,9 @@
   },
   {
    "slug": "완득이",
-   "name": "완득이",
+   "slugs": [
+    "완득이"
+   ],
    "title": "완득이",
    "year": 2011,
    "min": 110,
@@ -6092,7 +6764,9 @@
   },
   {
    "slug": "왕의-남자",
-   "name": "왕의 남자",
+   "slugs": [
+    "왕의-남자"
+   ],
    "title": "왕의 남자",
    "year": 2005,
    "min": 119,
@@ -6105,7 +6779,9 @@
   },
   {
    "slug": "용서받지-못한-자",
-   "name": "용서받지 못한 자",
+   "slugs": [
+    "용서받지-못한-자"
+   ],
    "title": "용서받지 못한 자",
    "year": 1992,
    "min": 130,
@@ -6117,7 +6793,9 @@
   },
   {
    "slug": "용쟁호투",
-   "name": "용쟁호투",
+   "slugs": [
+    "용쟁호투"
+   ],
    "title": "용쟁호투",
    "year": 1973,
    "min": 98,
@@ -6129,7 +6807,9 @@
   },
   {
    "slug": "용형호제-2",
-   "name": "용형호제 2",
+   "slugs": [
+    "용형호제-2"
+   ],
    "title": "용형호제 2",
    "year": 1991,
    "min": 106,
@@ -6142,7 +6822,9 @@
   },
   {
    "slug": "우게츠-이야기",
-   "name": "우게츠 이야기",
+   "slugs": [
+    "우게츠-이야기"
+   ],
    "title": "우게쓰 이야기",
    "year": 1953,
    "min": 96,
@@ -6154,8 +6836,10 @@
   },
   {
    "slug": "우리가-빛이라-상상하는-모든-것",
-   "name": "우리가 빛이라 상상하는 모든 것",
-   "title": "빛으로 상상하는 모든 것",
+   "slugs": [
+    "우리가-빛이라-상상하는-모든-것"
+   ],
+   "title": "우리가 빛이라 상상하는 모든 것",
    "year": 2024,
    "min": 118,
    "countries": [
@@ -6166,7 +6850,9 @@
   },
   {
    "slug": "우리가-잃어버릴-청춘",
-   "name": "우리가 잃어버릴 청춘",
+   "slugs": [
+    "우리가-잃어버릴-청춘"
+   ],
    "title": "우리가 잃어버릴 청춘",
    "year": 2013,
    "min": 131,
@@ -6178,7 +6864,9 @@
   },
   {
    "slug": "우리들의-일기",
-   "name": "우리들의 일기",
+   "slugs": [
+    "우리들의-일기"
+   ],
    "title": "우리들의 일기",
    "year": 2017,
    "min": 94,
@@ -6190,7 +6878,9 @@
   },
   {
    "slug": "워낭소리",
-   "name": "워낭소리",
+   "slugs": [
+    "워낭소리"
+   ],
    "title": "워낭소리",
    "year": 2008,
    "min": 78,
@@ -6202,7 +6892,9 @@
   },
   {
    "slug": "원더풀-라이프",
-   "name": "원더풀 라이프",
+   "slugs": [
+    "원더풀-라이프"
+   ],
    "title": "원더풀 라이프",
    "year": 1998,
    "min": 118,
@@ -6214,7 +6906,9 @@
   },
   {
    "slug": "원스",
-   "name": "원스",
+   "slugs": [
+    "원스"
+   ],
    "title": "원스",
    "year": 2007,
    "min": 86,
@@ -6226,7 +6920,9 @@
   },
   {
    "slug": "월-e",
-   "name": "월-E",
+   "slugs": [
+    "월-e"
+   ],
    "title": "월-E",
    "year": 2008,
    "min": 98,
@@ -6238,7 +6934,9 @@
   },
   {
    "slug": "웨딩-싱어",
-   "name": "웨딩 싱어",
+   "slugs": [
+    "웨딩-싱어"
+   ],
    "title": "웨딩 싱어",
    "year": 1998,
    "min": 91,
@@ -6250,7 +6948,9 @@
   },
   {
    "slug": "웰컴-투-동막골",
-   "name": "웰컴 투 동막골",
+   "slugs": [
+    "웰컴-투-동막골"
+   ],
    "title": "웰컴 투 동막골",
    "year": 2005,
    "min": 133,
@@ -6262,7 +6962,9 @@
   },
   {
    "slug": "위플래쉬",
-   "name": "위플래쉬",
+   "slugs": [
+    "위플래쉬"
+   ],
    "title": "위플래쉬",
    "year": 2014,
    "min": 106,
@@ -6275,7 +6977,10 @@
   },
   {
    "slug": "유-캔-씨-에브리씽",
-   "name": "유 캔 씨 에브리씽",
+   "slugs": [
+    "유-캔-씨-에브리씽",
+    "you-can-see-everything-film"
+   ],
    "title": "유 캔 씨 에브리씽",
    "year": 2026,
    "min": 174,
@@ -6287,7 +6992,9 @@
   },
   {
    "slug": "유랑지구",
-   "name": "유랑지구",
+   "slugs": [
+    "유랑지구"
+   ],
    "title": "유랑지구",
    "year": 2019,
    "min": 125,
@@ -6299,7 +7006,9 @@
   },
   {
    "slug": "유브-갓-메일",
-   "name": "유브 갓 메일",
+   "slugs": [
+    "유브-갓-메일"
+   ],
    "title": "유브 갓 메일",
    "year": 1998,
    "min": 114,
@@ -6312,7 +7021,9 @@
   },
   {
    "slug": "유주얼-서스펙트",
-   "name": "유주얼 서스펙트",
+   "slugs": [
+    "유주얼-서스펙트"
+   ],
    "title": "유주얼 서스펙트",
    "year": 1995,
    "min": 106,
@@ -6324,7 +7035,9 @@
   },
   {
    "slug": "은하해방전선",
-   "name": "은하해방전선",
+   "slugs": [
+    "은하해방전선"
+   ],
    "title": "은하해방전선",
    "year": 2007,
    "min": 85,
@@ -6336,7 +7049,9 @@
   },
   {
    "slug": "음식남녀",
-   "name": "음식남녀",
+   "slugs": [
+    "음식남녀"
+   ],
    "title": "음식남녀",
    "year": 1994,
    "min": 123,
@@ -6349,7 +7064,9 @@
   },
   {
    "slug": "이레이저헤드",
-   "name": "이레이저헤드",
+   "slugs": [
+    "이레이저헤드"
+   ],
    "title": "이레이저 헤드",
    "year": 1977,
    "min": 89,
@@ -6361,20 +7078,24 @@
   },
   {
    "slug": "이별계약",
-   "name": "이별계약",
+   "slugs": [
+    "이별계약"
+   ],
    "title": "이별계약",
    "year": 2013,
    "min": 101,
    "countries": [
-    "중화인민공화국",
-    "대한민국"
+    "대한민국",
+    "중화인민공화국"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EC%9D%B4%EB%B3%84%EA%B3%84%EC%95%BD",
    "qid": "Q10792815"
   },
   {
    "slug": "이브의-모든-것",
-   "name": "이브의 모든 것",
+   "slugs": [
+    "이브의-모든-것"
+   ],
    "title": "이브의 모든 것",
    "year": 1950,
    "min": 138,
@@ -6387,7 +7108,9 @@
   },
   {
    "slug": "이웃집-토토로",
-   "name": "이웃집 토토로",
+   "slugs": [
+    "이웃집-토토로"
+   ],
    "title": "이웃집 토토로",
    "year": 1988,
    "min": 86,
@@ -6399,7 +7122,9 @@
   },
   {
    "slug": "이중-배상",
-   "name": "이중 배상",
+   "slugs": [
+    "이중-배상"
+   ],
    "title": "이중 배상",
    "year": 1944,
    "min": 107,
@@ -6412,7 +7137,9 @@
   },
   {
    "slug": "인디펜던스-데이",
-   "name": "인디펜던스 데이",
+   "slugs": [
+    "인디펜던스-데이"
+   ],
    "title": "인디펜던스 데이",
    "year": 1996,
    "min": 145,
@@ -6424,7 +7151,9 @@
   },
   {
    "slug": "인비저블-게스트",
-   "name": "인비저블 게스트",
+   "slugs": [
+    "인비저블-게스트"
+   ],
    "title": "인비저블 게스트",
    "year": 2016,
    "min": 106,
@@ -6437,7 +7166,9 @@
   },
   {
    "slug": "인사이드-아웃",
-   "name": "인사이드 아웃",
+   "slugs": [
+    "인사이드-아웃"
+   ],
    "title": "인사이드 아웃",
    "year": 2015,
    "min": 94,
@@ -6449,7 +7180,9 @@
   },
   {
    "slug": "인사이드-아웃-2",
-   "name": "인사이드 아웃 2",
+   "slugs": [
+    "인사이드-아웃-2"
+   ],
    "title": "인사이드 아웃 2",
    "year": 2024,
    "min": 96,
@@ -6461,7 +7194,9 @@
   },
   {
    "slug": "인사이드-잡",
-   "name": "인사이드 잡",
+   "slugs": [
+    "인사이드-잡"
+   ],
    "title": "인사이드 잡",
    "year": 2010,
    "min": 105,
@@ -6473,7 +7208,9 @@
   },
   {
    "slug": "인생",
-   "name": "인생",
+   "slugs": [
+    "인생"
+   ],
    "title": "인생",
    "year": 1994,
    "min": 132,
@@ -6486,7 +7223,9 @@
   },
   {
    "slug": "인생은-아름다워",
-   "name": "인생은 아름다워",
+   "slugs": [
+    "인생은-아름다워"
+   ],
    "title": "인생은 아름다워",
    "year": 1997,
    "min": 116,
@@ -6498,7 +7237,9 @@
   },
   {
    "slug": "인시디어스-그들이-넘어왔다",
-   "name": "인시디어스: 그들이 넘어왔다",
+   "slugs": [
+    "인시디어스-그들이-넘어왔다"
+   ],
    "title": "인시디어스: 그들이 넘어왔다",
    "year": 2026,
    "min": 106,
@@ -6512,7 +7253,9 @@
   },
   {
    "slug": "인정사정-볼-것-없다",
-   "name": "인정사정 볼 것 없다",
+   "slugs": [
+    "인정사정-볼-것-없다"
+   ],
    "title": "인정사정 볼 것 없다",
    "year": 1999,
    "min": 112,
@@ -6524,7 +7267,9 @@
   },
   {
    "slug": "인터스텔라",
-   "name": "인터스텔라",
+   "slugs": [
+    "인터스텔라"
+   ],
    "title": "인터스텔라",
    "year": 2014,
    "min": 169,
@@ -6538,7 +7283,9 @@
   },
   {
    "slug": "인턴",
-   "name": "인턴",
+   "slugs": [
+    "인턴"
+   ],
    "title": "인턴",
    "year": 2015,
    "min": 121,
@@ -6549,19 +7296,10 @@
    "qid": "Q18151084"
   },
   {
-   "slug": "일주일간-친구-중국-영화",
-   "name": "일주일간 친구 (중국 영화)",
-   "title": "일주일간 친구",
-   "year": 2017,
-   "min": 120,
-   "countries": [
-    "일본"
-   ],
-   "qid": "Q27959308"
-  },
-  {
    "slug": "잃어버린-주말",
-   "name": "잃어버린 주말",
+   "slugs": [
+    "잃어버린-주말"
+   ],
    "title": "잃어버린 주말",
    "year": 1945,
    "min": 101,
@@ -6573,7 +7311,9 @@
   },
   {
    "slug": "잊혀진-사람들-los-olvidados",
-   "name": "잊혀진 사람들 (Los Olvidados)",
+   "slugs": [
+    "잊혀진-사람들-los-olvidados"
+   ],
    "title": "잊혀진 사람들",
    "year": 1950,
    "min": 77,
@@ -6585,7 +7325,9 @@
   },
   {
    "slug": "자전거-도둑",
-   "name": "자전거 도둑",
+   "slugs": [
+    "자전거-도둑"
+   ],
    "title": "자전거 도둑",
    "year": 1948,
    "min": 90,
@@ -6597,7 +7339,9 @@
   },
   {
    "slug": "작은-마을의-봄",
-   "name": "작은 마을의 봄",
+   "slugs": [
+    "작은-마을의-봄"
+   ],
    "title": "작은 마을의 봄",
    "year": 1948,
    "min": 93,
@@ -6609,7 +7353,9 @@
   },
   {
    "slug": "잔느-딜망",
-   "name": "잔느 딜망",
+   "slugs": [
+    "잔느-딜망"
+   ],
    "title": "잔느 딜망",
    "year": 1975,
    "min": 201,
@@ -6623,7 +7369,9 @@
   },
   {
    "slug": "장난스런-키스",
-   "name": "장난스런 키스",
+   "slugs": [
+    "장난스런-키스"
+   ],
    "title": "장난스런 키스",
    "year": 2019,
    "min": 122,
@@ -6636,7 +7384,9 @@
   },
   {
    "slug": "장손-오정민-감독-영화",
-   "name": "장손 (오정민 감독 영화)",
+   "slugs": [
+    "장손-오정민-감독-영화"
+   ],
    "title": "장손",
    "year": 2024,
    "min": 121,
@@ -6648,7 +7398,9 @@
   },
   {
    "slug": "장화-홍련",
-   "name": "장화, 홍련",
+   "slugs": [
+    "장화-홍련"
+   ],
    "title": "장화, 홍련",
    "year": 2003,
    "min": 110,
@@ -6660,7 +7412,9 @@
   },
   {
    "slug": "저수지의-개들",
-   "name": "저수지의 개들",
+   "slugs": [
+    "저수지의-개들"
+   ],
    "title": "저수지의 개들",
    "year": 1992,
    "min": 99,
@@ -6672,7 +7426,9 @@
   },
   {
    "slug": "접속",
-   "name": "접속",
+   "slugs": [
+    "접속"
+   ],
    "title": "접속",
    "year": 1997,
    "min": 105,
@@ -6684,7 +7440,9 @@
   },
   {
    "slug": "정무문",
-   "name": "정무문",
+   "slugs": [
+    "정무문"
+   ],
    "title": "정무문",
    "year": 1972,
    "min": 115,
@@ -6696,7 +7454,9 @@
   },
   {
    "slug": "제국의-역습",
-   "name": "제국의 역습",
+   "slugs": [
+    "제국의-역습"
+   ],
    "title": "제국의 역습",
    "year": 1980,
    "min": 124,
@@ -6708,7 +7468,9 @@
   },
   {
    "slug": "조제-호랑이-그리고-물고기들",
-   "name": "조제, 호랑이 그리고 물고기들",
+   "slugs": [
+    "조제-호랑이-그리고-물고기들"
+   ],
    "title": "조제, 호랑이 그리고 물고기들",
    "year": 2020,
    "min": 98,
@@ -6720,7 +7482,9 @@
   },
   {
    "slug": "족구왕",
-   "name": "족구왕",
+   "slugs": [
+    "족구왕"
+   ],
    "title": "족구왕",
    "year": 2013,
    "min": 104,
@@ -6733,11 +7497,12 @@
   },
   {
    "slug": "죠스",
-   "name": "죠스",
+   "slugs": [
+    "죠스"
+   ],
    "title": "죠스",
    "year": 1975,
    "min": 130,
-   "cuts": true,
    "countries": [
     "미국"
    ],
@@ -6746,7 +7511,9 @@
   },
   {
    "slug": "주온",
-   "name": "주온",
+   "slugs": [
+    "주온"
+   ],
    "title": "주온",
    "year": 2002,
    "min": 92,
@@ -6758,7 +7525,9 @@
   },
   {
    "slug": "주토피아",
-   "name": "주토피아",
+   "slugs": [
+    "주토피아"
+   ],
    "title": "주토피아",
    "year": 2016,
    "min": 108,
@@ -6770,7 +7539,9 @@
   },
   {
    "slug": "주토피아-2",
-   "name": "주토피아 2",
+   "slugs": [
+    "주토피아-2"
+   ],
    "title": "주토피아 2",
    "year": 2025,
    "min": 108,
@@ -6783,8 +7554,10 @@
   },
   {
    "slug": "중경삼림",
-   "name": "중경삼림",
-   "title": "중경삼림 리마스터링",
+   "slugs": [
+    "중경삼림"
+   ],
+   "title": "중경삼림",
    "year": 1994,
    "min": 102,
    "countries": [
@@ -6795,7 +7568,9 @@
   },
   {
    "slug": "쥬라기-공원",
-   "name": "쥬라기 공원",
+   "slugs": [
+    "쥬라기-공원"
+   ],
    "title": "쥬라기 공원",
    "year": 1993,
    "min": 127,
@@ -6807,7 +7582,9 @@
   },
   {
    "slug": "쥬만지",
-   "name": "쥬만지",
+   "slugs": [
+    "쥬만지"
+   ],
    "title": "쥬만지",
    "year": 1995,
    "min": 101,
@@ -6819,7 +7596,9 @@
   },
   {
    "slug": "증오",
-   "name": "증오",
+   "slugs": [
+    "증오"
+   ],
    "title": "증오",
    "year": 1995,
    "min": 96,
@@ -6832,7 +7611,9 @@
   },
   {
    "slug": "지금-만나러-갑니다-2004년작",
-   "name": "지금, 만나러 갑니다 (2004년작)",
+   "slugs": [
+    "지금-만나러-갑니다-2004년작"
+   ],
    "title": "지금, 만나러 갑니다",
    "year": 2004,
    "min": 119,
@@ -6844,7 +7625,9 @@
   },
   {
    "slug": "지상의-별처럼",
-   "name": "지상의 별처럼",
+   "slugs": [
+    "지상의-별처럼"
+   ],
    "title": "지상의 별처럼",
    "year": 2007,
    "min": 165,
@@ -6856,7 +7639,9 @@
   },
   {
    "slug": "지슬-끝나지-않은-세월-2",
-   "name": "지슬 - 끝나지 않은 세월 2",
+   "slugs": [
+    "지슬-끝나지-않은-세월-2"
+   ],
    "title": "지슬: 끝나지 않은 세월 2",
    "year": 2012,
    "min": 108,
@@ -6868,11 +7653,13 @@
   },
   {
    "slug": "지옥의-묵시록",
-   "name": "지옥의 묵시록",
+   "slugs": [
+    "지옥의-묵시록"
+   ],
    "title": "지옥의 묵시록",
    "year": 1979,
-   "min": 202,
-   "cuts": true,
+   "min": 147,
+   "long": 202,
    "countries": [
     "미국"
    ],
@@ -6881,7 +7668,9 @@
   },
   {
    "slug": "지존무상",
-   "name": "지존무상",
+   "slugs": [
+    "지존무상"
+   ],
    "title": "지존무상",
    "year": 1989,
    "min": 127,
@@ -6893,7 +7682,9 @@
   },
   {
    "slug": "찬실이는-복도-많지-lucky-chan-sil",
-   "name": "찬실이는 복도 많지 (Lucky Chan-sil)",
+   "slugs": [
+    "찬실이는-복도-많지-lucky-chan-sil"
+   ],
    "title": "찬실이는 복도 많지",
    "year": 2020,
    "min": 96,
@@ -6906,7 +7697,9 @@
   },
   {
    "slug": "천년여우-여우비",
-   "name": "천년여우 여우비",
+   "slugs": [
+    "천년여우-여우비"
+   ],
    "title": "천년여우 여우비",
    "year": 2007,
    "min": 85,
@@ -6918,7 +7711,9 @@
   },
   {
    "slug": "천사의-알",
-   "name": "천사의 알",
+   "slugs": [
+    "천사의-알"
+   ],
    "title": "천사의 알",
    "year": 1985,
    "min": 71,
@@ -6930,7 +7725,9 @@
   },
   {
    "slug": "첨밀밀",
-   "name": "첨밀밀",
+   "slugs": [
+    "첨밀밀"
+   ],
    "title": "첨밀밀",
    "year": 1996,
    "min": 118,
@@ -6942,7 +7739,9 @@
   },
   {
    "slug": "첩혈쌍웅",
-   "name": "첩혈쌍웅",
+   "slugs": [
+    "첩혈쌍웅"
+   ],
    "title": "첩혈쌍웅",
    "year": 1989,
    "min": 107,
@@ -6954,7 +7753,9 @@
   },
   {
    "slug": "청설",
-   "name": "청설",
+   "slugs": [
+    "청설"
+   ],
    "title": "청설",
    "year": 2009,
    "min": 109,
@@ -6966,7 +7767,9 @@
   },
   {
    "slug": "초속-5센티미터",
-   "name": "초속 5센티미터",
+   "slugs": [
+    "초속-5센티미터"
+   ],
    "title": "초속 5센티미터",
    "year": 2007,
    "min": 63,
@@ -6978,7 +7781,9 @@
   },
   {
    "slug": "추격자",
-   "name": "추격자",
+   "slugs": [
+    "추격자"
+   ],
    "title": "추격자",
    "year": 2008,
    "min": 123,
@@ -6990,7 +7795,9 @@
   },
   {
    "slug": "추억은-방울방울",
-   "name": "추억은 방울방울",
+   "slugs": [
+    "추억은-방울방울"
+   ],
    "title": "추억은 방울방울",
    "year": 1991,
    "min": 118,
@@ -7002,7 +7809,9 @@
   },
   {
    "slug": "취권",
-   "name": "취권",
+   "slugs": [
+    "취권"
+   ],
    "title": "취권",
    "year": 1978,
    "min": 110,
@@ -7014,7 +7823,9 @@
   },
   {
    "slug": "취화선",
-   "name": "취화선",
+   "slugs": [
+    "취화선"
+   ],
    "title": "취화선",
    "year": 2002,
    "min": 117,
@@ -7026,7 +7837,9 @@
   },
   {
    "slug": "치킨-런-너겟의-탄생",
-   "name": "치킨 런: 너겟의 탄생",
+   "slugs": [
+    "치킨-런-너겟의-탄생"
+   ],
    "title": "치킨 런: 너겟의 탄생",
    "year": 2023,
    "min": 97,
@@ -7040,7 +7853,9 @@
   },
   {
    "slug": "치히로-상",
-   "name": "치히로 상",
+   "slugs": [
+    "치히로-상"
+   ],
    "title": "치히로 상",
    "year": 2023,
    "min": 131,
@@ -7052,7 +7867,9 @@
   },
   {
    "slug": "카메라를-멈추면-안-돼",
-   "name": "카메라를 멈추면 안 돼!",
+   "slugs": [
+    "카메라를-멈추면-안-돼"
+   ],
    "title": "카메라를 멈추면 안 돼!",
    "year": 2017,
    "min": 96,
@@ -7064,7 +7881,9 @@
   },
   {
    "slug": "카모메-식당",
-   "name": "카모메 식당",
+   "slugs": [
+    "카모메-식당"
+   ],
    "title": "카모메 식당",
    "year": 2006,
    "min": 102,
@@ -7076,7 +7895,9 @@
   },
   {
    "slug": "카사블랑카",
-   "name": "카사블랑카",
+   "slugs": [
+    "카사블랑카"
+   ],
    "title": "카사블랑카",
    "year": 1942,
    "min": 102,
@@ -7088,7 +7909,9 @@
   },
   {
    "slug": "케이-팩스",
-   "name": "케이 팩스",
+   "slugs": [
+    "케이-팩스"
+   ],
    "title": "케이 팩스",
    "year": 2001,
    "min": 120,
@@ -7102,7 +7925,9 @@
   },
   {
    "slug": "케이팝-데몬-헌터스",
-   "name": "케이팝 데몬 헌터스",
+   "slugs": [
+    "케이팝-데몬-헌터스"
+   ],
    "title": "케이팝 데몬 헌터스",
    "year": 2025,
    "min": 95,
@@ -7114,7 +7939,9 @@
   },
   {
    "slug": "코러스",
-   "name": "코러스",
+   "slugs": [
+    "코러스"
+   ],
    "title": "코러스",
    "year": 2004,
    "min": 93,
@@ -7127,20 +7954,24 @@
   },
   {
    "slug": "코코",
-   "name": "코코",
+   "slugs": [
+    "코코"
+   ],
    "title": "코코",
    "year": 2017,
    "min": 109,
    "countries": [
-    "멕시코",
-    "미국"
+    "미국",
+    "멕시코"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%EC%BD%94%EC%BD%94_(%EC%98%81%ED%99%94)",
    "qid": "Q5815826"
   },
   {
    "slug": "콘택트-영화",
-   "name": "콘택트 (영화)",
+   "slugs": [
+    "콘택트-영화"
+   ],
    "title": "콘택트",
    "year": 1997,
    "min": 149,
@@ -7152,7 +7983,9 @@
   },
   {
    "slug": "콜",
-   "name": "콜",
+   "slugs": [
+    "콜"
+   ],
    "title": "콜",
    "year": 2020,
    "min": 112,
@@ -7165,7 +7998,9 @@
   },
   {
    "slug": "콜럼버스",
-   "name": "콜럼버스",
+   "slugs": [
+    "콜럼버스"
+   ],
    "title": "콜럼버스",
    "year": 2017,
    "min": 100,
@@ -7177,7 +8012,9 @@
   },
   {
    "slug": "쿵푸-허슬",
-   "name": "쿵푸 허슬",
+   "slugs": [
+    "쿵푸-허슬"
+   ],
    "title": "쿵푸 허슬",
    "year": 2004,
    "min": 99,
@@ -7190,7 +8027,9 @@
   },
   {
    "slug": "큐어",
-   "name": "큐어",
+   "slugs": [
+    "큐어"
+   ],
    "title": "큐어",
    "year": 1997,
    "min": 107,
@@ -7202,7 +8041,9 @@
   },
   {
    "slug": "크레이지-리치-아시안",
-   "name": "크레이지 리치 아시안",
+   "slugs": [
+    "크레이지-리치-아시안"
+   ],
    "title": "크레이지 리치 아시안",
    "year": 2018,
    "min": 116,
@@ -7213,21 +8054,10 @@
    "qid": "Q29588623"
   },
   {
-   "slug": "크리스마스에-기적을-만날-확률",
-   "name": "크리스마스에 기적을 만날 확률",
-   "title": "크리스마스에 기적을 만날 확률",
-   "year": 2003,
-   "min": 93,
-   "cuts": true,
-   "countries": [
-    "일본"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4%EC%97%90_%EA%B8%B0%EC%A0%81%EC%9D%84_%EB%A7%8C%EB%82%A0_%ED%99%95%EB%A5%A0",
-   "qid": "Q917278"
-  },
-  {
    "slug": "클라우스",
-   "name": "클라우스",
+   "slugs": [
+    "클라우스"
+   ],
    "title": "클라우스",
    "year": 2019,
    "min": 96,
@@ -7239,7 +8069,9 @@
   },
   {
    "slug": "클래식-2003년-한국-영화",
-   "name": "클래식 (2003년 한국 영화)",
+   "slugs": [
+    "클래식-2003년-한국-영화"
+   ],
    "title": "클래식",
    "year": 2003,
    "min": 127,
@@ -7251,7 +8083,9 @@
   },
   {
    "slug": "클로버필드-10번지",
-   "name": "클로버필드 10번지",
+   "slugs": [
+    "클로버필드-10번지"
+   ],
    "title": "클로버필드 10번지",
    "year": 2016,
    "min": 103,
@@ -7263,7 +8097,9 @@
   },
   {
    "slug": "킹-오브-킹스-애니메이션",
-   "name": "킹 오브 킹스 (애니메이션)",
+   "slugs": [
+    "킹-오브-킹스-애니메이션"
+   ],
    "title": "킹 오브 킹스",
    "year": 2025,
    "min": 101,
@@ -7276,7 +8112,9 @@
   },
   {
    "slug": "킹콩-1933년-영화",
-   "name": "킹콩 (1933년 영화)",
+   "slugs": [
+    "킹콩-1933년-영화"
+   ],
    "title": "킹콩",
    "year": 1933,
    "min": 100,
@@ -7288,7 +8126,9 @@
   },
   {
    "slug": "타락천사",
-   "name": "타락천사",
+   "slugs": [
+    "타락천사"
+   ],
    "title": "타락천사",
    "year": 1995,
    "min": 91,
@@ -7300,7 +8140,9 @@
   },
   {
    "slug": "타이타닉",
-   "name": "타이타닉",
+   "slugs": [
+    "타이타닉"
+   ],
    "title": "타이타닉",
    "year": 1997,
    "min": 194,
@@ -7312,7 +8154,9 @@
   },
   {
    "slug": "타인의-삶",
-   "name": "타인의 삶",
+   "slugs": [
+    "타인의-삶"
+   ],
    "title": "타인의 삶",
    "year": 2006,
    "min": 137,
@@ -7324,7 +8168,9 @@
   },
   {
    "slug": "태극기-휘날리며",
-   "name": "태극기 휘날리며",
+   "slugs": [
+    "태극기-휘날리며"
+   ],
    "title": "태극기 휘날리며",
    "year": 2004,
    "min": 143,
@@ -7336,7 +8182,9 @@
   },
   {
    "slug": "태풍이-지나가고",
-   "name": "태풍이 지나가고",
+   "slugs": [
+    "태풍이-지나가고"
+   ],
    "title": "태풍이 지나가고",
    "year": 2016,
    "min": 117,
@@ -7348,7 +8196,9 @@
   },
   {
    "slug": "택시-드라이버",
-   "name": "택시 드라이버",
+   "slugs": [
+    "택시-드라이버"
+   ],
    "title": "택시 드라이버",
    "year": 1976,
    "min": 114,
@@ -7360,7 +8210,9 @@
   },
   {
    "slug": "택시운전사",
-   "name": "택시운전사",
+   "slugs": [
+    "택시운전사"
+   ],
    "title": "택시운전사",
    "year": 2017,
    "min": 137,
@@ -7373,7 +8225,9 @@
   },
   {
    "slug": "터미네이터",
-   "name": "터미네이터",
+   "slugs": [
+    "터미네이터"
+   ],
    "title": "터미네이터",
    "year": 1984,
    "min": 107,
@@ -7387,8 +8241,10 @@
   },
   {
    "slug": "터미네이터-2-심판의-날",
-   "name": "터미네이터 2: 심판의 날",
-   "title": "터미네이터 2: 심판의 날",
+   "slugs": [
+    "터미네이터-2-심판의-날"
+   ],
+   "title": "터미네이터 2",
    "year": 1991,
    "min": 137,
    "countries": [
@@ -7399,20 +8255,10 @@
    "qid": "Q170564"
   },
   {
-   "slug": "토이-스토리",
-   "name": "토이 스토리",
-   "title": "토이 스토리",
-   "year": 1995,
-   "min": 80,
-   "countries": [
-    "미국"
-   ],
-   "wiki": "https://ko.wikipedia.org/wiki/%ED%86%A0%EC%9D%B4_%EC%8A%A4%ED%86%A0%EB%A6%AC",
-   "qid": "Q171048"
-  },
-  {
    "slug": "토이-스토리-2",
-   "name": "토이 스토리 2",
+   "slugs": [
+    "토이-스토리-2"
+   ],
    "title": "토이 스토리 2",
    "year": 1999,
    "min": 92,
@@ -7425,7 +8271,10 @@
   },
   {
    "slug": "토이-스토리-영화",
-   "name": "토이 스토리 (영화)",
+   "slugs": [
+    "토이-스토리-영화",
+    "토이-스토리"
+   ],
    "title": "토이 스토리",
    "year": 1995,
    "min": 80,
@@ -7437,7 +8286,9 @@
   },
   {
    "slug": "투야의-결혼",
-   "name": "〈투야의 결혼〉",
+   "slugs": [
+    "투야의-결혼"
+   ],
    "title": "투야의 결혼",
    "year": 2006,
    "min": 96,
@@ -7449,7 +8300,9 @@
   },
   {
    "slug": "트루먼-쇼",
-   "name": "트루먼 쇼",
+   "slugs": [
+    "트루먼-쇼"
+   ],
    "title": "트루먼 쇼",
    "year": 1998,
    "min": 99,
@@ -7462,7 +8315,9 @@
   },
   {
    "slug": "파닥파닥",
-   "name": "파닥파닥",
+   "slugs": [
+    "파닥파닥"
+   ],
    "title": "파닥파닥",
    "year": 2012,
    "min": 78,
@@ -7474,7 +8329,9 @@
   },
   {
    "slug": "파리-13구",
-   "name": "파리, 13구",
+   "slugs": [
+    "파리-13구"
+   ],
    "title": "파리, 13구",
    "year": 2021,
    "min": 106,
@@ -7486,7 +8343,9 @@
   },
   {
    "slug": "파리-텍사스",
-   "name": "파리, 텍사스",
+   "slugs": [
+    "파리-텍사스"
+   ],
    "title": "파리, 텍사스",
    "year": 1984,
    "min": 147,
@@ -7500,7 +8359,9 @@
   },
   {
    "slug": "파묘",
-   "name": "파묘",
+   "slugs": [
+    "파묘"
+   ],
    "title": "파묘",
    "year": 2024,
    "min": 134,
@@ -7512,7 +8373,9 @@
   },
   {
    "slug": "파수꾼-bleak-night",
-   "name": "파수꾼 (Bleak Night)",
+   "slugs": [
+    "파수꾼-bleak-night"
+   ],
    "title": "파수꾼",
    "year": 2010,
    "min": 116,
@@ -7524,7 +8387,9 @@
   },
   {
    "slug": "파이트-클럽",
-   "name": "파이트 클럽",
+   "slugs": [
+    "파이트-클럽"
+   ],
    "title": "파이트 클럽",
    "year": 1999,
    "min": 139,
@@ -7537,7 +8402,9 @@
   },
   {
    "slug": "판의-미로",
-   "name": "판의 미로",
+   "slugs": [
+    "판의-미로"
+   ],
    "title": "판의 미로",
    "year": 2006,
    "min": 119,
@@ -7549,7 +8416,9 @@
   },
   {
    "slug": "패왕별희",
-   "name": "〈패왕별희〉",
+   "slugs": [
+    "패왕별희"
+   ],
    "title": "패왕별희",
    "year": 1993,
    "min": 171,
@@ -7561,7 +8430,9 @@
   },
   {
    "slug": "퍼펙트-데이즈",
-   "name": "퍼펙트 데이즈",
+   "slugs": [
+    "퍼펙트-데이즈"
+   ],
    "title": "퍼펙트 데이즈",
    "year": 2023,
    "min": 123,
@@ -7575,7 +8446,9 @@
   },
   {
    "slug": "퍼펙트-블루",
-   "name": "퍼펙트 블루",
+   "slugs": [
+    "퍼펙트-블루"
+   ],
    "title": "퍼펙트 블루",
    "year": 1997,
    "min": 81,
@@ -7587,7 +8460,9 @@
   },
   {
    "slug": "펄프-픽션",
-   "name": "펄프 픽션",
+   "slugs": [
+    "펄프-픽션"
+   ],
    "title": "펄프 픽션",
    "year": 1994,
    "min": 154,
@@ -7600,7 +8475,9 @@
   },
   {
    "slug": "페르소나",
-   "name": "페르소나",
+   "slugs": [
+    "페르소나"
+   ],
    "title": "페르소나",
    "year": 1966,
    "min": 84,
@@ -7612,7 +8489,9 @@
   },
   {
    "slug": "포레스트-검프",
-   "name": "포레스트 검프",
+   "slugs": [
+    "포레스트-검프"
+   ],
    "title": "포레스트 검프",
    "year": 1994,
    "min": 142,
@@ -7624,19 +8503,10 @@
    "qid": "Q134773"
   },
   {
-   "slug": "폭설-미스터리-영화",
-   "name": "폭설 (미스터리 영화)",
-   "title": "폭설",
-   "year": 2018,
-   "min": 112,
-   "countries": [
-    "중화인민공화국"
-   ],
-   "qid": "Q65053817"
-  },
-  {
    "slug": "폴리스-스토리",
-   "name": "폴리스 스토리",
+   "slugs": [
+    "폴리스-스토리"
+   ],
    "title": "폴리스 스토리",
    "year": 1985,
    "min": 96,
@@ -7649,7 +8519,9 @@
   },
   {
    "slug": "퐁네프의-연인들",
-   "name": "퐁네프의 연인들",
+   "slugs": [
+    "퐁네프의-연인들"
+   ],
    "title": "퐁네프의 연인들",
    "year": 1991,
    "min": 125,
@@ -7661,7 +8533,9 @@
   },
   {
    "slug": "프렌치-수프",
-   "name": "프렌치 수프",
+   "slugs": [
+    "프렌치-수프"
+   ],
    "title": "프렌치 수프",
    "year": 2023,
    "min": 134,
@@ -7673,7 +8547,9 @@
   },
   {
    "slug": "피에타",
-   "name": "피에타",
+   "slugs": [
+    "피에타"
+   ],
    "title": "피에타",
    "year": 2012,
    "min": 104,
@@ -7685,8 +8561,10 @@
   },
   {
    "slug": "피케이-별에서-온-얼간이",
-   "name": "피케이 : 별에서 온 얼간이",
-   "title": "피케이 : 별에서 온 얼간이",
+   "slugs": [
+    "피케이-별에서-온-얼간이"
+   ],
+   "title": "피케이: 별에서 온 얼간이",
    "year": 2014,
    "min": 153,
    "countries": [
@@ -7697,7 +8575,9 @@
   },
   {
    "slug": "하나도-빠짐없이-not-one-less-1999",
-   "name": "하나도 빠짐없이 (Not One Less, 1999)",
+   "slugs": [
+    "하나도-빠짐없이-not-one-less-1999"
+   ],
    "title": "책상 서랍 속의 동화",
    "year": 1999,
    "min": 106,
@@ -7710,7 +8590,9 @@
   },
   {
    "slug": "하나와-앨리스",
-   "name": "하나와 앨리스",
+   "slugs": [
+    "하나와-앨리스"
+   ],
    "title": "하나와 앨리스",
    "year": 2004,
    "min": 135,
@@ -7722,7 +8604,9 @@
   },
   {
    "slug": "학교-가는-길-a-long-way-to-school",
-   "name": "학교 가는 길 (A Long Way to School)",
+   "slugs": [
+    "학교-가는-길-a-long-way-to-school"
+   ],
    "title": "학교 가는 길",
    "year": 2007,
    "min": 81,
@@ -7734,7 +8618,9 @@
   },
   {
    "slug": "한공주",
-   "name": "한공주",
+   "slugs": [
+    "한공주"
+   ],
    "title": "한공주",
    "year": 2013,
    "min": 112,
@@ -7746,7 +8632,9 @@
   },
   {
    "slug": "한여름의-판타지아",
-   "name": "한여름의 판타지아",
+   "slugs": [
+    "한여름의-판타지아"
+   ],
    "title": "한여름의 판타지아",
    "year": 2014,
    "min": 96,
@@ -7758,11 +8646,12 @@
   },
   {
    "slug": "해리-포터와-마법사의-돌",
-   "name": "해리 포터와 마법사의 돌",
+   "slugs": [
+    "해리-포터와-마법사의-돌"
+   ],
    "title": "해리 포터와 마법사의 돌",
    "year": 2001,
    "min": 152,
-   "cuts": true,
    "countries": [
     "영국",
     "미국"
@@ -7773,7 +8662,9 @@
   },
   {
    "slug": "해리가-샐리를-만났을-때",
-   "name": "해리가 샐리를 만났을 때",
+   "slugs": [
+    "해리가-샐리를-만났을-때"
+   ],
    "title": "해리가 샐리를 만났을 때",
    "year": 1989,
    "min": 90,
@@ -7785,7 +8676,9 @@
   },
   {
    "slug": "해운대-2009년-영화",
-   "name": "해운대 (2009년 영화)",
+   "slugs": [
+    "해운대-2009년-영화"
+   ],
    "title": "해운대",
    "year": 2009,
    "min": 120,
@@ -7797,7 +8690,9 @@
   },
   {
    "slug": "해피-투게더-1997년-영화",
-   "name": "해피 투게더 (1997년 영화)",
+   "slugs": [
+    "해피-투게더-1997년-영화"
+   ],
    "title": "해피 투게더",
    "year": 1997,
    "min": 96,
@@ -7809,7 +8704,9 @@
   },
   {
    "slug": "향혼녀",
-   "name": "향혼녀",
+   "slugs": [
+    "향혼녀"
+   ],
    "title": "향혼녀",
    "year": 1993,
    "min": 105,
@@ -7821,7 +8718,9 @@
   },
   {
    "slug": "헤어질-결심",
-   "name": "헤어질 결심",
+   "slugs": [
+    "헤어질-결심"
+   ],
    "title": "헤어질 결심",
    "year": 2022,
    "min": 138,
@@ -7834,7 +8733,9 @@
   },
   {
    "slug": "헥스-마녀왕국-디즈니-애니메이션",
-   "name": "헥스: 마녀왕국 (디즈니 애니메이션)",
+   "slugs": [
+    "헥스-마녀왕국-디즈니-애니메이션"
+   ],
    "title": "헥스: 마녀왕국",
    "year": 2026,
    "min": 103,
@@ -7846,22 +8747,26 @@
   },
   {
    "slug": "헬리",
-   "name": "헬리",
+   "slugs": [
+    "헬리"
+   ],
    "title": "헬리",
    "year": 2013,
    "min": 105,
    "countries": [
+    "멕시코",
     "네덜란드 왕국",
     "독일",
-    "프랑스",
-    "멕시코"
+    "프랑스"
    ],
    "wiki": "https://ko.wikipedia.org/wiki/%ED%97%AC%EB%A6%AC",
    "qid": "Q12155649"
   },
   {
    "slug": "현기증",
-   "name": "현기증",
+   "slugs": [
+    "현기증"
+   ],
    "title": "현기증",
    "year": 1958,
    "min": 128,
@@ -7874,7 +8779,9 @@
   },
   {
    "slug": "호프",
-   "name": "호프",
+   "slugs": [
+    "호프"
+   ],
    "title": "호프",
    "year": 2026,
    "min": 157,
@@ -7888,7 +8795,9 @@
   },
   {
    "slug": "화씨-9-11",
-   "name": "화씨 9/11",
+   "slugs": [
+    "화씨-9-11"
+   ],
    "title": "화씨 9/11",
    "year": 2004,
    "min": 122,
@@ -7900,7 +8809,9 @@
   },
   {
    "slug": "화양연화",
-   "name": "화양연화",
+   "slugs": [
+    "화양연화"
+   ],
    "title": "화양연화",
    "year": 2000,
    "min": 98,
@@ -7914,7 +8825,9 @@
   },
   {
    "slug": "화차-2012년-영화",
-   "name": "화차 (2012년 영화)",
+   "slugs": [
+    "화차-2012년-영화"
+   ],
    "title": "화차",
    "year": 2012,
    "min": 117,
@@ -7926,7 +8839,9 @@
   },
   {
    "slug": "황비홍",
-   "name": "황비홍",
+   "slugs": [
+    "황비홍"
+   ],
    "title": "황비홍",
    "year": 1991,
    "min": 128,
@@ -7939,7 +8854,9 @@
   },
   {
    "slug": "황해",
-   "name": "황해",
+   "slugs": [
+    "황해"
+   ],
    "title": "황해",
    "year": 2010,
    "min": 156,
@@ -7952,7 +8869,9 @@
   },
   {
    "slug": "회로",
-   "name": "회로",
+   "slugs": [
+    "회로"
+   ],
    "title": "회로",
    "year": 2001,
    "min": 114,
@@ -7963,19 +8882,10 @@
    "qid": "Q196184"
   },
   {
-   "slug": "휴가",
-   "name": "휴가",
-   "title": "휴가",
-   "year": 2008,
-   "min": 115,
-   "countries": [
-    "일본"
-   ],
-   "qid": "Q20039684"
-  },
-  {
    "slug": "휴먼",
-   "name": "휴먼",
+   "slugs": [
+    "휴먼"
+   ],
    "title": "휴먼",
    "year": 2015,
    "min": 188,
@@ -7987,7 +8897,9 @@
   },
   {
    "slug": "흐르는-여정",
-   "name": "흐르는 여정",
+   "slugs": [
+    "흐르는-여정"
+   ],
    "title": "흐르는 여정",
    "year": 2025,
    "min": 125,
@@ -8000,7 +8912,9 @@
   },
   {
    "slug": "히로시마-내-사랑",
-   "name": "히로시마 내 사랑",
+   "slugs": [
+    "히로시마-내-사랑"
+   ],
    "title": "히로시마 내 사랑",
    "year": 1959,
    "min": 90,
@@ -8013,7 +8927,9 @@
   },
   {
    "slug": "你好-李焕英",
-   "name": "你好，李焕英",
+   "slugs": [
+    "你好-李焕英"
+   ],
    "title": "하이, 맘",
    "year": 2021,
    "min": 128,
@@ -8027,27 +8943,31 @@
  "missed": [
   {
    "name": "《북극의 눈물》",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "《아마존의 눈물》",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "공범자들",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "누들로드",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "다큐프라임",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
+  },
+  {
+   "name": "밤과 안개",
+   "why": "같은 제목 여럿"
   },
   {
    "name": "쇼아",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "스톱 메이킹 센스",
@@ -8059,7 +8979,7 @@
   },
   {
    "name": "울지마 톤즈",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "타이틱 풋 폴리스",
@@ -8067,7 +8987,7 @@
   },
   {
    "name": "플래닛 어스",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "플래닛 어스 2",
@@ -8087,11 +9007,15 @@
   },
   {
    "name": "O.J.: Made in America (2016)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "SCTV: 듣도 보도 못한 역대 최고의 쇼",
    "why": "못 찾음"
+  },
+  {
+   "name": "런",
+   "why": "같은 제목 여럿"
   },
   {
    "name": "서칭",
@@ -8115,15 +9039,15 @@
   },
   {
    "name": "넷플릭스",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "사유리",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "온다 (영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "입에 대한 앙케이트 (공포 영화)",
@@ -8135,7 +9059,7 @@
   },
   {
    "name": "주온 시리즈",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "주온: 원혼의 부름",
@@ -8147,7 +9071,7 @@
   },
   {
    "name": "테츠오",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "나니아 연대기: 마법사의 조카",
@@ -8167,15 +9091,15 @@
   },
   {
    "name": "앵그리버드 3: 버드 아일랜드를 지켜라!",
-   "why": "못 찾음"
+   "why": "길이 없음"
   },
   {
    "name": "웨어울프 (로버트 에거스 감독 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "젤다의 전설 (영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "쥬만지 신작",
@@ -8183,11 +9107,11 @@
   },
   {
    "name": "헝거게임: 50번째 추첨의 날",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Behemoth!",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "Zero A.D.: 그리스도의 탄생",
@@ -8219,7 +9143,7 @@
   },
   {
    "name": "극장판 치이카와: 인어 섬의 비밀",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "룩백",
@@ -8227,7 +9151,7 @@
   },
   {
    "name": "최종악장 울려라! 유포니엄",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "파프리카",
@@ -8235,11 +9159,11 @@
   },
   {
    "name": "오발탄",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "왕과 사는 남자",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "하녀",
@@ -8279,7 +9203,7 @@
   },
   {
    "name": "디즈니+",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "새해 복 많이 받으세요!",
@@ -8287,7 +9211,7 @@
   },
   {
    "name": "샤워 (영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "少年的你",
@@ -8295,7 +9219,7 @@
   },
   {
    "name": "애플 TV (앱)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "어쩌다 룸메이트",
@@ -8303,27 +9227,27 @@
   },
   {
    "name": "왓챠",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "작고 작은 나",
-   "why": "못 찾음"
+   "why": "길이 없음"
   },
   {
    "name": "창란결",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "투투장부주",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "TVING",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Wavve",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "4개월 3주 그리고 2일",
@@ -8335,7 +9259,7 @@
   },
   {
    "name": "파더랜드 (영화제 상영작)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "히든",
@@ -8343,19 +9267,23 @@
   },
   {
    "name": "공동정범",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "그리스도의 수난",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "나이트 오브 더 리빙 데드",
    "why": "못 찾음"
   },
   {
+   "name": "너와 나",
+   "why": "같은 제목 여럿"
+  },
+  {
    "name": "소풍",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "인투치블",
@@ -8367,7 +9295,7 @@
   },
   {
    "name": "〈달콤쌉싸름한 초콜릿〉",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "공식 이야기",
@@ -8411,11 +9339,11 @@
   },
   {
    "name": "꽃다발 같은 사랑을 했다",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "나는 내일, 어제의 너와 만난다",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "너의 췌장을 먹고 싶어",
@@ -8427,7 +9355,7 @@
   },
   {
    "name": "오늘 밤, 세계에서 이 사랑이 사라진다 해도 (2022년 영화)",
-   "why": "같은 제목 여럿"
+   "why": "길이 없음"
   },
   {
    "name": "저스트 리멤버링",
@@ -8435,19 +9363,19 @@
   },
   {
    "name": "김군",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "김장하",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "남태령 (김현지 감독의 2026년 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "너에게 가는 길",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "노란문: 세기말 시네필 다큐멘터리",
@@ -8455,15 +9383,15 @@
   },
   {
    "name": "노무현입니다",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "두 개의 문",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "땐뽀걸즈",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "무당: 산 자와 죽은 자의 화해",
@@ -8471,7 +9399,7 @@
   },
   {
    "name": "미싱타는 여자들",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "밤과 안개의 존",
@@ -8479,7 +9407,7 @@
   },
   {
    "name": "버블 패밀리",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "비대면의 시간 (문정현 감독)",
@@ -8491,11 +9419,11 @@
   },
   {
    "name": "성덕",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "우리 학교",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "이날치, 트래디팝의 탄생",
@@ -8507,7 +9435,7 @@
   },
   {
    "name": "잉여들의 히치하이킹",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "청년 조용기: 신을 저주하던 청년, 시대를 긋는 종이 되다",
@@ -8543,7 +9471,7 @@
   },
   {
    "name": "저격",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "코끼리는 조용히 앉아 있다",
@@ -8555,7 +9483,7 @@
   },
   {
    "name": "표인: 풍기대막",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "스타워즈: 새로운 희망",
@@ -8571,7 +9499,7 @@
   },
   {
    "name": "반짝이는 박수소리",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "소공녀",
@@ -8579,7 +9507,7 @@
   },
   {
    "name": "우리들",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "인디그라운드",
@@ -8587,7 +9515,7 @@
   },
   {
    "name": "할머니의 먼 집",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "함진아비",
@@ -8595,7 +9523,7 @@
   },
   {
    "name": "YouTube",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "그린치",
@@ -8615,7 +9543,7 @@
   },
   {
    "name": "슈퍼배드 시리즈",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "씨 비스트",
@@ -8679,7 +9607,7 @@
   },
   {
    "name": "밀레니엄 시리즈 (영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "비포 3부작",
@@ -8711,7 +9639,7 @@
   },
   {
    "name": "탄포포",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "주어진 말/약속의 키퍼",
@@ -8720,10 +9648,6 @@
   {
    "name": "타락한 땅",
    "why": "못 찾음"
-  },
-  {
-   "name": "10 Things I Hate About You",
-   "why": "영화 아님 또는 길이 없음"
   },
   {
    "name": "더 프로포절",
@@ -8747,7 +9671,7 @@
   },
   {
    "name": "극장판 마법소녀 마도카☆마기카 발푸르기스의 회천",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "The Cat in the Hat (애니메이션 영화)",
@@ -8755,23 +9679,27 @@
   },
   {
    "name": "신과함께-인과 연",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "더 길티 (콘텐츠)",
    "why": "같은 제목 여럿"
   },
   {
+   "name": "목격자",
+   "why": "길이 없음"
+  },
+  {
    "name": "범죄도시 시리즈",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "암수살인",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "타짜: 벨제붑의 노래",
-   "why": "못 찾음"
+   "why": "길이 없음"
   },
   {
    "name": "러브 와이파이 궁",
@@ -8779,7 +9707,7 @@
   },
   {
    "name": "우리는 매일매일",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "같은 제목 여럿"
   },
   {
    "name": "지옥",
@@ -8802,24 +9730,32 @@
    "why": "못 찾음"
   },
   {
+   "name": "슬픈 열대 (박해수 주연 영화)",
+   "why": "같은 제목 여럿"
+  },
+  {
    "name": "신병 더 무비: 군병원에 귀신이 산다",
    "why": "못 찾음"
   },
   {
    "name": "실연당한 사람들을 위한 일곱 시 조찬모임",
-   "why": "못 찾음"
+   "why": "길이 없음"
   },
   {
    "name": "지우러 가는 길",
-   "why": "못 찾음"
+   "why": "길이 없음"
   },
   {
    "name": "청어",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "최종면접 (2026년 한국 미스터리 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "같은 제목 여럿"
+  },
+  {
+   "name": "폭설 (미스터리 영화)",
+   "why": "길이 없음"
   },
   {
    "name": "가방을 든 남자 (미국 영화)",
@@ -8835,7 +9771,7 @@
   },
   {
    "name": "수연의 선율",
-   "why": "못 찾음"
+   "why": "길이 없음"
   },
   {
    "name": "집으로…",
@@ -8843,7 +9779,7 @@
   },
   {
    "name": "김복동",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "더 그레이트 해크",
@@ -8859,27 +9795,35 @@
   },
   {
    "name": "위로공단",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "증발 (다큐멘터리)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "크립 캠프: 장애인 캠프가 이룬 혁명",
    "why": "못 찾음"
   },
   {
+   "name": "American Doctor",
+   "why": "같은 제목 여럿"
+  },
+  {
    "name": "Louis Theroux: Inside The Manosphere",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
+  },
+  {
+   "name": "Nuisance Bear",
+   "why": "같은 제목 여럿"
   },
   {
    "name": "Rehearsals for a Revolution",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "아키라 구로사와 (Akira Kurosawa)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "탐포포",
@@ -8887,7 +9831,7 @@
   },
   {
    "name": "VIVANT (극장판)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "리틀 포레스트: 여름/가을 & 겨울/봄",
@@ -8895,11 +9839,11 @@
   },
   {
    "name": "리틀 포레스트: 여름과 가을 (2014년 일본 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "안경 (2007년 일본 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "행복한 빵",
@@ -8915,11 +9859,11 @@
   },
   {
    "name": "도신",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "유리의 성",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "천녀유혼",
@@ -8931,7 +9875,7 @@
   },
   {
    "name": "너를 만난 여름",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "썸머 블루 아워 (중화권 영화)",
@@ -8942,20 +9886,24 @@
    "why": "못 찾음"
   },
   {
+   "name": "일주일간 친구 (중국 영화)",
+   "why": "길이 없음"
+  },
+  {
    "name": "청춘 18X2 너에게로 통하는 길",
    "why": "못 찾음"
   },
   {
    "name": "청춘적니",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "Take Me to the Moon (영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "With You",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "더 구ilty / 범죄의 시간",
@@ -8967,7 +9915,7 @@
   },
   {
    "name": "프로스펙트",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "A Woman's Life",
@@ -8975,11 +9923,11 @@
   },
   {
    "name": "All of a Sudden (2026년 영화)",
-   "why": "같은 제목 여럿"
+   "why": "길이 없음"
   },
   {
    "name": "Clarissa",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "같은 제목 여럿"
   },
   {
    "name": "Diary of a Chambermaid",
@@ -8987,11 +9935,11 @@
   },
   {
    "name": "My Undesirable Friends: Part II – Exile",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "We Are All Strangers",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "노바디 느와르",
@@ -9003,27 +9951,27 @@
   },
   {
    "name": "박화영",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "선희와 슬기",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "십개월의 미래",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "용순",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "절해고도",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "지슬",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "하나하나의 세계",
@@ -9031,7 +9979,11 @@
   },
   {
    "name": "해야 할 일",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
+  },
+  {
+   "name": "휴가",
+   "why": "같은 제목 여럿"
   },
   {
    "name": "미이라",
@@ -9051,7 +10003,7 @@
   },
   {
    "name": "광장 (애니메이션 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "그해 크리스마스에는",
@@ -9059,11 +10011,11 @@
   },
   {
    "name": "스튜디오 지브리",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "아가미",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "아기공룡 둘리 : 얼음별 대모험 리마스터링",
@@ -9075,7 +10027,11 @@
   },
   {
    "name": "연의 편지 (2025년 애니메이션 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
+  },
+  {
+   "name": "오세암",
+   "why": "같은 제목 여럿"
   },
   {
    "name": "이 별에 우린",
@@ -9083,7 +10039,7 @@
   },
   {
    "name": "이선희",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "전자오락수호대",
@@ -9091,11 +10047,11 @@
   },
   {
    "name": "퇴마록 (애니메이션 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "경주기행 (콘텐츠)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "기브 미 섬 슈가",
@@ -9103,7 +10059,7 @@
   },
   {
    "name": "나이트 크롤러",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "더 레킹 크루",
@@ -9111,19 +10067,19 @@
   },
   {
    "name": "롯데시네마",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "배드 데이",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "오케이 마담2",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "크로스 2",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "투 올 더 보이즈 시리즈",
@@ -9135,11 +10091,11 @@
   },
   {
    "name": "Amazon Prime Video",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Apple TV app",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "딜 토 파갈 헤",
@@ -9175,7 +10131,7 @@
   },
   {
    "name": "비룽가",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "산호초를 따라서",
@@ -9199,11 +10155,11 @@
   },
   {
    "name": "Our Planet",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "The Lake (2026)",
-   "why": "같은 제목 여럿"
+   "why": "길이 없음"
   },
   {
    "name": "The Plastic Detox",
@@ -9215,7 +10171,7 @@
   },
   {
    "name": "거꾸로 가는 남자 (프랑스 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "그 남자와 그 여자",
@@ -9223,11 +10179,11 @@
   },
   {
    "name": "그랑 블루",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "라비앙 로즈 (영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "베티 블루 37.2",
@@ -9239,7 +10195,7 @@
   },
   {
    "name": "이브 생 로랑",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "줄 앤 짐",
@@ -9271,23 +10227,23 @@
   },
   {
    "name": "경주기행",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "김성수",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "김지운",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "김혜자",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "대도시의 사랑법",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "로라",
@@ -9295,39 +10251,39 @@
   },
   {
    "name": "미야자키 하야오",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "박찬욱",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "박해일",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "변성현",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "봉준호",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "불한당: 나쁜 놈들의 세상",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "빅 슬립 (1946년 영화)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "빌리 와일더",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "송일곤",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "시노미야 요시토시",
@@ -9339,15 +10295,15 @@
   },
   {
    "name": "아카데미 작품상",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "아카데미상",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "양조위",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "여전히 찬란하게",
@@ -9355,11 +10311,11 @@
   },
   {
    "name": "오토 프레밍거",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "왕가위",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "우리, 태양을 흔들자",
@@ -9371,23 +10327,23 @@
   },
   {
    "name": "유덕화",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "유해진",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "이민호",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "장국영",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "장만옥",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "조셉 맨키비츠",
@@ -9399,15 +10355,15 @@
   },
   {
    "name": "칸 영화제",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "캐럴 리드",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "크리스토퍼 놀란",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "파리스 그린이 밝는 날에",
@@ -9415,35 +10371,39 @@
   },
   {
    "name": "프란시스 포드 코폴라",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "프랭크 다라본트",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "한란",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "한스 짐머",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "허진호",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "히스 레저",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "John Huston",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
+  },
+  {
+   "name": "La La Land",
+   "why": "길이 없음"
   },
   {
    "name": "다이너스티",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "블루 플래닛",
@@ -9451,11 +10411,11 @@
   },
   {
    "name": "Blue Planet II",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Frozen Planet II",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "The Hunt",
@@ -9463,7 +10423,7 @@
   },
   {
    "name": "〈Gully Boy〉",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "바즈랑기 바이잔",
@@ -9479,11 +10439,11 @@
   },
   {
    "name": "베네치아 국제영화제",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "베를린국제영화제",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "비정성시 A City of Sadness",
@@ -9495,15 +10455,15 @@
   },
   {
    "name": "천주",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "김병규",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "김보라",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "늦더위",
@@ -9511,7 +10471,7 @@
   },
   {
    "name": "다니엘스",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "도빌 아시아 영화제 대상",
@@ -9523,7 +10483,7 @@
   },
   {
    "name": "리처드 링클레이터",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "미키 매디슨",
@@ -9531,7 +10491,7 @@
   },
   {
    "name": "배리 젠킨스",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "벗어날 탈",
@@ -9547,7 +10507,7 @@
   },
   {
    "name": "부산국제영화제",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "선댄스 영화제 각본상",
@@ -9559,27 +10519,27 @@
   },
   {
    "name": "숀 베이커",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "수라",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "양익준",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "오멸",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "윤성현",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "제77회 칸 영화제",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "제97회 미국 아카데미 시상식",
@@ -9587,7 +10547,7 @@
   },
   {
    "name": "쿠엔틴 타란티노",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "텍사스 전기톱 학살",
@@ -9599,27 +10559,31 @@
   },
   {
    "name": "황금종려상",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "황윤",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "A24",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "DGA",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Independent Spirit Awards",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
+  },
+  {
+   "name": "Moonlight",
+   "why": "같은 제목 여럿"
   },
   {
    "name": "Producers Guild of America",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "그녀의 눈",
@@ -9631,23 +10595,23 @@
   },
   {
    "name": "칠레 전투",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "길이 없음"
   },
   {
    "name": "구글",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "실리콘밸리",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "얀 아르튀스-베르트랑",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "업 시리즈 (Up Series)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "왈츠 위드 바시르",
@@ -9659,15 +10623,15 @@
   },
   {
    "name": "칼 세이건",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "BBC",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Cosmos: A Spacetime Odyssey",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Icarus",
@@ -9675,7 +10639,7 @@
   },
   {
    "name": "Neil deGrasse Tyson",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Samsara",
@@ -9683,11 +10647,11 @@
   },
   {
    "name": "The Century of the Self",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "Andrei Tarkovsky",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "아르헨토",
@@ -9695,23 +10659,27 @@
   },
   {
    "name": "짐 캐리",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
+  },
+  {
+   "name": "The Wizard of Oz",
+   "why": "같은 제목 여럿"
   },
   {
    "name": "고레에다 히로카즈",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "미조구치 겐지 (Kenji Mizoguchi)",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "오즈 야스지로",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "하마구치 류스케",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "영화 아님"
   },
   {
    "name": "황야의 7인",
@@ -9719,7 +10687,7 @@
   },
   {
    "name": "Star Wars",
-   "why": "영화 아님 또는 길이 없음"
+   "why": "같은 제목 여럿"
   }
  ]
 }
