@@ -1,6 +1,6 @@
 // 위키데이터(CC0)에서 영화의 상영 시간, 개봉 연도, 나라를 찾는다.
 import { readdir, readFile, writeFile } from 'node:fs/promises';
-import { parseName, plain, choose, runtime, COUNTRY } from '../src/film.mjs';
+import { parseName, choose, runtime, COUNTRY } from '../src/film.mjs';
 
 const UA = { 'User-Agent': 'ending-time-build/1.0', Accept: 'application/json' };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -34,18 +34,27 @@ for (const part of chunks([...byTitle.keys()], 60)) {
   for (const b of await sparql(`SELECT DISTINCT ?l ?f WHERE { VALUES ?l { ${values} } ?f rdfs:label|skos:altLabel ?l . ?f wdt:P2047 [] . }`)) for (const s of byTitle.get(b.l.value) ?? []) ids.get(s).add(idOf(b.f.value));
   await sleep(500);
 }
-// 2. 띄어쓰기나 기호가 달라 못 찾은 이름은 검색으로 찾고, 기호를 뺀 제목이 같은 것만 받는다
-const lost = [...names.values()].filter((n) => !ids.get(n.slug).size);
-let next = 0;
-await Promise.all([1, 2, 3].map(async () => {
-  while (next < lost.length) {
-    const n = lost[next++];
-    for (const t of n.titles) {
-      const r = await ask(`https://www.wikidata.org/w/api.php?${new URLSearchParams({ action: 'wbsearchentities', search: t, language: /[가-힣]/.test(t) ? 'ko' : 'en', uselang: 'ko', type: 'item', limit: '10', format: 'json' })}`);
-      for (const h of r.search ?? []) if ([h.label, h.match?.text, ...(h.aliases ?? [])].some((x) => plain(x) === plain(t))) ids.get(n.slug).add(h.id);
+console.log('1단계', [...ids.values()].filter((x) => x.size).length);
+// 2. 못 찾은 이름은 위키백과의 제목과 넘겨주기로 찾는다. 50개씩 묶어 묻는다
+const byPage = new Map();
+for (const n of [...names.values()].filter((x) => !ids.get(x.slug).size)) for (const t of n.titles) {
+  const lang = /[가-힣]/.test(t) ? 'ko' : 'en';
+  const forms = lang === 'ko' ? [t, `${t} (영화)`, ...(n.year ? [`${t} (${n.year}년 영화)`] : [])] : [t, `${t} (film)`, ...(n.year ? [`${t} (${n.year} film)`] : [])];
+  for (const f of forms) byPage.set(`${lang}|${f}`, [...(byPage.get(`${lang}|${f}`) ?? []), n.slug]);
+}
+for (const lang of ['ko', 'en']) {
+  for (const part of chunks([...byPage.keys()].filter((k) => k.startsWith(lang)).map((k) => k.slice(3)).filter((t) => !/[|#[\]{}]/.test(t)), 50)) {
+    const { query } = await ask(`https://${lang}.wikipedia.org/w/api.php`, new URLSearchParams({ action: 'query', titles: part.join('|'), redirects: '1', prop: 'pageprops', ppprop: 'wikibase_item', format: 'json', formatversion: '2' }).toString());
+    const hop = new Map([...(query.normalized ?? []), ...(query.redirects ?? [])].map((x) => [x.from, x.to]));
+    const qid = new Map((query.pages ?? []).map((x) => [x.title, x.pageprops?.wikibase_item]));
+    for (const t of part) {
+      let at = t; for (let i = 0; i < 4 && hop.has(at); i += 1) at = hop.get(at);
+      if (qid.get(at)) for (const s of byPage.get(`${lang}|${t}`)) ids.get(s).add(qid.get(at));
     }
+    await sleep(500);
   }
-}));
+}
+console.log('2단계까지', [...ids.values()].filter((x) => x.size).length);
 // 3. 영화인 것만 남기고 길이·연도·나라를 읽는다
 const info = new Map();
 for (const part of chunks([...new Set([...ids.values()].flatMap((s) => [...s]))], 80)) {
