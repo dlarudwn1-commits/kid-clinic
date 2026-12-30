@@ -1,17 +1,13 @@
 import { createClient } from '../src/genrank.mjs';
-const get = createClient(process.env.GENRANK_API_KEY);
-const { regions } = await get('/regions');
-const { categories } = await get('/categories');
-const flat = []; const walk = (c) => { flat.push(c); (c.children ?? []).forEach(walk); }; categories.forEach(walk);
-const want = flat.filter((c) => /한식당|중식당|일식당|양식당|카페 및 베이커리|일반의약품|한국 영화$|할리우드/.test(c.name ?? c.name_ko ?? ''));
-for (const c of want) {
-  const rs = regions.filter((x) => x.leaves.some((l) => l.key === c.key && l.published));
-  console.log('CAT', c.key, c.name ?? c.name_ko, '지역', rs.length, rs.map((r) => r.name_ko).join(' '));
-  const slugs = rs.length ? rs.slice(0, 40).filter((_, i) => i % 13 === 0).map((r) => `${c.key}--${r.slug}`) : ((await get(`/categories/${c.key}/questions`)).questions ?? []).slice(0, 12).map((q) => q.slug ?? q.question?.slug);
-  for (const s of slugs) {
-    const a = await get(`/questions/${s}/results`).catch((e) => (console.log('ERR', e.message), null)); if (!a) continue;
-    const ok = a.responses.filter((x) => x.status === 'ok'); const n = new Map(); let old = 0; let year = 0; let same = 0; let min = 0;
-    for (const x of ok) { const t = x.response_text ?? ''; if (/노포|오래된|전통 있는|년 전통|년째/.test(t)) old += 1; if (/(19|20)\d\d년(부터|에 (문|개업|시작|창업))/.test(t)) year += 1; if (/아세트아미노펜|이부프로펜/.test(t)) same += 1; if (/\d+\s*분|러닝타임/.test(t)) min += 1; for (const e of x.entities ?? []) n.set(e.name, (n.get(e.name) ?? 0) + 1); }
-    console.log('Q', a.question.text, '|', ok.length, `노포${old} 연도${year} 성분${same} 분${min}`, '|', [...n].sort((x, y) => y[1] - x[1]).slice(0, 16).map(([m, v]) => `${m}:${v}`).join(', '));
-  }
+import { inRegion, ancestry, placeWords } from '../src/regions.mjs';
+const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, '');
+const api = async (svc, params) => {
+  const url = `https://apis.data.go.kr/1741000/${svc}/info?${new URLSearchParams({ serviceKey: key, pageNo: 1, numOfRows: 100, returnType: 'json', ...params })}`;
+  for (let i = 0; i < 3; i += 1) { try { const r = await fetch(url, { signal: AbortSignal.timeout(20000) }); return { status: r.status, text: await r.text() }; } catch (e) { if (i === 2) return { status: 0, text: e.message.replace(key, '') }; await new Promise((s) => setTimeout(s, 1500)); } }
+};
+const items = (t) => { try { return [JSON.parse(t).response?.body?.items?.item ?? []].flat(); } catch { return []; } };
+for (const svc of ['general_restaurants', 'rest_cafes']) {
+  const a = await api(svc, { numOfRows: 1, 'cond[SALS_STTS_CD::EQ]': '01' });
+  console.log('API', svc, a.status, a.text.replace(key, '').slice(0, 260).replace(/\s+/g, ' '));
+  const it = items(a.text)[0]; if (it) console.log('FIELD', svc, Object.keys(it).join(','), '| 인허가일', it.LCPMT_YMD);
 }
