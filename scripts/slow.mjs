@@ -1,6 +1,9 @@
-const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, '');
-for (const [n, m] of [['AptTrade', 'getRTMSDataSvcAptTrade'], ['AptTradeDev', 'getRTMSDataSvcAptTradeDev'], ['RHTrade', 'getRTMSDataSvcRHTrade']]) {
-  const t = Date.now(); try { const r = await fetch(`https://apis.data.go.kr/1613000/RTMSDataSvc${n}/${m}?${new URLSearchParams({ serviceKey: key, LAWD_CD: '11350', DEAL_YMD: '202611', numOfRows: '1000', pageNo: '1' })}`, { signal: AbortSignal.timeout(30000) }); const x = await r.text();
-    console.log('R', n, r.status, Date.now() - t, 'ms', x.match(/<totalCount>\d+/)?.[0], x.replaceAll(key, '').replace(/\s+/g, ' ').slice(0, 900)); } catch (e) { console.log('R', n, 'ERR', e.cause?.code ?? e.name); }
-  await new Promise((s) => setTimeout(s, 3000));
-}
+import { writeFile, mkdir } from 'node:fs/promises'; import { GU } from '../lib/towns.mjs';
+const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, ''); const nap = (t) => new Promise((r) => setTimeout(r, t)); let fail = 0, calls = 0; const out = {}; await mkdir('data/deals', { recursive: true }); const T0 = Date.now();
+const tag = (x, k) => x.match(new RegExp(`<${k}>([^<]*)`))?.[1]?.trim() ?? '';
+outer: for (const ym of ['202611', '202511', '202610', '202510', '202609', '202509']) { const rows = []; for (const [gu, code] of Object.entries(GU)) for (let page = 1; page < 9; page += 1) {
+  let x = null; while (x === null) { try { calls += 1; const r = await fetch(`https://apis.data.go.kr/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?${new URLSearchParams({ serviceKey: key, LAWD_CD: code, DEAL_YMD: ym, numOfRows: '1000', pageNo: String(page) })}`, { signal: AbortSignal.timeout(30000) }); const t = await r.text(); if (r.ok && /<totalCount>/.test(t)) { x = t; fail = 0; } else { fail += 1; console.log('D 응답', r.status, t.replaceAll(key, '').replace(/\s+/g, ' ').slice(0, 200)); if (r.status === 403 || fail >= 3) break outer; } } catch (e) { fail += 1; console.log('D 끊김', e.cause?.code ?? e.name); if (fail >= 4) break outer; } await nap(x === null ? 45000 : 700); }
+  for (const m of x.matchAll(/<item>([\s\S]*?)<\/item>/g)) { const i = m[1]; if (tag(i, 'cdealType') === 'O') continue; rows.push([code, tag(i, 'umdNm'), tag(i, 'aptNm'), Number(tag(i, 'excluUseAr')), Number(tag(i, 'dealAmount').replace(/,/g, '')), Number(tag(i, 'floor')), Number(tag(i, 'buildYear')), `${tag(i, 'dealYear')}-${tag(i, 'dealMonth').padStart(2, '0')}-${tag(i, 'dealDay').padStart(2, '0')}`]); }
+  if (page * 1000 >= Number(tag(x, 'totalCount'))) break;
+ } await writeFile(`data/deals/${ym}.json`, JSON.stringify(rows)); console.log('D', ym, rows.length, 'calls', calls, Math.round((Date.now() - T0) / 1000), '초'); }
+console.log('D 끝', calls);
