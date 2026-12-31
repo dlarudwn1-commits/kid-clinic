@@ -13,7 +13,7 @@ jobs:
           node-version: 22
       - env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-        run: timeout 900 node scripts/probe.mjs
+        run: timeout 5000 node scripts/probe.mjs
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
