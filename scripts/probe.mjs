@@ -8,7 +8,8 @@ const ask = async (svc, name, prov) => {
 };
 const norm = (s) => String(s ?? '').normalize('NFKC').toLowerCase().replace(/\([^)]*\)/g, '').replace(/주식회사|\(주\)|㈜/g, '').replace(/[^\p{L}\p{N}]/gu, '');
 const { regions, questions } = JSON.parse(await readFile('data/food.json', 'utf8')); const byId = new Map(regions.map((r) => [r.id, r]));
-const jobs = questions.flatMap((q) => q.names.map((n) => ({ ...n, leaf: q.leaf, text: q.text, of: q.of, week: q.week, region: q.region })));
+const jobs = questions.flatMap((q) => q.names.map((n) => ({ ...n, leaf: q.leaf, text: q.text, of: q.of, week: q.week, region: q.region }))).sort((a, b) => (a.slug + a.region).split('').reverse().join('').localeCompare((b.slug + b.region).split('').reverse().join('')));
+const T0 = Date.now();
 async function look(j) {
   const r = byId.get(j.region); const chain = ancestry(r, byId); const sido = chain.find((x) => x.level === 'sido')?.name_ko ?? ''; const prov = /^(충청|경상)/.test(sido) ? sido : /^전라남도/.test(sido) ? '전' : sido.slice(0, 2);
   let base = j.name.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim(); const words = placeWords(r); const cand = new Set([base]);
@@ -28,6 +29,6 @@ async function look(j) {
   if (!shut.length) return { ...j, how: '못 찾음' };
   const s = shut[0]; return { ...j, how: '폐업만', count: shut.length, reg: s.BPLC_NM, open: s.LCPMT_YMD, shut: s.CLSBIZ_YMD, state: s.SALS_STTS_NM, addr: s.ROAD_NM_ADDR || s.LOTNO_ADDR, kind: s.BZSTAT_SE_NM };
 }
-const out = []; let i = 0; await Promise.all(Array.from({ length: 12 }, async () => { while (i < jobs.length) { const j = jobs[i++]; out.push(await look(j).catch((e) => ({ ...j, how: '오류 ' + e.message.replace(key, '').slice(0, 60) }))); } }));
-const c = {}; for (const x of out) c[x.how] = (c[x.how] ?? 0) + 1; console.log('결과', JSON.stringify(c), 'calls', calls, 'bad', bad);
-await writeFile('data/shut.json', JSON.stringify(out.filter((x) => x.how === '폐업만'), null, 1)); await writeFile('data/shut-count.json', JSON.stringify(c));
+const out = []; let i = 0; await Promise.all(Array.from({ length: 12 }, async () => { while (i < jobs.length && Date.now() - T0 < 240000) { const j = jobs[i++]; out.push(await look(j).catch((e) => ({ ...j, how: '오류 ' + e.message.replace(key, '').slice(0, 60) }))); } }));
+const c = {}; for (const x of out) c[x.how] = (c[x.how] ?? 0) + 1; console.log('결과', JSON.stringify(c), 'calls', calls, 'bad', bad, '본 이름', out.length, '/', jobs.length, '초', Math.round((Date.now() - T0) / 1000));
+await writeFile('data/shut.json', JSON.stringify(out.filter((x) => x.how === '폐업만'), null, 1)); await writeFile('data/shut-count.json', JSON.stringify({ c, all: out.map((x) => [x.name, x.how, x.leaf, x.region]) }));
