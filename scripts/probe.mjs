@@ -1,6 +1,7 @@
-const g = async (u, o = {}) => { try { const r = await fetch(u, { signal: AbortSignal.timeout(40000), headers: { 'User-Agent': 'open-data-check/1.0' }, ...o }); return r; } catch (e) { return { status: 0, text: async () => e.message, headers: new Headers() }; } };
-for (const id of ['15045016', '15096283', '15154916', '15045015']) for (const kind of ['fileData.do', 'standard.do', 'openapi.do']) {
-  const r = await g(`https://www.data.go.kr/data/${id}/${kind}`); const t = await r.text(); const title = t.match(/<title>([^<]*)/)?.[1]?.trim();
-  if (r.status !== 200 || /오류|error/i.test(title ?? '')) { console.log('PAGE', id, kind, r.status, title); continue; }
-  console.log('PAGE', id, kind, r.status, title, [...new Set([...t.matchAll(/https?:\/\/[^\s"'<>)]*localdata[^\s"'<>)]*|https?:\/\/[^\s"'<>)]*\.(?:csv|zip|xlsx)|fn_fileDataDown\([^)]*\)/g)].map((m) => m[0]))].slice(0, 8).join(' '));
+for (const k of ['general_restaurants', 'rest_cafes']) {
+  const t = Date.now(); const r = await fetch(`https://file.localdata.go.kr/file/${k}/info`, { signal: AbortSignal.timeout(200000), headers: { 'User-Agent': 'open-data-check/1.0' } }).catch((e) => (console.log('F', k, e.message), null)); if (!r) continue;
+  console.log('F', k, r.status, r.headers.get('content-type'), r.headers.get('content-length'), r.headers.get('content-disposition'));
+  const b = []; let n = 0; for await (const c of r.body) { if (n < 6000) b.push(c); n += c.length; }
+  const h = Buffer.concat(b); let s; for (const enc of ['utf-8', 'euc-kr']) { s = new TextDecoder(enc).decode(h.subarray(0, 3000)); if (!s.includes('\ufffd\ufffd')) break; }
+  console.log('F', k, 'bytes', n, 'ms', Date.now() - t); console.log('H', s.slice(0, 1500).replace(/\r?\n/g, ' ⏎ '));
 }
