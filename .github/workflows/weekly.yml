@@ -4,8 +4,12 @@ on:
 permissions:
   contents: write
 jobs:
-  probe:
+  ping:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [1, 2, 3, 4]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -13,8 +17,5 @@ jobs:
           node-version: 22
       - env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-        run: timeout 5000 node scripts/probe.mjs
-      - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data; git diff --cached --quiet || (git commit -qm "자료" && git push -q)
+          N: ${{ matrix.n }}
+        run: timeout 120 node scripts/ping.mjs
