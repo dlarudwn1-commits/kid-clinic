@@ -1,12 +1,6 @@
-import { readFile } from 'node:fs/promises';
-const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, '');
-const d = JSON.parse(await readFile('data/shut.json', 'utf8'));
-await Promise.all(d.flatMap((x) => ['general_restaurants', 'rest_cafes'].map(async (svc) => {
-  const road = x.addr.match(/\S+(로|길)\S* \d+(-\d+)?/)?.[0]; const si = x.addr.split(' ')[0].slice(0, 2);
-  for (let i = 0; i < 4; i += 1) { try { const t = Date.now();
-    const r = await fetch(`https://apis.data.go.kr/1741000/${svc}/info?${new URLSearchParams({ serviceKey: key, pageNo: 1, numOfRows: 100, returnType: 'json', 'cond[ROAD_NM_ADDR::LIKE]': `${road}` })}`, { signal: AbortSignal.timeout(40000) });
-    const b = JSON.parse(await r.text()).response?.body; if (!b) continue;
-    const l = [b.items?.item ?? []].flat().filter((y) => y.ROAD_NM_ADDR.startsWith(si) && new RegExp(`${road.replace(/[-]/g, '\\-')}(,| |$)`).test(y.ROAD_NM_ADDR)).sort((a, c) => c.LCPMT_YMD.localeCompare(a.LCPMT_YMD));
-    console.log('자리', x.name, svc, road, Date.now() - t, 'ms', l.slice(0, 7).map((y) => `${y.BPLC_NM}/${y.LCPMT_YMD}~${y.CLSBIZ_YMD}/${y.SALS_STTS_NM}/${y.ROAD_NM_ADDR.split(',')[1] ?? ''}`).join(' | ')); return;
-  } catch (e) { if (i === 3) console.log('자리', x.name, svc, '실패'); } }
-})));
+const g = async (u, o = {}) => { try { const r = await fetch(u, { signal: AbortSignal.timeout(40000), headers: { 'User-Agent': 'open-data-check/1.0' }, ...o }); return r; } catch (e) { return { status: 0, text: async () => e.message, headers: new Headers() }; } };
+for (const id of ['15045016', '15096283', '15154916', '15045015']) for (const kind of ['fileData.do', 'standard.do', 'openapi.do']) {
+  const r = await g(`https://www.data.go.kr/data/${id}/${kind}`); const t = await r.text(); const title = t.match(/<title>([^<]*)/)?.[1]?.trim();
+  if (r.status !== 200 || /오류|error/i.test(title ?? '')) { console.log('PAGE', id, kind, r.status, title); continue; }
+  console.log('PAGE', id, kind, r.status, title, [...new Set([...t.matchAll(/https?:\/\/[^\s"'<>)]*localdata[^\s"'<>)]*|https?:\/\/[^\s"'<>)]*\.(?:csv|zip|xlsx)|fn_fileDataDown\([^)]*\)/g)].map((m) => m[0]))].slice(0, 8).join(' '));
+}
