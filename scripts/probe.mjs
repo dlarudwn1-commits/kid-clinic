@@ -1,7 +1,14 @@
-for (const k of ['general_restaurants', 'rest_cafes']) {
-  const t = Date.now(); const r = await fetch(`https://file.localdata.go.kr/file/${k}/info`, { signal: AbortSignal.timeout(200000), headers: { 'User-Agent': 'open-data-check/1.0' } }).catch((e) => (console.log('F', k, e.message), null)); if (!r) continue;
-  console.log('F', k, r.status, r.headers.get('content-type'), r.headers.get('content-length'), r.headers.get('content-disposition'));
-  const b = []; let n = 0; for await (const c of r.body) { if (n < 6000) b.push(c); n += c.length; }
-  const h = Buffer.concat(b); let s; for (const enc of ['utf-8', 'euc-kr']) { s = new TextDecoder(enc).decode(h.subarray(0, 3000)); if (!s.includes('\ufffd\ufffd')) break; }
-  console.log('F', k, 'bytes', n, 'ms', Date.now() - t); console.log('H', s.slice(0, 1500).replace(/\r?\n/g, ' ⏎ '));
-}
+const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, '');
+const q = async (tag, svc, p) => { const t = Date.now(); try { const r = await fetch(`https://apis.data.go.kr/1741000/${svc}/info?${new URLSearchParams({ serviceKey: key, pageNo: 1, numOfRows: 100, returnType: 'json', ...p })}`, { signal: AbortSignal.timeout(60000) }); const x = await r.text(); let b; try { b = JSON.parse(x).response?.body; } catch {} const l = [b?.items?.item ?? []].flat(); console.log('T', tag, r.status, 'total', b?.totalCount, 'n', l.length, Date.now() - t, 'ms', l.length ? `${l[0].BPLC_NM} ${l[0].CLSBIZ_YMD} ${l[0].DAT_UPDT_PNT} / ${l.at(-1).CLSBIZ_YMD}` : x.replace(key, '').slice(0, 160).replace(/\s+/g, ' ')); } catch (e) { console.log('T', tag, 'fail', Date.now() - t, e.message.replace(key, '')); } };
+const G = 'general_restaurants';
+await q('폐업일 GTE 2026-12', G, { 'cond[CLSBIZ_YMD::GTE]': '2026-12-01' });
+await q('폐업일 GTE 숫자', G, { 'cond[CLSBIZ_YMD::GTE]': '20261201' });
+await q('폐업일 LIKE 2026-12', G, { 'cond[CLSBIZ_YMD::LIKE]': '2026-12' });
+await q('폐업일 GTE 2025', G, { 'cond[CLSBIZ_YMD::GTE]': '2025-01-01' });
+await q('2025 200쪽', G, { 'cond[CLSBIZ_YMD::GTE]': '2025-01-01', pageNo: 200 });
+await q('폐업일 GTE 2022', G, { 'cond[CLSBIZ_YMD::GTE]': '2022-01-01' });
+await q('카페 GTE 2025', 'rest_cafes', { 'cond[CLSBIZ_YMD::GTE]': '2025-01-01' });
+await q('제과 GTE 2025', 'bakeries', { 'cond[CLSBIZ_YMD::GTE]': '2025-01-01' });
+await q('이름 EQ', G, { 'cond[BPLC_NM::EQ]': '화원식당' });
+await q('이름 LIKE', G, { 'cond[BPLC_NM::LIKE]': '화원식당' });
+await Promise.all(Array.from({ length: 8 }, (_, i) => q(`동시 ${i}`, G, { 'cond[CLSBIZ_YMD::GTE]': '2025-01-01', pageNo: 10 + i })));
