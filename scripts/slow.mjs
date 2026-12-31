@@ -1,17 +1,6 @@
-// 한 번에 하나씩, 간격을 두고 확인한다. 끊기면 저장하고 멈춘다.
-import { readFile, writeFile } from 'node:fs/promises';
-import { norm, forms } from '../lib/names.mjs'; import { ancestry, inRegion } from '../lib/regions.mjs';
-const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, ''); const T0 = Date.now(); const LIMIT = Number(process.env.MINUTES) * 60e3; let calls = 0, row = 0, ms = 0;
-const ai = JSON.parse(await readFile('data/food.json', 'utf8')); const byId = new Map(ai.regions.map((r) => [r.id, r])); const todo = JSON.parse(await readFile('data/todo.json', 'utf8')); const done = JSON.parse(await readFile('data/done.json', 'utf8').catch(() => '[]')); const has = new Set(done.map((c) => c.slug + c.region));
-const nap = (t) => new Promise((r) => setTimeout(r, t)); const save = () => writeFile('data/done.json', JSON.stringify(done));
-async function ask(svc, p) { for (;;) { const t = Date.now(); if (t - T0 > LIMIT) throw new Error('시간 다 됨'); try { calls += 1; const r = await fetch(`https://apis.data.go.kr/1741000/${svc}/info?${new URLSearchParams({ serviceKey: key, pageNo: 1, numOfRows: 100, returnType: 'json', 'cond[SALS_STTS_CD::EQ]': '01', ...p })}`, { signal: AbortSignal.timeout(45000) }); const x = await r.text(); const b = JSON.parse(x).response?.body; if (b) { row = 0; ms += Date.now() - t; await nap(900); return { total: b.totalCount, rows: [b.items?.item ?? []].flat() }; } console.log('응답', r.status, x.replace(key, '').slice(0, 120)); } catch (e) { if (row === 0) console.log('끊김', calls, e.cause?.code ?? e.name); } row += 1; if (row > 8) throw new Error('계속 끊김'); await nap(Math.min(20000 * row, 90000)); } }
-let why = ''; try { for (const c of todo.filter((x) => !has.has(x.slug + x.region))) {
-  const region = byId.get(c.region); const chain = ancestry(region, byId); const wants = forms(c.name, region); const raw = c.reg.replace(/\([^)]*\)/g, ' ').trim(); const w0 = raw.split(' ')[0]; const first = w0.length >= 2 ? w0 : raw; const sido = c.addr.split(' ')[0].slice(0, 2); const same = new Map(); const spot = new Map();
-  for (const s of c.service === 'bakeries' ? ['bakeries', 'rest_cafes', 'general_restaurants'] : c.service === 'rest_cafes' ? ['rest_cafes', 'general_restaurants'] : ['general_restaurants', 'rest_cafes']) {
-    let a = await ask(s, { 'cond[BPLC_NM::LIKE]': first, 'cond[ROAD_NM_ADDR::LIKE]': sido }); if (a.total > 100) a = { rows: [...a.rows, ...(await ask(s, { 'cond[BPLC_NM::LIKE]': raw, 'cond[ROAD_NM_ADDR::LIKE]': sido })).rows] }; for (const y of a.rows) same.set(y.MNG_NO, y);
-    for (const y of (await ask(s, { 'cond[ROAD_NM_ADDR::LIKE]': c.road })).rows) if (String(y.ROAD_NM_ADDR).startsWith(sido) && new RegExp(`${c.road}(?:,| |$)`).test(y.ROAD_NM_ADDR)) spot.set(y.MNG_NO, y);
-  }
-  const brief = (y) => [y.BPLC_NM, y.LCPMT_YMD, y.ROAD_NM_ADDR]; const alive = [...same.values()].filter((y) => inRegion(y.ROAD_NM_ADDR || y.LOTNO_ADDR || '', chain) && wants.some((w) => { const b = norm(y.BPLC_NM); return b === w || (w.length >= 3 && b.includes(w)) || (b.length >= 3 && w.includes(b)); }));
-  done.push({ ...c, seen: '2026-12-31', alive: alive.map(brief).slice(0, 5), spot: [...spot.values()].map(brief).sort((a, b) => b[1].localeCompare(a[1])).slice(0, 15) }); if (done.length % 10 === 0) await save();
-} } catch (e) { why = e.message; }
-await save(); console.log('확인', done.length, '/', todo.length, 'calls', calls, '평균', Math.round(ms / Math.max(1, calls)), 'ms', Math.round((Date.now() - T0) / 60e3), '분', why);
+const key = (process.env.DATA_GO_KR_KEY ?? '').replace(/\s/g, '');
+for (const [n, m] of [['AptTrade', 'getRTMSDataSvcAptTrade'], ['AptTradeDev', 'getRTMSDataSvcAptTradeDev'], ['RHTrade', 'getRTMSDataSvcRHTrade']]) {
+  const t = Date.now(); try { const r = await fetch(`https://apis.data.go.kr/1613000/RTMSDataSvc${n}/${m}?${new URLSearchParams({ serviceKey: key, LAWD_CD: '11350', DEAL_YMD: '202611', numOfRows: '1000', pageNo: '1' })}`, { signal: AbortSignal.timeout(30000) }); const x = await r.text();
+    console.log('R', n, r.status, Date.now() - t, 'ms', x.match(/<totalCount>\d+/)?.[0], x.replaceAll(key, '').replace(/\s+/g, ' ').slice(0, 900)); } catch (e) { console.log('R', n, 'ERR', e.cause?.code ?? e.name); }
+  await new Promise((s) => setTimeout(s, 3000));
+}
