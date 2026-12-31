@@ -1,19 +1,15 @@
 name: 자료 확인
 on:
   workflow_dispatch:
+    inputs:
+      minutes:
+        type: string
+        default: '4'
 permissions:
   contents: write
 jobs:
-  collect:
+  slow:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - part: '2025-05,2025-06,2025-11,2025-12'
-            lack: '[["2025-01","general_restaurants",47],["2025-03","general_restaurants",49],["2025-09","general_restaurants",50]]'
-          - part: '2026-05,2026-06,2026-10,2026-11,2026-12'
-            lack: '[]'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -21,37 +17,10 @@ jobs:
           node-version: 22
       - env:
           DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-          PART: ${{ matrix.part }}
-          LACK: ${{ matrix.lack }}
-        run: timeout 3600 node scripts/collect.mjs
+          MINUTES: ${{ inputs.minutes }}
+        run: node scripts/slow.mjs
       - if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data && git commit -qm "자료" || true
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i * 3)); done
-  verify:
-    needs: collect
-    if: always()
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        part: ['0/2', '1/2']
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: probe-food
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - env:
-          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
-          PART: ${{ matrix.part }}
-        run: timeout 5400 node scripts/verify.mjs
-      - if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data && git commit -qm "자료" || true
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i * 3)); done
+          git add data && git commit -qm "자료" && git push -q || true
